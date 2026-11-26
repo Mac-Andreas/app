@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 (26 Nov 2026)
+
+App icon, widescreen fix and frame rate control.
+
 ## 0.3.0 (25 Nov 2026)
 
 Builder, mods and iCloud saves.
