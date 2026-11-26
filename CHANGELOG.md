@@ -1,8 +1,14 @@
 # Changelog
 
+## 0.6.0 (26 Nov 2026)
+
+Community packs and HD sounds.
+
 ## 0.5.0 (26 Nov 2026)
 
 HD artwork and antialiasing.
+
+- 0.5.1: Game options in Display Setup; full screen by default; Neural Engine frames
 
 ## 0.4.0 (26 Nov 2026)
 
