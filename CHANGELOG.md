@@ -1,8 +1,14 @@
 # Changelog
 
+## 0.7.0 (27 Nov 2026)
+
+Saves load; trackpad aiming.
+
 ## 0.6.0 (26 Nov 2026)
 
 Community packs and HD sounds.
+
+- 0.6.2: SHADOWS ENHANCED: real-time shadows four times as fine (512 and 256)
 
 ## 0.5.0 (26 Nov 2026)
 
