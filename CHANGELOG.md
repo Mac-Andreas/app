@@ -1,8 +1,16 @@
 # Changelog
 
+## 0.8.0 (27 Nov 2026)
+
+The game as its own app.
+
 ## 0.7.0 (27 Nov 2026)
 
 Saves load; trackpad aiming.
+
+- 0.7.1: Antialiasing: alpha to coverage for cut-out surfaces
+- 0.7.2: Packs: 299 HD skins; streaming budget 512 MB; no zoom while playing
+- 0.7.3: Windowed play fills the screen; map mods' limits; AA 2X/4X; logo icon
 
 ## 0.6.0 (26 Nov 2026)
 
