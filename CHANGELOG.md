@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0 (29 Nov 2026)
+
+60 fps limiter and VSync.
+
 ## 0.8.0 (27 Nov 2026)
 
 The game as its own app.
