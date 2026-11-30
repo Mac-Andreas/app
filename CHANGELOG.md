@@ -1,8 +1,16 @@
 # Changelog
 
+## 0.10.0 (30 Nov 2026)
+
+Enhancements and Extras tabs.
+
 ## 0.9.0 (29 Nov 2026)
 
 60 fps limiter and VSync.
+
+- 0.9.2: Streaming budget 1 GB (objects no longer pop in and out turning the camera); test teleport; CPU-tune option
+- 0.9.3: Streaming budget: as much as the game can use (a quarter of the Mac's memory, up to 1920 MB)
+- 0.9.4: Extras: green/red switches on the right, "<name> by <credit>"; OSA by the OSA team and Andrea
 
 ## 0.8.0 (27 Nov 2026)
 
