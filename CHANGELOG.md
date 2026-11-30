@@ -1,8 +1,14 @@
 # Changelog
 
+## 0.12.0 (30 Nov 2026)
+
+Cards; Patches and Graphics Settings tabs.
+
 ## 0.11.0 (30 Nov 2026)
 
 Plugins translated with the game.
+
+- 0.11.1: Plugins as packs: SilentPatch from GitHub, GInput, FramerateVigilante built from source, SkyGfx
 
 ## 0.10.0 (30 Nov 2026)
 
