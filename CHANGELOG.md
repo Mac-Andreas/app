@@ -1,8 +1,16 @@
 # Changelog
 
+## 0.13.0 (30 Nov 2026)
+
+Mods inside the app; the Language option.
+
 ## 0.12.0 (30 Nov 2026)
 
 Cards; Patches and Graphics Settings tabs.
+
+- 0.12.2: MacAndreas: every downloaded mod listed, with where it stands
+- 0.12.4: Mods that change the same map file are merged, and overlaps can be checked
+- 0.12.5: FramerateVigilante builds without thread-safe statics (no static TLS) and stack cookies; plugins' unnamed functions aren't taken as never returning
 
 ## 0.11.0 (30 Nov 2026)
 
