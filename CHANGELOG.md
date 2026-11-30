@@ -1,8 +1,14 @@
 # Changelog
 
+## 0.11.0 (30 Nov 2026)
+
+Plugins translated with the game.
+
 ## 0.10.0 (30 Nov 2026)
 
 Enhancements and Extras tabs.
+
+- 0.10.2: SwARc: what ASI plugins need (Windows calls, their DLLs' resources, fake returns)
 
 ## 0.9.0 (29 Nov 2026)
 
