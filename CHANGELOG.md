@@ -1,8 +1,18 @@
 # Changelog
 
+## 0.14.0 (1 Dec 2026)
+
+CLEO 5 and plugin mods.
+
 ## 0.13.0 (30 Nov 2026)
 
 Mods inside the app; the Language option.
+
+- 0.13.1: MacAndreas: Main Menu style, Language, Anisotropic Filtering; DLSS and AA rows gone
+- 0.13.2: MacAndreas.app carries only the mods tried and working (packaging/bundled-mods.txt), in the form MacAndreas uses
+- 0.13.3: MacAndreas's version (0.x.y) under its name; between releases, the last tag's counting the commits since
+- 0.13.4: Plugins: learning and test runs skip the intro movies; entries for functions Ghidra missed
+- 0.13.5: Enhancements in ten categories; anisotropic filtering in the game's Display Setup; eight map and data mods
 
 ## 0.12.0 (30 Nov 2026)
 
