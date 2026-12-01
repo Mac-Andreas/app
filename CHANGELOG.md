@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.15.0 (1 Dec 2026)
+
+Mods from their authors' pages.
+
 ## 0.14.0 (1 Dec 2026)
 
 CLEO 5 and plugin mods.
