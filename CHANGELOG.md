@@ -1,8 +1,17 @@
 # Changelog
 
+## 1.0.0 (2 Dec 2026)
+
+MacAndreas 1.0: one release with one download.
+
 ## 0.17.0 (2 Dec 2026)
 
 Build tab and stamped builds.
+
+- 0.17.3: Launcher: the game is only the app in Applications (yours or the Mac's), never the build folder's dist/ copy
+- 0.17.4: Launcher: Details is Logs, and shows only the log (no build folder lines)
+- 0.17.5: Launcher: Downgrade to 1.0 in the Build card's buttons (with its credit), one-line Credits with GitHub marks and profile/repo links
+- 0.17.6: Launcher: the game only from its own folder, builds in the cache, locked until built, a downgrade-first flow, time left, Stop asks first
 
 ## 0.16.0 (2 Dec 2026)
 
