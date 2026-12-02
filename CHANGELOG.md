@@ -1,8 +1,14 @@
 # Changelog
 
+## 0.17.0 (2 Dec 2026)
+
+Build tab and stamped builds.
+
 ## 0.16.0 (2 Dec 2026)
 
 HD textures while playing; frame generation.
+
+- 0.16.1: Plugins and mods, splash screens at 4:3, a menu bar item, the NPC recorder
 
 ## 0.15.0 (1 Dec 2026)
 
