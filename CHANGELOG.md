@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.0 (2 Dec 2026)
+
+HD textures while playing; frame generation.
+
 ## 0.15.0 (1 Dec 2026)
 
 Mods from their authors' pages.
