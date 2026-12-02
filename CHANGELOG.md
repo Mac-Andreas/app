@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 (2 Dec 2026)
+
+Updates for MacAndreas and its mods; Settings tab.
+
 ## 1.1.0 (2 Dec 2026)
 
 Mods tab.
