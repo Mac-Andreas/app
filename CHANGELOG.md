@@ -1,8 +1,17 @@
 # Changelog
 
+## 1.1.0 (2 Dec 2026)
+
+Mods tab.
+
 ## 1.0.0 (2 Dec 2026)
 
 MacAndreas 1.0: one release with one download.
+
+- 1.0.1: MacAndreas 1.0 with a build number, and a drag-to-Applications .dmg
+- 1.0.3: Launcher: CLEO and CLEO+ in a Mod Loader card on Enhancements (CLEO runs CLEO mods); Patches keeps SilentPatch and FramerateVigilante
+- 1.0.5: Launcher: real progress, credits by step, Night Sky, SkyGfx's Get
+- 1.0.6: Launcher: what it compiles now, a bar that keeps moving, no General Build card
 
 ## 0.17.0 (2 Dec 2026)
 
