@@ -1,8 +1,25 @@
 # Changelog
 
+## 1.3.0 (2 Dec 2026)
+
+Your game found by what it is; intro movies.
+
 ## 1.2.0 (2 Dec 2026)
 
 Updates for MacAndreas and its mods; Settings tab.
+
+- 1.2.1: Launcher: fewer tabs, credits in About, a progress footer, mods found in Downloads
+- 1.2.3: Launcher: Check for Updates dark green, Up to Date for a minute
+- 1.2.4: Launcher: switches grey while the game isn't built, found mods say when they go in
+- 1.2.5: Launcher: Update shows its progress, needs a game; mod pages and credits
+- 1.2.6: Launcher: Gang Rider v2, by A Geek (Um Geek), on MixMods and LibertyCity
+- 1.2.7: Launcher: Get stays beside a found mod's switch; versions of Rules Mod, Fair Police, Surrender, Side Missions
+- 1.2.8: Launcher: a mod already in Downloads asks before its page opens (Cancel, Visit)
+- 1.2.11: Launcher: Ladders Mod, by Junior_Djjr, on MixMods
+- 1.2.12: Launcher: switches show why they're locked; Display & Graphics; AI Upscaling; SkyGfx's switch on its card
+- 1.2.13: Launcher: HD Skins in Enhanced NPCs; Car Wash, Advanced Aiming, Animation Fix, Busy Pedestrians reworded; Air Conditioner Animations
+- 1.2.14: Launcher: the Mods folder is MacAndreas's own (Application Support/MacAndreas/Mods)
+- 1.2.15: Launcher: no link at the old Mods path (the runtime's): moved once, the old folder gone
 
 ## 1.1.0 (2 Dec 2026)
 
