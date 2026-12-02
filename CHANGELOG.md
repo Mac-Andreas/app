@@ -1,8 +1,31 @@
 # Changelog
 
+## 1.4.0 (2 Dec 2026)
+
+MacAndreas in ten languages.
+
 ## 1.3.0 (2 Dec 2026)
 
 Your game found by what it is; intro movies.
+
+- 1.3.4: The exe's last code section found by what it holds; the protection's functions by what they do
+- 1.3.6: About: your own legally owned copy
+- 1.3.11: Mods: Get under the switch, two sites one under the other; Wind Farm Mod with its page and a switch
+- 1.3.12: Mods: LS Downtown Night Windows with its page (Aal, Rizky Aldiansyah); Rules Mod is Wanted Star Rules
+- 1.3.13: Mods: a mod's version is the newest of the cache's and the one the app carries; credits for Santa Maria Pier Extended and re:LIT on one line
+- 1.3.14: Mods: AnimatedAC (BobFromReboot), New Air Conditioners with Animation (ADIDAS), Restored Mailboxes (Pylasen)
+- 1.3.15: Mods: UFO Photos (Xbox) + Fixes by Pylasen, with its LibertyCity page
+- 1.3.16: Mods: Homeless' Insects (Pylasen), Lamppost Insects (Junior_Djjr), 3D Weapon Models in Ammu-Nation (alex59)
+- 1.3.17: Mods: Project Immerse-Yourself by DaftoNTive, with its LibertyCity page
+- 1.3.18: Mods: Real Traffic Fix by Junior_Djjr, on MixMods and LibertyCity
+- 1.3.19: Mods: Download and Recompile for Fair Police and Wanted Star Rules; Vehicle Sound Revamped (V.S.R) by Rab1d
+- 1.3.20: Mods: Download and Compile, a blue button
+- 1.3.21: Build: replace an earlier build's SwARc changes instead of stopping
+- 1.3.22: Mods: each mod in a box of its own under its section's heading
+- 1.3.23: Real Traffic Fix by Junior_Djjr, built from its source and shipped
+- 1.3.24: Compiling on every core: the translation on all threads, more files at once
+- 1.3.25: The compile's rate and estimate from its average since the count began
+- 1.3.26: The compile's rate and estimate from its average since the count began
 
 ## 1.2.0 (2 Dec 2026)
 
