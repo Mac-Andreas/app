@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.0 (3 Dec 2026)
+
+Resume Compiling.
+
 ## 1.4.0 (2 Dec 2026)
 
 MacAndreas in ten languages.
