@@ -1,8 +1,15 @@
 # Changelog
 
+## 1.7.0 (3 Dec 2026)
+
+Install Mods without a full rebuild.
+
 ## 1.6.0 (3 Dec 2026)
 
 Shorter builds; earlier builds kept to play.
+
+- 1.6.1: Mods: Get on … says Visit on … once the mod is downloaded
+- 1.6.2: Mods: Enable All / Disable All beside Recommended Mods; a mod found in Downloads is on by default
 
 ## 1.5.0 (3 Dec 2026)
 
