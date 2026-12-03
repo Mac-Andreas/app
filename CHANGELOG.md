@@ -1,8 +1,23 @@
 # Changelog
 
+## 1.6.0 (3 Dec 2026)
+
+Shorter builds; earlier builds kept to play.
+
 ## 1.5.0 (3 Dec 2026)
 
 Resume Compiling.
+
+- 1.5.1: GPU dial: MacAndreas's own GPU time, or the whole Mac's; the busier of CPU and GPU in colour
+- 1.5.2: Upscaling apart from compiling: Game Settings' AI Upscaling runs it, with its own bar and log
+- 1.5.3: The .dmg: hdiutil tried again when the Mac is busy
+- 1.5.4: Play plays the game as it is; rebuilds offered only for the game's changes; task logs kept
+- 1.5.5: Movies at an even frame rate; people and cars seen to the screen's edges; fewer stalls from HD textures
+- 1.5.6: Menu bar: the game's own item (Windowed, Full Screen, Quit) and MacAndreas's with its tabs; no Game Mode rocket
+- 1.5.7: Memory for streaming by the Mac's memory, up to 4 GB, applied as the game runs; more kinds of cars with it
+- 1.5.8: Pointer and page fixes; "Last built at … by MacAndreas 1.0 (Build N)"
+- 1.5.9: Switched recommended mods installed as switched; logs, mod reverts and updates as asked
+- 1.5.10: HD Movies: its own MixMods page, and what it is: 1080p at 60 fps, AI-upscaled from 4K
 
 ## 1.4.0 (2 Dec 2026)
 
