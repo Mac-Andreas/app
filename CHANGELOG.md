@@ -1,8 +1,21 @@
 # Changelog
 
+## 1.10.0 (4 Dec 2026)
+
+The game translated on your Mac, in any language.
+
 ## 1.9.0 (4 Dec 2026)
 
 Updates in the background.
+
+- 1.9.1: Check for Updates: a spinner and Downloading (42%) while MacAndreas's update downloads
+- 1.9.2: Downloads detected again; Recompile queued during a build; one Appropriate Interface
+- 1.9.3: Languages: the Recompile row's lines, Queued, and Appropriate Interface's description in all 48
+- 1.9.4: Update available: v<version> (Build <n>) above the update button once one is found; the cancel questions in all 48 languages
+- 1.9.5: Languages: numerals and dates as each language writes them; names as English (own); English's variants
+- 1.9.6: Build tab: no Not Now; Quick Recompile's arrow inside it
+- 1.9.7: Updates checked without GitHub's API limit; the region's language offered
+- 1.9.8: Languages: mods' names and MacAndreas's in all 48 (brands kept), and in the sentences that name them
 
 ## 1.8.0 (4 Dec 2026)
 
