@@ -1,8 +1,15 @@
 # Changelog
 
+## 1.8.0 (4 Dec 2026)
+
+Mods from a catalogue; 48 languages; Game Mode.
+
 ## 1.7.0 (3 Dec 2026)
 
 Install Mods without a full rebuild.
+
+- 1.7.1: Mods: Get, then Recompile and Install, then a switch that applies itself
+- 1.7.2: Tools: an update finishing no longer closes MacAndreas
 
 ## 1.6.0 (3 Dec 2026)
 
