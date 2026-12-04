@@ -1,0 +1,12 @@
+{
+  "id": "VT-001",
+  "title": "RoSA Project Evolved",
+  "author": "Jéssica Natália",
+  "about": "The city's buildings and roads remade in HD.",
+  "link": "https://www.patreon.com/cw/jessica_natalia/posts?filters%5Btag%5D=RoSA",
+  "download": {
+    "cache": "rosa-project-evolved",
+    "match": "^(?!.*proper.?fixes).*rosa"
+  },
+  "pack": "rosa"
+}

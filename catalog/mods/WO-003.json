@@ -1,0 +1,14 @@
+{
+  "id": "WO-003",
+  "title": "Definitive Edition Vegetation",
+  "author": "Zeneric, SA THE MODDER, Grove Street Games, Raven aka Endo_Mamoru",
+  "about": "The Definitive Edition's trees, bushes and grass in the classic game, at 1024 quality.",
+  "link": "https://libertycity.net/files/file227925.html",
+  "missing": "Implementing (60% done): it installs as a pack, to be tried in game; it shares 8 map files with Proper Fixes.",
+  "download": {
+    "cache": "rastitelnost-iz-definitive-edition",
+    "match": "rastitelnost|de.?vegetation|definitive.?edition.?vegetation|vegetation.?from.?definitive"
+  },
+  "pack": "vegetation",
+  "key": "PackVegetation"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "QL-010",
+  "title": "New Air Conditioners with Animation",
+  "author": "ADIDAS",
+  "about": "New air conditioners with turning fans, in Los Santos.",
+  "link": "https://libertycity.net/files/gta-san-andreas/218166-new-air-conditioners-with-animation.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "new-air-conditioners",
+    "match": "new.?air.?conditioners|novye.?kondicionery"
+  },
+  "pack": "newaircon",
+  "key": "PackNewAircon"
+}

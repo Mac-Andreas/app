@@ -1,0 +1,15 @@
+{
+  "id": "QL-002",
+  "title": "The Birds Update",
+  "author": "LINK/2012 (script), Junior_Djjr (birds)",
+  "about": "More birds in the sky, and new ones.",
+  "link": "https://www.mixmods.com.br/2017/10/the-birds-update-passaros-realistas/",
+  "link2": "https://libertycity.net/files/file112105.html",
+  "status": "Implementing (80% done): translated with the game, being tested in it.",
+  "download": {
+    "cache": "plugin-birds-update",
+    "match": "birds.?update"
+  },
+  "pack": "birds",
+  "key": "PackBirds"
+}

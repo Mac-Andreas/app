@@ -1,0 +1,14 @@
+{
+  "id": "CJ-006",
+  "title": "Advanced Aiming Mod",
+  "author": "DK22Pac, with Junior_Djjr",
+  "about": "Aiming over CJ's shoulder, as in the sequels.",
+  "link": "https://libertycity.net/files/file145501.html",
+  "status": "Implementing (80% done): translated with the game, being tested in it.",
+  "download": {
+    "cache": "plugin-aim-over-shoulder",
+    "match": "advanced.?aiming|imcamaim"
+  },
+  "pack": "aimshoulder",
+  "key": "PackAimShoulder"
+}

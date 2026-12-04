@@ -1,0 +1,14 @@
+{
+  "id": "QL-011",
+  "title": "Restored Mailboxes",
+  "author": "Pylasen",
+  "about": "The unfinished boxes on East Los Santos' houses finished, with door handles.",
+  "link": "https://libertycity.net/files/file169503.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "restored-mailboxes",
+    "match": "restored.?mailbox|pochtovye.?jashhiki"
+  },
+  "pack": "mailboxes",
+  "key": "PackMailboxes"
+}

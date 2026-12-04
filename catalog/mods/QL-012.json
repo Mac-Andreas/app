@@ -1,0 +1,14 @@
+{
+  "id": "QL-012",
+  "title": "3D Weapon Models in Ammu-Nation",
+  "author": "alex59",
+  "about": "The weapons on Ammu-Nation's walls as 3D models, not drawings.",
+  "link": "https://libertycity.net/files/file84135.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "ammunation-3d-weapons",
+    "match": "3d.?weapon.?models|ammu.?nation|_ammun\\.zip$"
+  },
+  "pack": "ammuweapons",
+  "key": "PackAmmuWeapons"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "QL-009",
+  "title": "AnimatedAC",
+  "author": "BobFromReboot",
+  "about": "Air conditioners' fans turning, with animated textures.",
+  "link": "https://libertycity.net/files/file97720.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "animatedac",
+    "match": "animated.?ac\\b|animated.?air.?conditioners"
+  },
+  "pack": "animatedac",
+  "key": "PackAnimatedAC"
+}

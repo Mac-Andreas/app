@@ -1,0 +1,14 @@
+{
+  "id": "AU-001",
+  "title": "Uncompressed SFX Pack",
+  "author": "MrFinger",
+  "about": "The game's sound effects uncompressed, as they were recorded.",
+  "link": "https://libertycity.net/files/file141873.html",
+  "download": {
+    "cache": "sa-uncompressed-sfx-pack",
+    "match": "uncompressed.?sfx|sfx.?pack|standard.?sounds.?in.?hd"
+  },
+  "pack": "sounds",
+  "key": "NoPackSounds",
+  "default": true
+}

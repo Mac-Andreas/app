@@ -1,0 +1,14 @@
+{
+  "id": "NP-003",
+  "title": "Animation Fix",
+  "author": "MMK_033",
+  "about": "Everyone's animations fixed: chests, jaws and eyebrows; includes the facial fix.",
+  "link": "https://libertycity.net/files/file113076.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "animation-fix",
+    "match": "(?<!facial)(?<!facial.)anim(ation)?.?fix"
+  },
+  "pack": "animfix",
+  "key": "PackAnimFix"
+}

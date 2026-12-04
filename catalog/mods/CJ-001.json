@@ -1,0 +1,14 @@
+{
+  "id": "CJ-001",
+  "title": "Remastered CJ",
+  "author": "Ezekiel and Vitor Mellado",
+  "about": "CJ and every piece of his clothing remastered in HD (Insanity CJ), with Firefly's fix for the special clothes.",
+  "link": "https://libertycity.net/files/file125963.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "remastered-cj-insanity",
+    "match": "remastered.?cj|insanity.?cj"
+  },
+  "pack": "cjremastered",
+  "key": "PackCJRemastered"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "GR-002",
+  "title": "Wanted Star Rules",
+  "author": "Junior_Djjr",
+  "version": "v1.2",
+  "about": "Wanted stars for breaking the law, as in the later games (optional).",
+  "link": "https://www.mixmods.com.br/2022/03/rules-mod-estrela-de-procurado-ao-quebrar-leis/",
+  "missing": "Not yet tried in game.",
+  "download": {
+    "cache": "cleo-rules-mod",
+    "match": "rules.?mod"
+  },
+  "pack": "rules",
+  "key": "PackRules"
+}

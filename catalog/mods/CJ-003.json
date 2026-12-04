@@ -1,0 +1,14 @@
+{
+  "id": "CJ-003",
+  "title": "Player Move Head",
+  "author": "LINK/2012, with Junior_Djjr",
+  "about": "CJ looks around at what's near him.",
+  "link": "https://www.mixmods.com.br/2020/09/player-move-head-mover-a-cabeca-pra-onde-apontar/",
+  "status": "Implementing (80% done): runs on CLEO, being tested in the game.",
+  "download": {
+    "cache": "cleo-player-move-head",
+    "match": "move.?head"
+  },
+  "pack": "movehead",
+  "key": "PackMoveHead"
+}

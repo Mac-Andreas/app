@@ -1,0 +1,14 @@
+{
+  "id": "GR-006",
+  "title": "Sleep to Save",
+  "author": "Game Scripter",
+  "about": "Sleeping at a save point passes the time.",
+  "link": "https://libertycity.net/files/file131867.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "cleo-sleep-to-save",
+    "match": "sleep.?(for|to).?save"
+  },
+  "pack": "sleepsave",
+  "key": "PackSleepSave"
+}

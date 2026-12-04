@@ -1,0 +1,14 @@
+{
+  "id": "QL-013",
+  "title": "Lamppost Insects",
+  "author": "Junior_Djjr",
+  "about": "Insects flying around the street lamps at night.",
+  "link": "https://libertycity.net/files/file96396.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "lamppost-insects",
+    "match": "lamp.?post.?insects"
+  },
+  "pack": "lampinsects",
+  "key": "PackLampInsects"
+}

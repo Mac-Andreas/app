@@ -1,0 +1,13 @@
+{
+  "id": "WO-006",
+  "title": "Smoke in Factory Pipes",
+  "author": "Firefly",
+  "about": "Smoke rising from the factories' chimneys.",
+  "link": "https://libertycity.net/files/file112783.html",
+  "download": {
+    "cache": "smoke-in-factory-pipes",
+    "match": "smoke.?in.?factory"
+  },
+  "pack": "factorysmoke",
+  "key": "PackFactorySmoke"
+}

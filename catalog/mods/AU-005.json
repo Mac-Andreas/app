@@ -1,0 +1,7 @@
+{
+  "id": "AU-005",
+  "title": "Rebound",
+  "author": "its author (with Valve's Steam Audio)",
+  "about": "Sound that echoes off nearby walls and ceilings, spatial in headphones.",
+  "missing": "Not implemented yet: a plugin with Steam Audio's own library, both to be translated."
+}

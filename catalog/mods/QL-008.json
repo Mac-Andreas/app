@@ -1,0 +1,7 @@
+{
+  "id": "QL-008",
+  "title": "Proper Fixes",
+  "author": "Junior_Djjr and MixMods",
+  "about": "Hundreds of fixes to the map, its models and their lights.",
+  "missing": "Implementing (20% done): it shares 4 map files with Open SA and 8 with DE Vegetation, merged."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "QL-004",
+  "title": "LS Downtown Night Windows",
+  "author": "Aal, Rizky Aldiansyah",
+  "about": "Downtown Los Santos' windows lit at night.",
+  "link": "https://libertycity.net/files/file213516.html",
+  "download": {
+    "cache": "ls-downtown-night-windows",
+    "match": "downtown.?night|(^|_)night\\.zip$"
+  },
+  "pack": "nightwindows",
+  "key": "PackNightWindows"
+}

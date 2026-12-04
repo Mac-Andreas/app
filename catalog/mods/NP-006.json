@@ -1,0 +1,14 @@
+{
+  "id": "NP-006",
+  "title": "Combat Improvement and Melee Overhaul",
+  "author": "thalilmythos and DeltaCJ",
+  "about": "People fight better, with new melee moves.",
+  "link": "https://www.mixmods.com.br/2021/08/combat-improvement-and-melee-overhaul-melhorar-lutas/",
+  "status": "Implementing (80% done): runs on CLEO and CLEO+, being tested in the game.",
+  "download": {
+    "cache": "cleo-combat-melee-overhaul",
+    "match": "melee.?overhaul|combat.?improvement"
+  },
+  "pack": "meleeoverhaul",
+  "key": "PackMeleeOverhaul"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "CJ-004",
+  "title": "Open Door Anim",
+  "author": "Junior_Djjr",
+  "about": "CJ opens doors with his hands.",
+  "link": "https://www.mixmods.com.br/2021/04/open-door-anim-v1-2-1-animacao-abrindo-porta/",
+  "status": "Implementing (80% done): translated with the game, being tested in it.",
+  "download": {
+    "cache": "plugin-open-door-anim",
+    "match": "open.?door"
+  },
+  "pack": "opendoor",
+  "key": "PackOpenDoor"
+}

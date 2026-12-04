@@ -1,0 +1,24 @@
+{
+ "language": "English (US)",
+ "code": "en-US",
+ "strings": {
+  "What vehicles' models made for it do: moving parts, random extras and colours, and more.": "What vehicles' models made for it do: moving parts, random extras and colors, and more.",
+  "PS2 colour modulation": "PS2 color modulation",
+  "Colour filter": "Color filter",
+  "== Cancelled at": "== Canceled at",
+  "Cancelled": "Canceled",
+  "The PS2 version's look: its colour filter, glow, alpha, grass, reflections and shadows.": "The PS2 version's look: its color filter, glow, alpha, grass, reflections and shadows.",
+  "Licence": "License",
+  "We like your mods. Many of them say they mustn't be re-uploaded or bundled, so MacAndreas ships only the mods whose licences allow it and links to the rest as Recommended Mods.": "We like your mods. Many of them say they mustn't be re-uploaded or bundled, so MacAndreas ships only the mods whose licenses allow it and links to the rest as Recommended Mods.",
+  "Recompiled for the Mac with the game: their licences let it.": "Recompiled for the Mac with the game: their licenses let it.",
+  "The PS2 version's look: its Get button downloads it; never shipped (no licence stated).": "The PS2 version's look: its Get button downloads it; never shipped (no license stated).",
+  "  ·  Licence: ": "  ·  License: ",
+  "Ghidra: analysing": "Ghidra: analyzing",
+  "Ghidra: analysing your .exe": "Ghidra: analyzing your .exe",
+  "Analysing ": "Analyzing ",
+  "Analysing your .exe": "Analyzing your .exe",
+  "Engines, doors, tyres and horns of every vehicle remade, from the later games.": "Engines, doors, tires and horns of every vehicle remade, from the later games.",
+  "Los Santos' shops and buildings lit in colour at night.": "Los Santos' shops and buildings lit in color at night.",
+  "Needs its cars' handling and colour lines merged into the game's: not installed yet.": "Needs its cars' handling and color lines merged into the game's: not installed yet."
+ }
+}

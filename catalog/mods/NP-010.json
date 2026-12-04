@@ -1,0 +1,14 @@
+{
+  "id": "NP-010",
+  "title": "NPC Traffic on Dirt Roads",
+  "author": "Junior_Djjr",
+  "about": "Traffic on the countryside's dirt roads.",
+  "link": "https://www.mixmods.com.br/2022/09/sa-cars-on-dirt-roads-mod/",
+  "status": "Implementing (80% done): runs on CLEO, being tested in the game.",
+  "download": {
+    "cache": "cleo-cars-on-dirt-roads",
+    "match": "cars.?on.?dirt"
+  },
+  "pack": "dirtroads",
+  "key": "PackDirtRoads"
+}

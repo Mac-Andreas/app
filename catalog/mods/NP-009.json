@@ -1,0 +1,13 @@
+{
+  "id": "NP-009",
+  "title": "Busy Pedestrians: Peds Events Project",
+  "author": "Artem.1.9.9.6",
+  "about": "People busy around the city: shops closing at night, cooks, the LV drive-in.",
+  "link": "https://libertycity.net/files/file199982.html",
+  "status": "Needs NewOpcodes and its own folders as Modloader lays them out: not installed yet.",
+  "download": {
+    "cache": "busy-pedestrians",
+    "match": "busy.?pedestrians|peds.?events"
+  },
+  "pack": "busypeds"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "NP-001",
+  "title": "HD Skins Pack",
+  "author": "V@DO$",
+  "about": "The city's people as HD models and textures.",
+  "link": "https://www.gtainside.com/sanandreas/skins/other-skins-skin-packs/94757-hd-skin-pack-299-skins-updated",
+  "download": {
+    "cache": "hd-skins-pack-299",
+    "match": "hd.?skins?.?pack|299.?(hd.?)?skins"
+  },
+  "pack": "skins",
+  "key": "NoPackSkins",
+  "default": true
+}

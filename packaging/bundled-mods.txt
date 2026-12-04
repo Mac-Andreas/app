@@ -1,0 +1,13 @@
+silentpatchsa-*
+frameratevigilante-*.asi
+cleo-v[0-9]*
+cleoplus-*
+github-gh2dfx-*
+github-ghrain-*
+github-ghvariations-*
+github-ghgangwars-*
+juniordjjr-mixsets-*
+juniordjjr-pedfuncs-*
+juniordjjr-vehfuncs-*
+juniordjjr-realtraffic-*
+private:sa-1.0-scripts*

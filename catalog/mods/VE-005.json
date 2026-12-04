@@ -1,0 +1,7 @@
+{
+  "id": "VE-005",
+  "title": "LocalDent",
+  "author": "its author",
+  "about": "Vehicles dent where they are hit: folding fenders, doors, roofs.",
+  "missing": "Not implemented yet: a plugin that writes code as it runs (MinHook), which a translated game can't run."
+}

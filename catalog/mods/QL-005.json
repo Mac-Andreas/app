@@ -1,0 +1,15 @@
+{
+  "id": "QL-005",
+  "title": "Project Immerse-Yourself",
+  "author": "DaftoNTive",
+  "version": "v0.3",
+  "about": "Los Santos' shops and buildings lit in colour at night.",
+  "link": "https://libertycity.net/files/file164177.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "project-immerse-yourself",
+    "match": "immerse.?yourself"
+  },
+  "pack": "immerse",
+  "key": "PackImmerse"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "VE-004",
+  "title": "Izzy's Lively Vehicle Physics",
+  "author": "Izzy",
+  "about": "Cars with weight and inertia: they dive when braking, squat when accelerating and lean in turns.",
+  "missing": "Not implemented yet: a plugin, to be translated like SilentPatch."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VT-005",
+  "title": "HD Movies",
+  "author": "_AG (AI upscaling), Junior_Djjr and Firefly",
+  "about": "The intro movies in 1080p widescreen at 60 fps, AI-upscaled from 4K.",
+  "link": "https://www.mixmods.com.br/2020/11/gta-sa-hd-movies-folder-intro-em-hd/",
+  "download": {
+    "cache": "sa-hd-movies",
+    "match": "hd.?movies"
+  },
+  "pack": "movies",
+  "key": "PackMovies"
+}

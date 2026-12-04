@@ -1,0 +1,15 @@
+{
+  "id": "WO-002",
+  "title": "Wind Project",
+  "author": "Junior_Djjr (MixMods)",
+  "version": "v1.0.2",
+  "about": "Wind that moves trees, plants, flags and cloth.",
+  "link": "https://www.mixmods.com.br/2022/10/wind-project/",
+  "link2": "https://libertycity.net/files/file182170.html",
+  "status": "Needs SkyGfx Extended (Junior_Djjr's SkyGfx) to show right: not installed yet.",
+  "download": {
+    "cache": "wind-project",
+    "match": "wind.?project|^veter[ ._-]?v?\\d"
+  },
+  "pack": "wind"
+}

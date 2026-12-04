@@ -1,0 +1,13 @@
+{
+  "id": "QL-006",
+  "title": "Missing Lampposts Fix",
+  "author": "Junior_Djjr",
+  "about": "Lampposts the game left out, put back.",
+  "link": "https://www.mixmods.com.br/2022/04/missing-lampposts-fix-more-light-posts/",
+  "download": {
+    "cache": "missing-lampposts-fix",
+    "match": "missing.?lamp.?posts"
+  },
+  "pack": "lampposts",
+  "key": "PackLampposts"
+}

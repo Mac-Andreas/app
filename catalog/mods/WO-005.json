@@ -1,0 +1,14 @@
+{
+  "id": "WO-005",
+  "title": "Wind Farm Mod",
+  "author": "Junior_Djjr; models Sket_h, Jéssica Natália",
+  "about": "Turning wind turbines in the countryside.",
+  "link": "https://www.mixmods.com.br/2022/09/sa-wind-farm-mod-cata-ventos-eolicos/",
+  "missing": "Not yet tried in game.",
+  "download": {
+    "cache": "cleo-wind-farm",
+    "match": "wind.?farm"
+  },
+  "pack": "windfarm",
+  "key": "PackWindFarm"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "VT-006",
+  "title": "Combat FX Upgrade",
+  "author": "WarButler; EnhanceFX: Junior_Djjr",
+  "about": "Muzzle flashes, impacts, blood and explosions remade.",
+  "link": "https://www.mixmods.com.br/2020/03/combat-fx-upgrade-novos-efeitos-hd/",
+  "status": "Implementing (80% done): translated with the game, being tested in it.",
+  "download": {
+    "cache": "plugin-combat-fx-upgrade",
+    "match": "combat.?fx"
+  },
+  "pack": "combatfx",
+  "key": "PackCombatFX"
+}

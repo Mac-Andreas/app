@@ -1,0 +1,14 @@
+{
+  "id": "QL-003",
+  "title": "LS Lit Church",
+  "author": "Zeneric; textures Jéssica Natália and the Definitive Edition",
+  "version": "2022-03-14",
+  "about": "The Los Santos church lit at night.",
+  "link": "https://www.mixmods.com.br/2022/03/ls-lit-church-igreja-com-luzes-acesas/",
+  "download": {
+    "cache": "ls-lit-church",
+    "match": "lit.?church"
+  },
+  "pack": "church",
+  "key": "PackChurch"
+}

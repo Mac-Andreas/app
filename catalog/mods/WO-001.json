@@ -1,0 +1,13 @@
+{
+  "id": "WO-001",
+  "title": "Open SA",
+  "author": "the OSA Team and andre500",
+  "about": "Interiors as in the later games: shops, restaurants and the police station. HD Skins stay off with it.",
+  "link": "https://libertycity.net/files/file97979.html",
+  "download": {
+    "cache": "open-sa",
+    "match": "^open[ ._-]?s[a-z]*[ ._-]?a[a-z]*(?![a-z])"
+  },
+  "pack": "osa",
+  "key": "PackOSA"
+}

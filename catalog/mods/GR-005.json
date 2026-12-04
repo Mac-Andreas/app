@@ -1,0 +1,15 @@
+{
+  "id": "GR-005",
+  "title": "Gang Rider",
+  "author": "A Geek (Um Geek)",
+  "about": "Your gang rides in your car with you, more of them.",
+  "link": "https://www.mixmods.com.br/2020/08/gang-rider-v2-carregar-mais-gangue/",
+  "link2": "https://libertycity.net/files/file111597.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "cleo-gang-rider",
+    "match": "gang.?ride"
+  },
+  "pack": "gangrider",
+  "key": "PackGangRider"
+}

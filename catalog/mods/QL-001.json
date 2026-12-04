@@ -1,0 +1,13 @@
+{
+  "id": "QL-001",
+  "title": "re:LIT - SA",
+  "author": "luke_slywalker; Proper Fixes, sharkunov's textures",
+  "about": "Street lights, neons and lit windows at night, San Fierro first. HD Skins stay off with it.",
+  "link": "https://libertycity.net/files/file202738.html",
+  "download": {
+    "cache": "relit-sa",
+    "match": "re.?lit"
+  },
+  "pack": "relit",
+  "key": "PackRelit"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "VE-009",
+  "title": "Car Wash",
+  "author": "Junior_Djjr",
+  "about": "The 5 car washes work again ($50, your car out clean), as cut from the game.",
+  "link": "https://www.mixmods.com.br/2020/08/car-wash-v2-2-lava-rapido-funcional/",
+  "status": "Implementing (80% done): runs on CLEO and CLEO+, being tested in the game.",
+  "download": {
+    "cache": "cleo-car-wash",
+    "match": "car.?wash"
+  },
+  "pack": "carwash",
+  "key": "PackCarWash"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "VE-002",
+  "title": "90s Atmosphere Vehicle Pack Reborn 3",
+  "author": "Firefly, Crowdigger",
+  "about": "The city's vehicles replaced with real cars of the nineties, in the cutscenes too.",
+  "link": "https://libertycity.net/files/file129456.html",
+  "status": "Needs its cars' handling and colour lines merged into the game's: not installed yet.",
+  "download": {
+    "cache": "90s-atmosphere-vehicle-pack",
+    "match": "\\b90.?s.?atmosphere"
+  },
+  "pack": "atmos90s"
+}

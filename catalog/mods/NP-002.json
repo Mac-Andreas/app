@@ -1,0 +1,14 @@
+{
+  "id": "NP-002",
+  "title": "Remastered Cutscene Characters",
+  "author": "Ezekiel and DK22Pac",
+  "about": "The story's characters remade in HD.",
+  "link": "https://libertycity.net/files/file132419.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "remastered-cutscene-characters",
+    "match": "remastered.?cutscene|cutscene.?characters"
+  },
+  "pack": "cutscenechars",
+  "key": "PackCutsceneChars"
+}

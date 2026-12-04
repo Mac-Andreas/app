@@ -1,0 +1,15 @@
+{
+  "id": "GR-001",
+  "title": "Fair Police",
+  "author": "Junior_Djjr",
+  "version": "v2.0.2",
+  "about": "The police act in proportion to what you did.",
+  "link": "https://www.mixmods.com.br/2020/10/fair-police-v2-0-2-policiais-atacam-pedestres/",
+  "missing": "Not yet tried in game.",
+  "download": {
+    "cache": "cleo-fair-police",
+    "match": "fair.?police"
+  },
+  "pack": "fairpolice",
+  "key": "PackFairPolice"
+}

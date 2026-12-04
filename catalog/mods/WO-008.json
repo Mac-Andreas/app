@@ -1,0 +1,13 @@
+{
+  "id": "WO-008",
+  "title": "SADE Big Ear Telescope to SA",
+  "author": "Jéssica Natália",
+  "about": "The Big Ear radio telescope from the Definitive Edition, in HD.",
+  "link": "https://www.mixmods.com.br/2022/09/sa-sade-big-ear-telescope-meshsmooth-hd/",
+  "download": {
+    "cache": "sade-big-ear-telescope",
+    "match": "big.?ear"
+  },
+  "pack": "telescope",
+  "key": "PackTelescope"
+}

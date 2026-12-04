@@ -1,0 +1,14 @@
+{
+  "id": "CJ-005",
+  "title": "Change Gear Anim",
+  "author": "Junior_Djjr and Fabio",
+  "about": "CJ changes gear as he drives.",
+  "link": "https://www.mixmods.com.br/2019/04/change-gear-anim-mudar-marcha/",
+  "status": "Implementing (80% done): runs on CLEO, being tested in the game.",
+  "download": {
+    "cache": "cleo-change-gear-anim",
+    "match": "change.?gear"
+  },
+  "pack": "changegear",
+  "key": "PackChangeGear"
+}

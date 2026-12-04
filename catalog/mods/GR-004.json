@@ -1,0 +1,15 @@
+{
+  "id": "GR-004",
+  "title": "Surrender",
+  "author": "Artem.1.9.9.6 (ArtemQa146)",
+  "version": "v1.1",
+  "about": "With one wanted star, stand still near a police officer to give yourself up, as in the later games; Space changes your mind.",
+  "link": "https://libertycity.net/files/file203320.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "arrest-like-in-gta-4",
+    "match": "arrest.?like.?in.?gta|arrestgtaiv"
+  },
+  "pack": "surrender",
+  "key": "PackSurrender"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "NP-004",
+  "title": "Facial Animation Fix",
+  "author": "mcsim2401 (mc_sim)",
+  "about": "Mouths open when people talk and close when they chew; eyebrows stay put.",
+  "link": "https://libertycity.net/files/file43373.html",
+  "download": {
+    "cache": "sa-facial-anim-fix",
+    "match": "facial.?anim"
+  },
+  "pack": "faces",
+  "key": "NoPackFaces",
+  "default": true
+}

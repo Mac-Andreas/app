@@ -1,0 +1,7 @@
+{
+  "id": "AU-003",
+  "title": "Soundize",
+  "author": "Junior_Djjr, with Chrystian Farias (FMOD: Firelight Technologies)",
+  "about": "Remastered sound effects for everything in the game, through FMOD.",
+  "missing": "Not implemented yet: it plays through FMOD, a plugin library, to be translated."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "IC-004",
+  "title": "GInputSA",
+  "author": "Silent",
+  "about": "Xbox and PlayStation pads as on the consoles: their buttons, vibration, PS2 or the later games' controls.",
+  "link": "https://libertycity.net/files/file96986.html",
+  "download": {
+    "cache": "ginputsa",
+    "match": "ginput"
+  },
+  "pack": "ginput",
+  "key": "NoPackGInput",
+  "default": true
+}

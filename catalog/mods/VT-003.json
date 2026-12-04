@@ -1,0 +1,14 @@
+{
+  "id": "VT-003",
+  "title": "HD Prop Models Collection",
+  "author": "Firefly",
+  "about": "The city's props as HD models.",
+  "link": "https://libertycity.net/files/file98084.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "hd-prop-models-collection",
+    "match": "hd.?prop.?models|^hd.?props[_.-]"
+  },
+  "pack": "hdprops",
+  "key": "PackHDProps"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "NP-007",
+  "title": "Ped Run Fix",
+  "author": "Junior_Djjr",
+  "about": "Old people run slowly instead of sprinting; drunks walk right; police panic-run.",
+  "link": "https://www.mixmods.com.br/2022/01/sa-sade-ped-run-fix-corrigir-velhinhas-correndo/",
+  "download": {
+    "cache": "sa-peds-run-fix",
+    "match": "peds?.?run.?fix"
+  },
+  "pack": "pedsrun",
+  "key": "PackPedsRun"
+}

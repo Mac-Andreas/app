@@ -1,0 +1,88 @@
+name: Build
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  app:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: The newest Xcode here (Apple's translator needs the macOS 26 SDK)
+        run: |
+          X=$(ls -d /Applications/Xcode_*.app 2> /dev/null | sort -V | tail -1)
+          [ -n "$X" ] && sudo xcode-select -s "$X/Contents/Developer"
+          xcrun --sdk macosx --show-sdk-version
+      - name: Check the scripts
+        run: |
+          for f in scripts/*.sh; do bash -n "$f"; done
+          for f in scripts/*.py; do python3 -m py_compile "$f"; done
+      - name: Build the HD artwork tool
+        run: |
+          clang++ -std=c++20 -O2 -fobjc-arc -fmodules tools/hd/hdart.mm -o "$RUNNER_TEMP/hdart" \
+            -framework VideoToolbox -framework CoreMedia -framework CoreVideo -framework Accelerate \
+            -framework ImageIO -framework UniformTypeIdentifiers -framework AppKit
+      - name: The open-licence mods the app carries, built ahead (prebuilt/)
+        run: |
+          mkdir -p "$HOME/Library/Caches/MacAndreas/packs"
+          find prebuilt -type f ! -name '*.md' -exec cp {} "$HOME/Library/Caches/MacAndreas/packs/" \;
+      - name: The open-licence mods from GitHub (shipped in the app)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/gh-mods.sh "$HOME/Library/Caches/MacAndreas/packs"
+      - name: Make the app and the .dmg
+        run: |
+          # A tag's own version; else make-dmg.sh counts from the last tag (0.x.y).
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then scripts/make-dmg.sh "${GITHUB_REF_NAME#v}"; else scripts/make-dmg.sh; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MacAndreas-dmg
+          path: dist/*.dmg
+      - name: Release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DMG=$(ls dist/MacAndreas-*.dmg | head -1)
+          V=$(basename "$DMG" .dmg); V=${V#MacAndreas-}
+          for t in $(gh release list --limit 100 --json tagName -q '.[].tagName'); do
+            if [ "$t" = latest ]; then gh release delete "$t" --yes --cleanup-tag; else gh release delete "$t" --yes; fi
+          done
+          if [[ "$V" == 0.* ]]; then KIND=--prerelease; else KIND=--latest; fi
+          B=$(RELEASE_BUILD=""; [ -f RELEASE ] && . ./RELEASE; echo "${RELEASE_BUILD:-$(git rev-list --count HEAD)}")
+          printf '{"build": %s, "version": "%s", "dmg": "%s", "commit": "%s"}\n' "$B" "$V" "$(basename "$DMG")" \
+            "$(git rev-parse --short HEAD)" > dist/release.json
+          gh release create latest "$DMG" dist/release.json $KIND --target "$GITHUB_SHA" --title "MacAndreas $V" \
+            --notes "MacAndreas $V, built from main: $(git log -1 --format=%s)
+
+          Build: $(RELEASE_BUILD=""; [ -f RELEASE ] && . ./RELEASE; echo "${RELEASE_BUILD:-$(git rev-list --count HEAD)}") ($(git rev-parse --short HEAD))"
+
+  swarc:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: brew install cmake ninja sdl3 freetype fontconfig llvm@22 glslang spirv-cross pkg-config ffmpeg
+      - name: SwARc with the patch
+        run: |
+          git clone https://github.com/JTM-rootstorm/SwARc swarc
+          git -C swarc checkout "$(cut -d' ' -f2 swarc.pin)"
+          git -C swarc apply ../patches/swarc.patch
+      - name: Build the lifter
+        run: |
+          cd swarc
+          cmake --preset release
+          ninja -C out/build/release recomp_lift

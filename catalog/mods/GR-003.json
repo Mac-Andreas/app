@@ -1,0 +1,14 @@
+{
+  "id": "GR-003",
+  "title": "Wanted Star for Crossing Red Light",
+  "author": "Den_Spb; bicycle fix: Junior_Djjr",
+  "about": "A wanted star when you cross a red light.",
+  "link": "https://www.mixmods.com.br/2018/11/star-for-red-receber-estrela-ao-passar-no-sinal-vermelho/",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "cleo-star-for-red",
+    "match": "star.?for.?red"
+  },
+  "pack": "redlight",
+  "key": "PackRedLight"
+}

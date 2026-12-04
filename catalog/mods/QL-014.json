@@ -1,0 +1,14 @@
+{
+  "id": "QL-014",
+  "title": "Homeless' Insects",
+  "author": "Pylasen",
+  "about": "Insects fly around the homeless.",
+  "link": "https://libertycity.net/files/file183260.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "homeless-insects",
+    "match": "homeless.?insects"
+  },
+  "pack": "homelessinsects",
+  "key": "PackHomelessInsects"
+}

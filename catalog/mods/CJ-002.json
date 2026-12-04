@@ -1,0 +1,14 @@
+{
+  "id": "CJ-002",
+  "title": "Ladders Mod",
+  "author": "Junior_Djjr",
+  "about": "CJ climbs ladders.",
+  "link": "https://www.mixmods.com.br/2022/11/ladders-mod-subir-escadas/",
+  "status": "Implementing (80% done): runs on CLEO, being tested in the game.",
+  "download": {
+    "cache": "cleo-ladders",
+    "match": "ladders"
+  },
+  "pack": "ladders",
+  "key": "PackLadders"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "AU-002",
+  "title": "Vehicle Sound Revamped (V.S.R)",
+  "author": "Rab1d",
+  "about": "Engines, doors, tyres and horns of every vehicle remade, from the later games.",
+  "link": "https://libertycity.net/files/file237914.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "vehicle-sound-revamped",
+    "match": "vehicle.?sound.?revamped|\\bsavsr\\b|\\bv\\.?s\\.?r\\b"
+  },
+  "pack": "vsr",
+  "key": "PackVSR"
+}
