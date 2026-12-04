@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.0 (4 Dec 2026)
+
+Updates in the background.
+
 ## 1.8.0 (4 Dec 2026)
 
 Mods from a catalogue; 48 languages; Game Mode.
