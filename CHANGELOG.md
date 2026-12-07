@@ -1,8 +1,18 @@
 # Changelog
 
+## 1.11.0 (7 Dec 2026)
+
+Build once: mods switch on and off with no recompile.
+
 ## 1.10.0 (4 Dec 2026)
 
 The game translated on your Mac, in any language.
+
+- 1.10.1: Translations: the game in any of 453 languages, and MacAndreas too
+- 1.10.3: Languages: the translation screens in all 48
+- 1.10.4: Apple's translator builds with the macOS 26.2 SDK (the release's): its 26.4-only options dropped
+- 1.10.5: Plugins: jump tables Ghidra couldn't size (switches with no bounds check) read from the plugin, so their cases are lifted; a newer Rain Droplets stopped the game as it loaded
+- 1.10.7: App: Recompile in a mod's switch's place, its pages' buttons side by side; Visit Repository on GitHub mods; Auto Recompile Downloaded Mods; optional Hugging Face sign-in for MADLAD-400's download; the language offer follows the Mac's language; Play and translating together; section switches aligned; why Quick Recompile and Play wait
 
 ## 1.9.0 (4 Dec 2026)
 
