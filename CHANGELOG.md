@@ -1,8 +1,16 @@
 # Changelog
 
+## 1.12.0 (7 Dec 2026)
+
+Antialiasing in Game Settings.
+
 ## 1.11.0 (7 Dec 2026)
 
 Build once: mods switch on and off with no recompile.
+
+- 1.11.3: Built once from the start: every plugin gathered before the game is translated, so it is compiled once with all their changes (before: with the chosen plugins, then again with all), and a Recompile no longer leaves the game without them while saying it has them. One copy of your game in MacAndreas's caches, downgraded there, your folder only read: Recompile, Full Recompile and Fresh Recompile. Buildings' vertices kept on the GPU and their day and night colours sent once a pass: hundreds of MB a frame less with map mods. Mods: no lines under descriptions, a bar beside each switch while installing, installs shown in the Build card, nothing compiled unasked after an update; RoSA says why it can't be installed yet. Search in Patches, Game Settings and App Settings; App Settings laid out as Mods. The language offered on a line above Check for Updates.
+- 1.11.4: The game's GPU buffers shrink back after a busy moment: the vertex buffer and the upload buffer stayed at their peak (268 MB and 2 GB) and were copied a dozen times a frame, 10 GB of GPU memory on an 8 GB Mac. A heavy set of map and texture mods at a busy place went from under one frame a second to about 30
+- 1.11.5: Shader draws read their vertices from the GPU's copy instead of having them sent every frame: SkyGfx's buildings went from 295 MB a frame to none, a full set of mods at a busy place from 0.1 to 18 frames a second. Mods' HD textures compressed to BC7 when they're installed (Appropriate Interface's loading screens: 587 MB to 147 MB, the same to the eye), with Compressed or Uncompressed in the mod's row on Macs with 16 GB or more; 8 GB Macs always get them compressed. BC7 by bc7enc (MIT)
 
 ## 1.10.0 (4 Dec 2026)
 
