@@ -1,8 +1,16 @@
 # Changelog
 
+## 1.13.0 (8 Dec 2026)
+
+Render Scale.
+
 ## 1.12.0 (7 Dec 2026)
 
 Antialiasing in Game Settings.
+
+- 1.12.1: The heat haze as a smooth shimmer: the game drew its copy of the frame back as 180 squares, each a little magnified and rising at its own speed, whose edges at today's screen sizes are several pixels apart and read as bars moving up. Now one mesh of the same copy, its points moved a few pixels by waves rising up the screen, still at its edges, as strong as the game chose; its frame copy, states and mask as before. Las Venturas at 13:00: 55 to 60 frames a second, and the picture a little sharper (no ghost squares)
+- 1.12.2: A mod's download that didn't finish (empty, a few bytes, or a web page saved under its name) is said on its row: Get Again with a warning sign, or a sign beside its switch, why in their tips; it was skipped without a word. Real archives under 1 KB (a small CLEO mod's) are no longer skipped
+- 1.12.4: The game no longer crashes as it closes with mods: the car pipeline's env map and specular data destructors gave their data back to pools the game had already deleted at quit (some mods' materials and atomics outlive it). With the pools gone, only the object's pointer is cleared. Quit from Grove Street with the full mod set: clean, twice
 
 ## 1.11.0 (7 Dec 2026)
 
