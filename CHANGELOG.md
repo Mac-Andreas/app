@@ -1,8 +1,20 @@
 # Changelog
 
+## 1.14.0 (8 Dec 2026)
+
+New mods: round wheels, HD textures for the world, Proper Fixes.
+
 ## 1.13.0 (8 Dec 2026)
 
 Render Scale.
+
+- 1.13.3: Every mod's switch sits at the right edge of its row again: in rows with Visit Repository and no version (VehFuncs, PedFuncs, Real Traffic Fix and others), the switch had moved to the button's left edge
+- 1.13.4: A mod's pages are at its title's end, "by <author> on MixMods ↗" in blue, each opening in the browser, in place of the Visit buttons (GitHub's too; Get on <site> stays until it's downloaded). The two mods built from their author's source get Download and Compile, then Recompile, beside Show in Finder. Move Head (was Player Move Head), Open Door Animation, Change Gear Animation; HD Movies AI-upscaled to 4K; Surrender's description in one line; Wind Project's author without MixMods; the Las Venturas sign board. Lighthouse & Pyramid Fix leaves out its pyramid script while Proper Fixes is on (it lights the pyramid itself)
+- 1.13.5: Faster with many mods: collision's sphere-against-triangle test, asked of every triangle of each mesh near a ped or a vehicle every frame, now rules out the triangles whose plane is clearly out of reach natively (87% of them), the rest still the game's own test; and the graphics calls find their objects in a hash table with the last one kept, under a plain lock. With the full mod set at the police station plaza: 32.2 frames a second against 29.8 without the first and 30.6 without the second
+- 1.13.6: The new words in every language (mod names and descriptions, Recompile's tip; mod names such as Proper Fixes kept as they are), and the words around a mod's author translated at last: "by" was never matched with the spaces before it. A mod's pages join its title once it's downloaded, where its Visit button was; until then its Get buttons name them, so a long title isn't cut
+- 1.13.7: Lines of sight against map meshes get the same native first step as the sphere test (both ends clearly on one side of a triangle's plane: no hit; 71% of them decided so), the rest the game's own test. The graphics layer skips binding a texture or buffer that is already bound and keeps the last four objects it looked up. With the full mod set at the police station plaza: 32.9 frames a second (median) against 31.0 with both collision steps the game's
+- 1.13.8: The graphics layer finds its objects faster: a draw's ten or so look-ups take no reference counts and a lighter lock (only the game's thread makes them). With the full mod set at the police station plaza: 34.2 frames a second (median) against 33.0, the slowest tenth 32.1 against 29.0
+- 1.13.9: A mod's pages after its title are links, not text to select: blue, the pointing hand over them and a light blue highlight with an underline on hover; never locked while the game is built. Get on <site> stays until the mod is downloaded
 
 ## 1.12.0 (7 Dec 2026)
 
