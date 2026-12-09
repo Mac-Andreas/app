@@ -1,8 +1,16 @@
 # Changelog
 
+## 1.15.0 (9 Dec 2026)
+
+Night Sky v0.2.
+
 ## 1.14.0 (8 Dec 2026)
 
 New mods: round wheels, HD textures for the world, Proper Fixes.
+
+- 1.14.3: What a mod needs, in its row: "Needs RoSA and SkyGfx", "Not with RoSA" at its title line's end, its switch held off with the reason while a mod it needs is off or one it can't be with is on (CLEO and CLEO+ come with the mods that need them); TrueMenu and True Classic Main Menu are one or the other. Every downloaded mod shows its switch, greyed with the reason while it can't be installed (Wind Project and V Vegetation Mix need SkyGfx Extended; Rebound; TrueMenu). A greyed switch's reason shows in a popover of the right size (it was an empty bubble). A found download is switched on once per mod, then left as you set it. New mod: Quality Objects (bins, bags, barrels, mailboxes, dumpsters, phone booths and hydrants; not with RoSA, which has all its files; with HD Prop Models on, its hydrant and pallet texture are HD Prop Models'; the two barrel textures it leaves out given back), and HD Prop Models no longer takes its download. Proper Fixes is left out without SkyGfx, the 90s vehicle pack without VehFuncs, Proper HD Models with RoSA. Long author lists on a line of their own; descriptions on one line (a longer translation wraps, never cut). The language lists have a search. The plugins' build step shows its progress. Lighthouse & Pyramid Fix's page. Their words in every language
+- 1.14.4: Faster drawing: the graphics layer finds its objects through a cache (no type search on every call), rebuilds a draw's uniforms only for the stage whose state changed (the blend matrices only with vertex blending, the clip planes only when on), keeps each vertex declaration's layout and reads the transforms without lookups: about 8% more frames with a big mod set, the picture the same. Tests can hold the camera at a place and hide the HUD, for pictures
+- 1.14.5: Faster: the world's matrix multiplies (every part and bone, each frame) and the shadows' outline edges worked out natively, with the same results: about 4% less work a frame
 
 ## 1.13.0 (8 Dec 2026)
 
