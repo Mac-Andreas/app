@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.16.0 (10 Dec 2026)
+
+The Mac's keys.
+
 ## 1.15.0 (9 Dec 2026)
 
 Night Sky v0.2.
