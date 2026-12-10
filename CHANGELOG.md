@@ -1,8 +1,17 @@
 # Changelog
 
+## 1.17.0 (10 Dec 2026)
+
+Multiplayer tab.
+
 ## 1.16.0 (10 Dec 2026)
 
 The Mac's keys.
+
+- 1.16.1: The app carries Night Sky's HD Sky textures (its Milky Way and stars were missing from installs: only the plugin was carried), and the photo camera and 3D Birds plugins as built, so neither is compiled on your Mac
+- 1.16.2: Characters no longer wash out white in cutscenes after a car with an environment map is drawn (the HD cutscene models' police car and taxi in the prologue): a texture stage left on with no texture, as RenderWare's environment maps leave theirs, now ends the stages for the skinned characters too, as it already did for every other draw. Night Sky v0.3.1: on a day with an eclipse to be seen from where you are, a brief help box at the top left says when and how much, and the pause menu's Brief keeps it.
+- 1.16.3: The update notice says which build made your game and which this is ("Your game is from Build 178. Recompile it to get Build 181's changes."), no longer "MacAndreas has new updates" beside the header's Up to Date, and says it once: not above the Build card that says it too. A double-click on the window's title bar goes between the window filling the screen and its own size, and back. Their words in every language
+- 1.16.4: Wheel Detach has its switch in the Mods tab (Vehicle Enhancements), as the other mods MacAndreas compiles from their source on GitHub: it had only a Get on GitHub button. Credited on About
 
 ## 1.15.0 (9 Dec 2026)
 
