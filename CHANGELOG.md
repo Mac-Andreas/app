@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.18.0 (10 Dec 2026)
+
+New mods: dents, shattering glass, ragdoll physics, remade vehicles.
+
 ## 1.17.0 (10 Dec 2026)
 
 Multiplayer tab.
