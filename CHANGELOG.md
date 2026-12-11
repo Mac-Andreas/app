@@ -1,8 +1,15 @@
 # Changelog
 
+## 1.19.0 (11 Dec 2026)
+
+A mod's dropdown: its pictures and files.
+
 ## 1.18.0 (10 Dec 2026)
 
 New mods: dents, shattering glass, ragdoll physics, remade vehicles.
+
+- 1.18.1: New: Ragdoll Bullet Physics, people falling as bodies do when shot; its physics a little lighter than its own settings (three steps a frame, within its author's range), most of its cost on the frame rate back; its frame-limit script left out, the missions fix kept. The heat haze a light shimmer, a third of what it was (it made the scene wavy). The learnt plugin changes for this build carried. Their words in every language
+- 1.18.2: New: Revamped Vehicles Project, its remade cars with their working lights, sirens and gauges through ModelExtras, which MacAndreas now builds from its source and carries. Buildings no longer pop in and out: Project 2DFX's longer draw distances for the city's models are left at the game's own, as they only work with the whole map loaded at once (its view distance stays). Rain puts fires out, slowly, their flames shrinking a step at a time. The weapon's box in the HUD drawn square, the rest of the HUD in its shape; text outlines and shadows in the HUD as thick across as down. The learnt plugin changes for this build carried. Their words in every language
 
 ## 1.17.0 (10 Dec 2026)
 
