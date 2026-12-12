@@ -1,0 +1,26 @@
+{
+  "id": "QL-009",
+  "title": "AnimatedAC",
+  "author": "BobFromReboot",
+  "added": "2026-12-04",
+  "about": "Air conditioners' fans turning, with animated textures.",
+  "link": "https://libertycity.net/files/file97720.html",
+  "download": {
+    "cache": "animatedac",
+    "match": "animated.?ac\\b|animated.?air.?conditioners"
+  },
+  "pack": "animatedac",
+  "key": "PackAnimatedAC",
+  "covers": [
+    "The fans of roof air conditioners turning, in Vinewood",
+    "Also on two roofs in Angel Pine, and on units in the countryside",
+    "The turning done with animated textures"
+  ],
+  "kept": [
+    "All of it: its air conditioners over Proper Fixes' and RoSA's versions"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2016-09/animatedac_1685995487_430799.webp",
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2016-09/animatedac_1685995487_12860.webp"
+  ]
+}

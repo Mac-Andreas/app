@@ -1,0 +1,27 @@
+{
+  "id": "CJ-004",
+  "title": "Open Door Animation",
+  "author": "Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "CJ opens doors with his hands.",
+  "link": "https://www.mixmods.com.br/2021/04/open-door-anim-v1-2-1-animacao-abrindo-porta/",
+  "download": {
+    "cache": "plugin-open-door-anim",
+    "match": "open.?door"
+  },
+  "pack": "opendoor",
+  "key": "PackOpenDoor",
+  "covers": [
+    "CJ opens doors with his hands as he goes through them",
+    "An animation instead of doors swinging open on their own"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2021/11/download-baixar-4532137.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/02/LaeOZh0-1012684.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2023/02/jogo-gta-brasileiro-impunes-2nibble-devlog-bicicleta-empinando.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2023/01/GB.png"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "VE-008",
+  "title": "Lively Trailers",
+  "author": "Cowboy69",
+  "added": "2026-12-04",
+  "about": "The trailer parks lived in: people inside, lights at night, doors that open.",
+  "link": "https://libertycity.net/files/file179872.html",
+  "download": {
+    "cache": "plugin-lively-trailers",
+    "match": "trejjlery|lively.?trailers"
+  },
+  "pack": "trailers",
+  "key": "PackTrailers",
+  "covers": [
+    "The trailer homes of the countryside's trailer parks lived in",
+    "People inside washing, eating at the table, or sitting outside",
+    "Curtains drawn and lights on at night, and doors that open",
+    "Money inside, and residents who attack you if you go in"
+  ],
+  "duplicates": [
+    {
+      "pack": "rosa",
+      "text": "13 trailer textures RoSA has larger: RoSA's are used"
+    }
+  ],
+  "kept": [
+    "Its trailer homes, inside and out",
+    "Its map and collision changes, with Proper Fixes' fixes kept"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2022-08/ozhivlennye-trejjlery_1661362119_18096.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2022-08/ozhivlennye-trejjlery_1661362119_668450.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2022-08/ozhivlennye-trejjlery_1661362119_976016.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2022-08/ozhivlennye-trejjlery_1661362119_893941.webp"
+  ]
+}

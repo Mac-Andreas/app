@@ -1,0 +1,37 @@
+{
+  "id": "QL-007",
+  "title": "Lighthouse & Pyramid Fix",
+  "author": "Junior_Djjr",
+  "version": "v1.0.2",
+  "added": "2026-12-04",
+  "about": "Searchlights on the beach lighthouse and the pyramid; with Proper Fixes on, the lighthouse only.",
+  "link": "https://www.mixmods.com.br/2020/01/lighthouse-pyramid-fix-farol-e-piramide-com-luz/",
+  "download": {
+    "cache": "lighthouse-pyramid-fix",
+    "match": "lighthouse.?(&|and|e)?.?pyramid"
+  },
+  "pack": "lighthouse",
+  "key": "PackLighthouse",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "A turning searchlight on the Los Santos beach lighthouse",
+    "A searchlight on top of the Las Venturas pyramid"
+  ],
+  "duplicates": [
+    {
+      "pack": "properfixes",
+      "text": "The pyramid's searchlight, as Proper Fixes lights the pyramid itself"
+    }
+  ],
+  "kept": [
+    "The beach lighthouse's searchlight"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2020/01/gta-sa-mod-lighthouse-light-1015196.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/01/gta-sa-mod-lighthouse-light-9512058.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/01/gta-sa-mod-light-pyramid-las-venturas-3387369.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2026/10/gta-sa-mod-proper-shaders-hd-graphics-realistic-remaster-remake-clouds-fog.jpg"
+  ]
+}

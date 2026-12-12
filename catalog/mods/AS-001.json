@@ -1,0 +1,34 @@
+{
+  "id": "AS-001",
+  "title": "VCS & LCS Side Missions",
+  "author": "Artem.1.9.9.6",
+  "version": "2024-09-06",
+  "added": "2026-12-04",
+  "about": "Side missions from the two Stories games, in SA.",
+  "link": "https://libertycity.net/files/file213075.html",
+  "download": {
+    "cache": "cleo-side-missions-vcs-lcs",
+    "match": "vcs.?(&|and)?.?lcs|side.?missions|update.?06.?09.?2024"
+  },
+  "pack": "sidemissions",
+  "key": "PackSideMissions",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ],
+  "covers": [
+    "Five side missions from Liberty City Stories and Vice City Stories, green on the map",
+    "Beach Patrol, Fire Copter and Air Rescue: lifeguarding, firefighting and rooftop rescues",
+    "Car Salesman: drive as each buyer asks, with endless levels",
+    "Trash Dash: collect the rubbish in a garbage truck against the clock"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2024-09/vcs-lcs-side-missions_1725252525_670985.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2024-09/vcs-lcs-side-missions_1725252525_897340.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2024-09/vcs-lcs-side-missions_1725252525_535482.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2024-09/vcs-lcs-side-missions_1725252525_712782.webp"
+  ]
+}

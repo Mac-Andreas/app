@@ -1,0 +1,32 @@
+{
+  "id": "WO-004",
+  "title": "Santa Maria Pier Extended",
+  "author": "Junior_Djjr; models Zeneric, Smilegate, Jéssica Natália",
+  "added": "2026-12-04",
+  "about": "The pier extended: Ferris wheel, carousel, ticket stand and fences.",
+  "link": "https://www.mixmods.com.br/2022/12/sa-santa-maria-pier-extended/",
+  "download": {
+    "cache": "cleo-santa-maria-pier",
+    "match": "santa.?maria.?pier"
+  },
+  "pack": "pier",
+  "key": "PackPier",
+  "needs": [
+    "cleo",
+    "cleoplus",
+    "properfixes"
+  ],
+  "covers": [
+    "The Santa Maria pier extended, with a turning Ferris wheel",
+    "A carousel, a ticket stand and 3D fences along the pier"
+  ],
+  "kept": [
+    "All of it: its pier pieces over Proper Fixes' versions"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/12/gta-sa-mod-santa-maria-pier-hd-carousel-marry-go-round-animated.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/12/gta-sa-mod-pacific-park-ferris-wheel-animated-lights-hd.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/12/gta-sa-mod-santa-maria-pier-hd-remaster.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/11/gta-sa-mod-proper-hd-retex-textures-remaster-interior-3832160.jpg"
+  ]
+}

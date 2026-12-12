@@ -1,0 +1,35 @@
+{
+  "id": "VT-004",
+  "title": "UFO Photos (Xbox) + Fixes",
+  "author": "Pylasen",
+  "added": "2026-12-04",
+  "about": "The Lil' Probe Inn's UFO photos from the Xbox version, in HD, in frames that fit.",
+  "link": "https://libertycity.net/files/file183582.html",
+  "download": {
+    "cache": "ufo-photos-xbox",
+    "match": "ufo.?photos|fotografii.?nlo"
+  },
+  "pack": "ufophotos",
+  "key": "PackUfoPhotos",
+  "covers": [
+    "The UFO photos on the Lil' Probe Inn's walls, from the Xbox version",
+    "A fixed model of the photos, with frames that fit them"
+  ],
+  "duplicates": [
+    {
+      "pack": "rosa",
+      "text": "34 bar textures RoSA also has, most of them larger: RoSA's are used"
+    }
+  ],
+  "kept": [
+    "Its Xbox photos, over RoSA's PC ones",
+    "Its model of the framed photos",
+    "6 textures of its own"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2022-11/fotografii-nlo-xbox-ispravlenija_1668009856_299084.webp",
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2022-11/fotografii-nlo-xbox-ispravlenija_1668009856_852668.webp",
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2022-11/fotografii-nlo-xbox-ispravlenija_1668009856_665474.webp",
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2022-11/fotografii-nlo-xbox-ispravlenija_1668009856_749253.webp"
+  ]
+}

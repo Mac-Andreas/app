@@ -1,0 +1,33 @@
+{
+  "id": "GR-005",
+  "title": "Gang Rider",
+  "author": "A Geek (Um Geek)",
+  "added": "2026-12-04",
+  "about": "Your gang rides in your car with you, more of them.",
+  "link": "https://www.mixmods.com.br/2020/08/gang-rider-v2-carregar-mais-gangue/",
+  "link2": "https://libertycity.net/files/file111597.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "cleo-gang-rider",
+    "match": "gang.?ride"
+  },
+  "pack": "gangrider",
+  "key": "PackGangRider",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "Gang members who follow you ride in your car with you",
+    "More of them than the seats hold, on the game's main vehicles",
+    "Call them in once you are inside the car"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/08/gta-sa-mod-gang-rider-carregar-gangue-9239408.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/08/gta-sa-mod-gang-rider-carregar-gangue-7673584.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/08/gta-sa-san-mod-trator-gangue-gang-grove-7894413.jpg"
+  ]
+}

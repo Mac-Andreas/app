@@ -1,0 +1,29 @@
+{
+  "id": "QL-002",
+  "title": "The Birds Update",
+  "author": "LINK/2012 (script), Junior_Djjr (birds)",
+  "added": "2026-12-04",
+  "about": "More birds in the sky, and new ones.",
+  "link": "https://www.mixmods.com.br/2017/10/the-birds-update-passaros-realistas/",
+  "link2": "https://libertycity.net/files/file112105.html",
+  "download": {
+    "cache": "plugin-birds-update",
+    "match": "^the[ _.-]?birds[ _.-]?update"
+  },
+  "pack": "birds",
+  "key": "PackBirds",
+  "covers": [
+    "More birds in the sky, of 12 kinds",
+    "Seagulls, hawks, vultures, crows, owls, woodpeckers and more",
+    "Each kind at its own hours: owls at night"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2017/10/gta-sa-san-mod-birds-update-real-birds-passaros-hd-6306626.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2017/10/gta-sa-san-mod-birds-update-real-birds-passaros-hd-textures-1706283.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2017/10/gta-sa-san-mod-birds-update-real-birds-passaros-hd-tool-9065488.jpg"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "QL-003",
+  "title": "LS Lit Church",
+  "author": "Zeneric; textures Jéssica Natália and the Definitive Edition",
+  "version": "2022-03-14",
+  "added": "2026-12-04",
+  "about": "The Los Santos church lit at night.",
+  "link": "https://www.mixmods.com.br/2022/03/ls-lit-church-igreja-com-luzes-acesas/",
+  "download": {
+    "cache": "ls-lit-church",
+    "match": "lit.?church"
+  },
+  "pack": "church",
+  "key": "PackChurch",
+  "covers": [
+    "The church in Los Santos, near where the story starts, lit at night",
+    "Its windows in HD textures from the Definitive Edition",
+    "4 new lit pieces of the building"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/03/gta-sa-mod-lit-church-night-window-mod-prelight-ls-2773890.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/06/gta-sa-mod-lit-church-night-window-mod-prelight-ls-2-3012316.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/03/gta-sa-mod-ufo-lit-light-bar-lil-probe-inn.jpg"
+  ]
+}

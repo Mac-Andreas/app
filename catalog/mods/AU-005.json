@@ -1,0 +1,25 @@
+{
+  "id": "AU-005",
+  "title": "Rebound",
+  "author": "MadeshaD (with Valve's Steam Audio)",
+  "added": "2026-12-04",
+  "about": "Echoes and reverb from the surroundings, sound blocked by walls, Doppler, underwater and low-health effects.",
+  "link": "https://libertycity.net/files/gta-san-andreas/247569-rebound-spatial-audio-for-san-andreas.html",
+  "missing": "Not installable yet: it needs Steam Audio's 46 MB library translated too, and plays its sound through Windows outputs (waveOut, WASAPI) MacAndreas doesn't have.",
+  "download": {
+    "cache": "rebound-spatial-audio",
+    "match": "rebound"
+  },
+  "covers": [
+    "Echoes and reverb from the walls and spaces around you",
+    "Sounds muffled and blocked by the walls between you and them",
+    "Doppler, underwater and low-health effects",
+    "More echo in tunnels and between tall buildings"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-11/rebound-spatial-audio-for-san-andreas_1794739188_703048.webp"
+  ]
+}

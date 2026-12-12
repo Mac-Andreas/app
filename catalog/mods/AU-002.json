@@ -1,0 +1,27 @@
+{
+  "id": "AU-002",
+  "title": "Vehicle Sound Revamped (V.S.R)",
+  "author": "Rab1d",
+  "added": "2026-12-04",
+  "about": "Engines, doors, tyres and horns of every vehicle remade, from the later games.",
+  "link": "https://libertycity.net/files/file237914.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "vehicle-sound-revamped",
+    "match": "vehicle.?sound.?revamped|\\bsavsr\\b|\\bv\\.?s\\.?r\\b"
+  },
+  "pack": "vsr",
+  "key": "PackVSR",
+  "covers": [
+    "Every vehicle's engine remade from recordings of the later games",
+    "Cars, bikes, boats, planes, helicopters and the radio-controlled toys",
+    "Doors, tyres, nitrous, hydraulics and crash sounds too",
+    "Emergency vehicles' sirens with reverb"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_sounds/fulls/2026-05/vehicle-sound-revamped-v-s-r_1779011441_90088.webp"
+  ]
+}

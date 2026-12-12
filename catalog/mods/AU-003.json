@@ -1,0 +1,26 @@
+{
+  "id": "AU-003",
+  "title": "Soundize",
+  "author": "Junior_Djjr, with Chrystian Farias (FMOD: Firelight Technologies)",
+  "added": "2026-12-04",
+  "about": "Remastered sound effects for everything in the game, through FMOD.",
+  "link": "https://www.mixmods.com.br/2026/06/soundize/",
+  "missing": "Not implemented yet: its sounds come from a second program, through FMOD, which MacAndreas would have to run inside the game.",
+  "covers": [
+    "Remastered sound effects for everything in the game",
+    "Played through FMOD, a sound engine of its own",
+    "Its own rain and thunder, in place of the game's"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "without": [
+    "rainaudio"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2025/05/soundize-bg-21-9.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/08/gta-sa-mod-mixsets-3470629.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/02/LaeOZh0-1012684.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2023/02/jogo-gta-brasileiro-impunes-2nibble-devlog-bicicleta-empinando.jpg"
+  ]
+}

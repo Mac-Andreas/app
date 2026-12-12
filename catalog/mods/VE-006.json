@@ -1,0 +1,33 @@
+{
+  "id": "VE-006",
+  "title": "Dynamic Glass Shattering",
+  "author": "Mostafa Mito",
+  "version": "v0.17",
+  "added": "2026-12-04",
+  "about": "Vehicle windows that crack and shatter where they are hit.",
+  "link": "https://libertycity.net/files/gta-san-andreas/244150-dynamic-glass-shattering.html",
+  "status": "Being tested in the game.",
+  "download": {
+    "cache": "dynamic-vehicle-glass",
+    "match": "dynamic.?(vehicle.?)?glass"
+  },
+  "pack": "glass",
+  "key": "PackGlass",
+  "covers": [
+    "Bullet holes in vehicle windows, sized by the weapon",
+    "Windscreens crack and give way; side windows shatter into small pieces",
+    "Falling shards, and glass that cracks in the heat of a fire"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "without": [
+    "bulletworks",
+    "livelyphysics",
+    "localdent",
+    "vehdeform"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-10/dynamic-glass-shattering_1791226338_103301.webp"
+  ]
+}

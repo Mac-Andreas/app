@@ -1,0 +1,30 @@
+{
+  "id": "QL-005",
+  "title": "Project Immerse-Yourself",
+  "author": "DaftoNTive",
+  "version": "v0.3",
+  "added": "2026-12-04",
+  "about": "Los Santos' shops and buildings lit in colour at night.",
+  "link": "https://libertycity.net/files/file164177.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "project-immerse-yourself",
+    "match": "immerse.?yourself"
+  },
+  "pack": "immerse",
+  "key": "PackImmerse",
+  "covers": [
+    "Shops and buildings of east and south Los Santos lit in colour at night",
+    "120 buildings relit, the light built into their models"
+  ],
+  "kept": [
+    "All of it: its 120 buildings' night light",
+    "On Open SA's opened buildings too: its light put on their models"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2021-10/project-immerse-yourself-v0-3_1643653007_23413.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2021-10/project-immerse-yourself-v0-3_1643653007_232805.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2021-10/project-immerse-yourself-v0-3_1643653007_772969.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2021-10/project-immerse-yourself-v0-3_1643653007_709873.webp"
+  ]
+}

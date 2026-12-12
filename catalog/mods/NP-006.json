@@ -1,0 +1,33 @@
+{
+  "id": "NP-006",
+  "title": "Combat Improvement and Melee Overhaul",
+  "author": "thalilmythos and DeltaCJ",
+  "added": "2026-12-04",
+  "about": "People fight better, with new melee moves.",
+  "link": "https://www.mixmods.com.br/2021/08/combat-improvement-and-melee-overhaul-melhorar-lutas/",
+  "status": "Implementing (80% done): runs on CLEO and CLEO+, being tested in the game.",
+  "download": {
+    "cache": "cleo-combat-melee-overhaul",
+    "match": "melee.?overhaul|combat.?improvement"
+  },
+  "pack": "meleeoverhaul",
+  "key": "PackMeleeOverhaul",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ],
+  "covers": [
+    "Better fighting from everyone, with new melee moves and combos",
+    "Combos that knock the loser down, and fighters who cover up and push",
+    "New fight animations for fists and melee weapons"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/08/gta-sa-mod-cleo-combat-fight-improvement-3596753.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/09/mandamentos-mods-1.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2023/01/GB.png"
+  ]
+}

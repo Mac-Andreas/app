@@ -1,0 +1,32 @@
+{
+  "id": "NP-005",
+  "title": "Ragdoll Bullet Physics",
+  "author": "madleg; fix: sociopart; settings and missions fix: Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "People fall as bodies do when shot.",
+  "link": "https://www.mixmods.com.br/2021/09/mod-ragdoll-bullet-physics-fix-fisica-realista/",
+  "link2": "https://www.gtaall.com/gta-san-andreas/mods/214520-ragdoll-bullet-physics-and-fix-real-physi.html",
+  "download": {
+    "cache": "ragdoll-bullet-physics",
+    "match": "ragdoll.?bullet.?physics"
+  },
+  "pack": "ragdoll",
+  "key": "PackRagdoll",
+  "needs": [
+    "cleo"
+  ],
+  "status": "Being tested in the game.",
+  "covers": [
+    "People fall as bodies do when shot",
+    "Falls worked out by physics, not fixed death animations"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2021/09/gta-sa-real-ragdoll-mod-bullet-physics-8488293.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/09/gta-sa-real-realistic-best-ragdoll-mod-8607060.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/08/gta-sa-san-andreas-rosa-project-reborn-texture-remaster-retexture-hd-2051400.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2018/01/r5TqhMj-8720026.png"
+  ]
+}

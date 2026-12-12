@@ -1,0 +1,36 @@
+{
+  "id": "WO-009",
+  "title": "V Vegetation Mix (with Wind Shader)",
+  "author": "RevoltST; YourCreatedHell, Ezekiel_RN, SA09, Jéssica Natália, Junior_Djjr",
+  "version": "v2.00",
+  "added": "2026-12-05",
+  "about": "Trees, palms, desert plants and grass from three vegetation mods, swaying in the wind.",
+  "link": "https://libertycity.net/files/gta-san-andreas/242353-v-vegetation-mix-with-wind-shader.html",
+  "status": "Being tested in the game. Needs SkyGfx Extended and Proper Fixes.",
+  "download": {
+    "cache": "v-vegetation-mix",
+    "match": "v.?vegetation.?mix"
+  },
+  "pack": "vegmix",
+  "key": "PackVegMix",
+  "needs": [
+    "skygfxext",
+    "properfixes"
+  ],
+  "covers": [
+    "Trees, palms, desert plants and grass from several vegetation mods",
+    "Forest pines and desert plants from Insanity Vegetation",
+    "Palms from V Palms Neon and Formal",
+    "Trees that sway in the wind, with SkyGfx Extended's wind shader",
+    "Distant trees to match, for Proper Fixes' LOD Vegetation"
+  ],
+  "kept": [
+    "All of it: its trees over Proper Fixes' and RoSA's versions"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2026-09/v-vegetation-mix_1788711255_270386.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2026-09/v-vegetation-mix_1788711255_841910.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2026-09/v-vegetation-mix_1788711255_973756.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2026-09/v-vegetation-mix_1788711255_346739.webp"
+  ]
+}

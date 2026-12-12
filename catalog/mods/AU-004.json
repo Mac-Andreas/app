@@ -1,0 +1,32 @@
+{
+  "id": "AU-004",
+  "title": "Rain Audio Fix",
+  "author": "LINK/2012 and Junior_Djjr (sounds: Ezekiel)",
+  "added": "2026-12-04",
+  "about": "Rain heard on roofs, cars and the ground, indoors muffled.",
+  "link": "https://www.mixmods.com.br/2019/07/rain-audio-fix-novos-sons-para-chuva/",
+  "status": "Implementing (80% done): runs on CLEO, being tested in the game.",
+  "download": {
+    "cache": "cleo-rain-audio-fix",
+    "match": "rain.?audio"
+  },
+  "pack": "rainaudio",
+  "key": "PackRainAudio",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "Rain heard on roofs, cars and the ground",
+    "Rain muffled when you are indoors",
+    "New rain sounds"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/02/LaeOZh0-1012684.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2024/10/10_gta3_BmzkrTlOVp.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/09/gta-sa-mod-effects-mod-ezekiel-realistic-water-graphics-7577205.jpg"
+  ]
+}

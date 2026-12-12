@@ -1,0 +1,32 @@
+{
+  "id": "GR-001",
+  "title": "Fair Police",
+  "author": "Junior_Djjr",
+  "version": "v2.0.2",
+  "added": "2026-12-04",
+  "about": "The police act in proportion to what you did.",
+  "link": "https://www.mixmods.com.br/2020/10/fair-police-v2-0-2-policiais-atacam-pedestres/",
+  "download": {
+    "cache": "cleo-fair-police",
+    "match": "fair.?police"
+  },
+  "pack": "fairpolice",
+  "key": "PackFairPolice",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ],
+  "covers": [
+    "The police respond in proportion to what you did",
+    "Officers also go after other people who break the law"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/10/gta-sa-mod-fix-fair-police-cops-9323890.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2024/03/unreal-nanite.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/12/gta-sa-mod-vehfuncs-9195431.png"
+  ]
+}

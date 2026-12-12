@@ -1,0 +1,27 @@
+{
+  "id": "NP-004",
+  "title": "Facial Animation Fix",
+  "author": "mcsim2401 (mc_sim)",
+  "added": "2026-12-04",
+  "about": "Mouths open when people talk and close when they chew; eyebrows stay put.",
+  "link": "https://libertycity.net/files/file43373.html",
+  "download": {
+    "cache": "sa-facial-anim-fix",
+    "match": "facial.?anim"
+  },
+  "pack": "faces",
+  "key": "NoPackFaces",
+  "default": true,
+  "covers": [
+    "People talk with their mouths open, not just moving their lips",
+    "They chew with their mouths closed",
+    "Eyebrows no longer rise too high"
+  ],
+  "kept": [
+    "Its face fixes, in one file with Animation Fix's when both are on"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_animations/fulls/2012-07/fiks-licevykh-animacijj_1685989096_250886.webp",
+    "https://files.libertycity.net/download/gtasa_animations/fulls/2012-07/fiks-licevykh-animacijj_1685989096_226449.webp"
+  ]
+}

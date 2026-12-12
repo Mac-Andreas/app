@@ -1,0 +1,31 @@
+{
+  "id": "CJ-003",
+  "title": "Move Head",
+  "author": "LINK/2012, with Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "CJ moves his head with camera movements.",
+  "link": "https://www.mixmods.com.br/2020/09/player-move-head-mover-a-cabeca-pra-onde-apontar/",
+  "status": "Implementing (80% done): runs on CLEO, being tested in the game.",
+  "download": {
+    "cache": "cleo-player-move-head",
+    "match": "move.?head"
+  },
+  "pack": "movehead",
+  "key": "PackMoveHead",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "CJ turns his head to where the camera points",
+    "He looks where you are looking, not only straight ahead"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/09/gta-sa-mod-player-move-head-look-cj-6169828.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/02/LaeOZh0-1012684.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/05/jogo-gta-brasileiro-impunes-2nibble-devlog-soccer-futebol-penalti.jpg"
+  ]
+}

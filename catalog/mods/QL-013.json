@@ -1,0 +1,29 @@
+{
+  "id": "QL-013",
+  "title": "Lamppost Insects",
+  "author": "Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "Insects flying around the street lamps at night.",
+  "link": "https://libertycity.net/files/file96396.html",
+  "download": {
+    "cache": "lamppost-insects",
+    "match": "lamp.?post.?insects"
+  },
+  "pack": "lampinsects",
+  "key": "PackLampInsects",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "Insects flying around street lamps at night",
+    "On the game's own lampposts, wherever they stand"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2016-07/lamppost-insects-v0-8_1685995201_792481.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2016-07/lamppost-insects-v0-8_1685995201_381872.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2016-07/lamppost-insects-v0-8_1685995201_463652.webp"
+  ]
+}

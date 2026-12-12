@@ -1,0 +1,28 @@
+{
+  "id": "QL-010",
+  "title": "New Air Conditioners with Animation",
+  "author": "ADIDAS",
+  "added": "2026-12-04",
+  "about": "New air conditioners with turning fans, in Los Santos.",
+  "link": "https://libertycity.net/files/gta-san-andreas/218166-new-air-conditioners-with-animation.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "new-air-conditioners",
+    "match": "new.?air.?conditioners|novye.?kondicionery"
+  },
+  "pack": "newaircon",
+  "key": "PackNewAircon",
+  "covers": [
+    "New air conditioners in Los Santos' alleys",
+    "Their fans turning, with an animation of their own"
+  ],
+  "kept": [
+    "All of it: its air conditioner over Proper Fixes' and RoSA's versions"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_objects/fulls/2024-12/novye-kondicionery-i-animacija-_1735656418_612191.webp",
+    "https://files.libertycity.net/download/gtasa_objects/fulls/2024-12/novye-kondicionery-i-animacija-_1735656418_226948.webp",
+    "https://files.libertycity.net/download/gtasa_objects/fulls/2024-12/novye-kondicionery-i-animacija-_1735656418_273329.webp",
+    "https://files.libertycity.net/download/gtasa_objects/fulls/2024-12/novye-kondicionery-i-animacija-_1735656418_82403.webp"
+  ]
+}

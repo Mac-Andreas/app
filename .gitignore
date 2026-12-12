@@ -1,0 +1,11 @@
+work/
+generated/
+symbols/
+out/
+swarc/
+*.log
+.DS_Store
+dist/
+__pycache__/
+out-*/
+tools/translate/translate

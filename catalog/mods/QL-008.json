@@ -1,0 +1,56 @@
+{
+  "id": "QL-008",
+  "title": "Proper Fixes",
+  "author": "Junior_Djjr and MixMods",
+  "version": "v2.1.1",
+  "added": "2026-12-04",
+  "about": "Over 5,000 fixes to the map, its models and their lights; this edition needs RoSA and SkyGfx on.",
+  "link": "https://www.mixmods.com.br/2025/01/sa-proper-fixes/",
+  "download": {
+    "cache": "proper-fixes-rosa-evolved",
+    "match": "proper.?fixes.*rosa"
+  },
+  "pack": "properfixes",
+  "key": "PackProperFixes",
+  "parent": "PackRoSA",
+  "needs": [
+    "rosa",
+    "skygfx"
+  ],
+  "covers": [
+    "Over 5,000 fixes to the map, its models and their lights",
+    "Vehicles', weapons' and pickups' models fixed as well",
+    "Distant trees on the horizon (LOD Vegetation)",
+    "Its trees swaying in the wind with SkyGfx Extended on (still with SkyGfx)",
+    "Map details from the PlayStation 2 and Xbox versions, and the PlayStation 2 grass",
+    "Its own radar map, at 256 px (Proper Radar)"
+  ],
+  "duplicates": [
+    {
+      "pack": "atmos90s",
+      "text": "Its fixes to 375 vehicle models, while 90s Atmosphere Vehicle Pack's cars are on"
+    },
+    {
+      "pack": "skins",
+      "text": "16 people's models, HD Skins' own used instead"
+    },
+    {
+      "pack": "osa",
+      "text": "127 models of the buildings Open SA opens, Open SA's used instead"
+    },
+    {
+      "pack": "interface",
+      "text": "Its 256 px radar map, Appropriate Interface's 512 px one used instead"
+    }
+  ],
+  "kept": [
+    "Its fixes to the rest of the map: buildings, objects and lights",
+    "Distant trees and the console versions' map details"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2025/01/proper_fixes.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/01/gta-sa-san-andreas-mod-proper-fixes-modpack-patch-map-correcoes-1-3583355.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/01/gta-sa-san-andreas-mod-proper-fixes-modpack-patch-map-correcoes-2-8303069.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/01/gta-sa-mod-proper-fixes-map-bug-fix-house-prelight-dillimore-7845379.jpg"
+  ]
+}

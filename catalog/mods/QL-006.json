@@ -1,0 +1,27 @@
+{
+  "id": "QL-006",
+  "title": "Missing Lampposts Fix",
+  "author": "Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "Lampposts the game left out, put back.",
+  "link": "https://www.mixmods.com.br/2022/04/missing-lampposts-fix-more-light-posts/",
+  "download": {
+    "cache": "missing-lampposts-fix",
+    "match": "missing.?lamp.?posts"
+  },
+  "pack": "lampposts",
+  "key": "PackLampposts",
+  "covers": [
+    "305 lampposts the game left out, put back",
+    "Along roads in the countryside and in the three cities"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/04/gta-sa-mod-missing-lampposts-fix-more-light-post-mais-postes-luz.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/04/gta-sa-mod-missing-lampposts-fix-more-light-post-mais-postes-luz-2.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/10/gta-sa-mod-prelighting-fixes-pack-lighting-prelight-2493506.jpg"
+  ]
+}

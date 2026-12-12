@@ -1,0 +1,30 @@
+{
+  "id": "GR-003",
+  "title": "Wanted Star for Crossing Red Light",
+  "author": "Den_Spb; bicycle fix: Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "A wanted star when you cross a red light.",
+  "link": "https://www.mixmods.com.br/2018/11/star-for-red-receber-estrela-ao-passar-no-sinal-vermelho/",
+  "download": {
+    "cache": "cleo-star-for-red",
+    "match": "star.?for.?red"
+  },
+  "pack": "redlight",
+  "key": "PackRedLight",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "A wanted star when you drive through a red traffic light",
+    "Fixed for bicycles by Junior_Djjr"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2018/11/gta-sa-mod-cleo-sinal-vermelho-red-semaforo-5990032.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/02/LaeOZh0-1012684.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/09/mandamentos-mods-1.jpg"
+  ]
+}

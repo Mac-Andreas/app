@@ -1,0 +1,48 @@
+{
+  "id": "VT-001",
+  "title": "RoSA Project Evolved",
+  "author": "Jéssica Natália",
+  "version": "v1.4",
+  "added": "2026-12-04",
+  "about": "The city, interiors and cutscenes in HD.",
+  "link": "https://www.patreon.com/cw/jessica_natalia/posts?filters%5Btag%5D=RoSA",
+  "download": {
+    "cache": "rosa-project-evolved",
+    "match": "^(?!.*proper.?fixes).*rosa"
+  },
+  "pack": "rosa",
+  "key": "PackRoSA",
+  "covers": [
+    "HD textures for the whole map: Los Santos, San Fierro, Las Venturas and the countryside",
+    "Interiors, cutscenes, vehicles, weapons and pedestrians in HD",
+    "Weapons' and pickups' models redone",
+    "CJ's clothes and tattoos in HD (Proper Player Retex)",
+    "The radar map at 512 px"
+  ],
+  "duplicates": [
+    {
+      "pack": "atmos90s",
+      "text": "Textures of 192 vehicles, paintjobs and cutscene cars, 90s Atmosphere Vehicle Pack's used"
+    },
+    {
+      "pack": "skins",
+      "text": "Its textures for 290 pedestrians and 10 characters' models, while HD Skins' are on"
+    },
+    {
+      "pack": "properfixes",
+      "text": "80 models, most of them weapons and pickups, Proper Fixes' versions used instead"
+    },
+    {
+      "pack": "properfixes",
+      "text": "Its 512 px radar map, Proper Fixes' 256 px one used instead"
+    },
+    {
+      "pack": "interface",
+      "text": "Its radar map, the same 512 px tiles as Appropriate Interface's"
+    }
+  ],
+  "kept": [
+    "The map's, interiors' and cutscenes' textures",
+    "Weapons' textures, and CJ's clothes and tattoos"
+  ]
+}

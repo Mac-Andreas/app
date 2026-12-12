@@ -1,0 +1,27 @@
+{
+  "id": "WO-008",
+  "title": "SADE Big Ear Telescope to SA",
+  "author": "Jéssica Natália",
+  "added": "2026-12-04",
+  "about": "The Big Ear radio telescope from the Definitive Edition, in HD.",
+  "link": "https://www.mixmods.com.br/2022/09/sa-sade-big-ear-telescope-meshsmooth-hd/",
+  "download": {
+    "cache": "sade-big-ear-telescope",
+    "match": "big.?ear"
+  },
+  "pack": "telescope",
+  "key": "PackTelescope",
+  "covers": [
+    "The Big Ear radio telescope in the desert, from the Definitive Edition",
+    "A smoother, more detailed model of the dish"
+  ],
+  "kept": [
+    "All of it: its telescope over Proper Fixes' version"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/09/gta-sa-mod-seti-big-telescope-sade-trilogy-convert-hd-remaster-meshsmooth.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/09/gta-sa-mod-seti-big-telescope-sade-trilogy-convert-hd-remaster.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/09/gta-sa-mod-seti-big-telescope-sade-trilogy-convert-hd-remaster-night-sky.jpg"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "NP-009",
+  "title": "Busy Pedestrians: Peds Events Project",
+  "author": "Artem.1.9.9.6",
+  "added": "2026-12-04",
+  "about": "People busy around the city: shops closing at night, cooks, the LV drive-in.",
+  "link": "https://libertycity.net/files/file199982.html",
+  "status": "Not yet tried in game. Runs on CLEO with CLEO+ (both come with it).",
+  "download": {
+    "cache": "busy-pedestrians",
+    "match": "busy.?pedestrians|peds.?events"
+  },
+  "pack": "busypeds",
+  "key": "PackBusyPeds",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ],
+  "covers": [
+    "People busy around the state: cleaners, street musicians, vendors and builders",
+    "Shops closing at night in the Market area, and gangs playing dice",
+    "The Las Venturas drive-in cinema open at night, with cars and people watching",
+    "Bandits in alleys, a lifeguard at the beach, people on trams and at bus stops",
+    "Postmen with models of their own"
+  ],
+  "kept": [
+    "All of it: its drive-in screen over RoSA's and Proper Fixes' versions"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2023-11/busy-pedestrians-peds-events-project_1767871349_514867.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2023-11/busy-pedestrians-peds-events-project_1723371322_60404.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2023-11/busy-pedestrians-peds-events-project_1723371322_402978.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2023-11/busy-pedestrians-peds-events-project_1723371322_285291.webp"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "VE-003",
+  "title": "VehDeform",
+  "author": "ZZPuma",
+  "added": "2026-12-04",
+  "about": "Vehicles deform where they are hit.",
+  "link": "https://libertycity.net/files/file225219.html",
+  "status": "Implementing (80% done): translated with the game, being tested in it.",
+  "download": {
+    "cache": "plugin-vehdeform",
+    "match": "vehdeform"
+  },
+  "pack": "vehdeform",
+  "key": "PackVehDeform",
+  "covers": [
+    "Vehicles' bodywork bends in where it is hit",
+    "The damage stays until the vehicle is repaired"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2025-06/vehdeform_1750966995_773752.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2025-06/vehdeform_1750966995_704198.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2025-06/vehdeform_1750966995_493277.webp"
+  ]
+}

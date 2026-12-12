@@ -1,0 +1,30 @@
+{
+  "id": "GR-004",
+  "title": "Surrender",
+  "author": "Artem.1.9.9.6 (ArtemQa146)",
+  "version": "v1.1",
+  "added": "2026-12-04",
+  "about": "With one wanted star, stand still near a police officer to give yourself up.",
+  "link": "https://libertycity.net/files/file203320.html",
+  "download": {
+    "cache": "arrest-like-in-gta-4",
+    "match": "arrest.?like.?in.?gta|arrestgtaiv"
+  },
+  "pack": "surrender",
+  "key": "PackSurrender",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ],
+  "covers": [
+    "With one wanted star, stand still near an officer to give yourself up",
+    "Only with no gun or thrown weapon in your hands",
+    "You can change your mind while the arrest plays out"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2024-01/arrest-like-in-gta-4_1706085991_260528.webp"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "QL-014",
+  "title": "Homeless' Insects",
+  "author": "Pylasen",
+  "added": "2026-12-04",
+  "about": "Insects fly around the homeless.",
+  "link": "https://libertycity.net/files/file183260.html",
+  "download": {
+    "cache": "homeless-insects",
+    "match": "homeless.?insects"
+  },
+  "pack": "homelessinsects",
+  "key": "PackHomelessInsects",
+  "covers": [
+    "Flies buzzing around the homeless",
+    "On the 9 homeless people's own models"
+  ],
+  "kept": [
+    "The flies, on HD Skins' tramps too"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_skinpacks/fulls/2022-11/homeless-insects_1667404730_410163.webp",
+    "https://files.libertycity.net/download/gtasa_skinpacks/fulls/2022-11/homeless-insects_1667404730_909352.webp",
+    "https://files.libertycity.net/download/gtasa_skinpacks/fulls/2022-11/homeless-insects_1667404730_562365.webp",
+    "https://files.libertycity.net/download/gtasa_skinpacks/fulls/2022-11/homeless-insects_1667404730_724232.webp"
+  ]
+}

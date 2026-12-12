@@ -1,0 +1,33 @@
+{
+  "id": "QL-012",
+  "title": "3D Weapon Models in Ammu-Nation",
+  "author": "alex59",
+  "added": "2026-12-04",
+  "about": "The weapons on Ammu-Nation's walls as 3D models, not drawings.",
+  "link": "https://libertycity.net/files/file84135.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "ammunation-3d-weapons",
+    "match": "3d.?weapon.?models|ammu.?nation|_ammun\\.zip$"
+  },
+  "pack": "ammuweapons",
+  "key": "PackAmmuWeapons",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "The weapons on Ammu-Nation's walls and counters as 3D models, not drawings",
+    "In every Ammu-Nation shop, put in place by scripts",
+    "The shop's textures with the painted weapons taken off"
+  ],
+  "kept": [
+    "The 3D weapon models on the walls and counters",
+    "Its 48 shop boards without painted guns, over RoSA's painted ones"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2015-01/3d-modeli-oruzhija-v-ammu-nation_1685992957_590609.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2015-01/3d-modeli-oruzhija-v-ammu-nation_1685992957_792274.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2015-01/3d-modeli-oruzhija-v-ammu-nation_1685992957_190044.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2015-01/3d-modeli-oruzhija-v-ammu-nation_1685992957_977029.webp"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "CJ-002",
+  "title": "Ladders Mod",
+  "author": "Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "CJ climbs ladders.",
+  "link": "https://www.mixmods.com.br/2022/11/ladders-mod-subir-escadas/",
+  "download": {
+    "cache": "cleo-ladders",
+    "match": "ladders"
+  },
+  "pack": "ladders",
+  "key": "PackLadders",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "CJ climbs up and down ladders around the map",
+    "With a climbing animation of its own"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/11/gta-sa-ladders-mod-cleo-new-subir-escadas-stairs-anim-sf-airport.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2024/03/unreal-nanite.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2018/08/gta-sa-debug-kit-xbox-8458285.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2025/01/proper_fixes.png"
+  ]
+}

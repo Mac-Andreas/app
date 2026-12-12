@@ -1,0 +1,23 @@
+{
+  "id": "NP-001",
+  "title": "HD Skins Pack",
+  "author": "V@DO$",
+  "added": "2026-12-04",
+  "about": "The city's people as HD models and textures.",
+  "link": "https://www.gtainside.com/sanandreas/skins/other-skins-skin-packs/94757-hd-skin-pack-299-skins-updated",
+  "download": {
+    "cache": "hd-skins-pack-299",
+    "match": "hd.?skins?.?pack|299.?(hd.?)?skins"
+  },
+  "pack": "skins",
+  "key": "NoPackSkins",
+  "default": true,
+  "covers": [
+    "290 of the city's people as HD models with HD textures",
+    "Gangs, police, the army and passers-by",
+    "Some story characters too: Kendl, Emmet, Jizzy, Pulaski, Tenpenny, Truth"
+  ],
+  "images": [
+    "https://www.gtainside.com/img/201608/s/1488415253_a.jpg"
+  ]
+}

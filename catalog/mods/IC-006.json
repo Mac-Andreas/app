@@ -1,0 +1,31 @@
+{
+  "id": "IC-006",
+  "title": "True Classic Main Menu",
+  "author": "Carlos Vice, RamM_LP; TrueMenu: BandemicGTA",
+  "version": "v1.2",
+  "added": "2026-12-05",
+  "about": "TrueMenu's classic look instead of its modern one: the original game's artwork, cursor and map marker.",
+  "link": "https://libertycity.net/files/247527-true-classic-main-menu.html",
+  "missing": "Needs TrueMenu (it goes in TrueMenu's folder), which can't be installed yet.",
+  "download": {
+    "cache": "true-classic-main-menu",
+    "match": "true.?classic"
+  },
+  "pack": "trueclassic",
+  "without": [
+    "truemenu"
+  ],
+  "covers": [
+    "TrueMenu's classic look: the original game's artwork, cursor and map marker",
+    "Seven title-screen pictures, in 2K or 4K"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2026-11/true-classic-sa_1794680336_163693.webp",
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2026-11/true-classic-sa_1794680336_814194.webp",
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2026-11/true-classic-sa_1794680336_824214.webp",
+    "https://files.libertycity.net/download/gtasa_textures/fulls/2026-11/true-classic-sa_1794680336_510105.webp"
+  ]
+}

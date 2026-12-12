@@ -1,0 +1,32 @@
+{
+  "id": "VE-009",
+  "title": "Car Wash",
+  "author": "Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "The 5 car washes work again, as cut from the game.",
+  "link": "https://www.mixmods.com.br/2020/08/car-wash-v2-2-lava-rapido-funcional/",
+  "download": {
+    "cache": "cleo-car-wash",
+    "match": "car.?wash"
+  },
+  "pack": "carwash",
+  "key": "PackCarWash",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ],
+  "covers": [
+    "The 5 car washes work again, as cut from the game",
+    "Drive in, pay $50 and your car comes out clean",
+    "Each marked on the radar with a car icon"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/08/gta-sa-mod-car-wash-lava-rapido-carro-6446487.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/08/gta-sa-mod-car-wash-lava-rapido-carro-3846969.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2024/10/10_gta3_BmzkrTlOVp.jpg"
+  ]
+}

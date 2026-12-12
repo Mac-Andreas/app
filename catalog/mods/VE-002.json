@@ -1,0 +1,29 @@
+{
+  "id": "VE-002",
+  "title": "90s Atmosphere Vehicle Pack Reborn 3",
+  "author": "Firefly, Crowdigger",
+  "added": "2026-12-04",
+  "about": "The city's vehicles replaced with real cars of the nineties, in the cutscenes too.",
+  "link": "https://libertycity.net/files/file129456.html",
+  "download": {
+    "cache": "90s-atmosphere-vehicle-pack",
+    "match": "\\b90.?s.?atmosphere"
+  },
+  "pack": "atmos90s",
+  "key": "PackAtmos90s",
+  "needs": [
+    "vehfuncs"
+  ],
+  "covers": [
+    "About 150 of the state's cars replaced with real cars of the nineties",
+    "Bikes, boats, helicopters, trains and the tram too",
+    "The cutscenes' cars to match",
+    "HD tuning parts in the garages (Wild Upgraded Your Cars 2)"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_globalmods/fulls/2019-08/90s-atmosphere-vehicle-pack-reborn-3_1686002236_944398.webp",
+    "https://files.libertycity.net/download/gtasa_globalmods/fulls/2019-08/90s-atmosphere-vehicle-pack-reborn-3_1686002236_57962.webp",
+    "https://files.libertycity.net/download/gtasa_globalmods/fulls/2019-08/90s-atmosphere-vehicle-pack-reborn-3_1686002236_758638.webp",
+    "https://files.libertycity.net/download/gtasa_globalmods/fulls/2019-08/90s-atmosphere-vehicle-pack-reborn-3_1686002236_682769.webp"
+  ]
+}

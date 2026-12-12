@@ -1,0 +1,30 @@
+{
+  "id": "CE-001",
+  "title": "BulletWorks",
+  "author": "Skive",
+  "version": "v1.9.8",
+  "added": "2026-12-04",
+  "about": "Bullet holes by material, cracked car windows, reloading any time (R) and bullet casings.",
+  "link": "https://libertycity.net/files/gta-san-andreas/246194-bulletworks-shooting-enhancements.html",
+  "download": {
+    "cache": "bulletworks",
+    "match": "bullet.?works"
+  },
+  "pack": "bulletworks",
+  "key": "PackBulletWorks",
+  "covers": [
+    "Bullet holes that match the surface: concrete, metal, wood, glass or flesh",
+    "Cracked car windows where bullets hit",
+    "Reloading at any time",
+    "Bullet casings that drop to the ground"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-10/bulletworks-dopolnenie-strelby-dlja_1793227249_633162.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-10/bulletworks-dopolnenie-strelby_1793902363_547370.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-10/bulletworks-dopolnenie-strelby_1793902363_523273.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-10/bulletworks-dopolnenie-strelby_1793902363_499677.webp"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "NP-003",
+  "title": "Animation Fix",
+  "author": "MMK_033",
+  "added": "2026-12-04",
+  "about": "Everyone's animations fixed: chests, jaws and eyebrows; includes the facial fix.",
+  "link": "https://libertycity.net/files/file113076.html",
+  "status": "Not yet tried in game.",
+  "download": {
+    "cache": "animation-fix",
+    "match": "(?<!facial)(?<!facial.)anim(ation)?.?fix"
+  },
+  "pack": "animfix",
+  "key": "PackAnimFix",
+  "covers": [
+    "63 animations fixed to work right with every character",
+    "No more twisted chests in fights, sneaking, heavy weapons and driving",
+    "Jaws and eyebrows move properly in facial animations",
+    "Includes the facial fix: mouths open properly when people talk"
+  ],
+  "kept": [
+    "All of it, and with Facial Animation Fix on, in one file with its face fixes"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_animations/fulls/2018-01/animation-fix-1-5_1685998886_334693.webp",
+    "https://files.libertycity.net/download/gtasa_animations/fulls/2018-01/animation-fix-1-5_1685998886_944538.webp",
+    "https://files.libertycity.net/download/gtasa_animations/fulls/2018-01/animation-fix-1-5_1685998886_22012.webp",
+    "https://files.libertycity.net/download/gtasa_animations/fulls/2018-01/animation-fix-1-5_1685998886_823561.webp"
+  ]
+}

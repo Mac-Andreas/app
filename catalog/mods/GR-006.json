@@ -1,0 +1,29 @@
+{
+  "id": "GR-006",
+  "title": "Sleep to Save",
+  "author": "Game Scripter",
+  "added": "2026-12-04",
+  "about": "Sleeping at a save point passes the time.",
+  "link": "https://libertycity.net/files/file131867.html",
+  "download": {
+    "cache": "cleo-sleep-to-save",
+    "match": "sleep.?(for|to).?save"
+  },
+  "pack": "sleepsave",
+  "key": "PackSleepSave",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "A marker in almost every safe house: stand on it to sleep and save",
+    "Six hours pass while CJ sleeps",
+    "The save disks are still there too"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2019-10/sleep-for-save-mod_1686002751_509871.webp",
+    "https://files.libertycity.net/download/gtasa_scripts/fulls/2019-10/sleep-for-save-mod_1686002751_614530.webp"
+  ]
+}

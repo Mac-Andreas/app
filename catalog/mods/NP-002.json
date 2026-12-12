@@ -1,0 +1,28 @@
+{
+  "id": "NP-002",
+  "title": "Remastered Cutscene Characters",
+  "author": "Ezekiel and DK22Pac",
+  "added": "2026-12-04",
+  "about": "The story's characters remade in HD.",
+  "link": "https://libertycity.net/files/file132419.html",
+  "download": {
+    "cache": "remastered-cutscene-characters",
+    "match": "remastered.?cutscene|cutscene.?characters"
+  },
+  "pack": "cutscenechars",
+  "key": "PackCutsceneChars",
+  "covers": [
+    "10 story characters remade in HD: Cesar, OG Loc, Big Bear, B Dup, Emmet and others",
+    "Their cutscene models too, 14 of them, with 2048 px textures",
+    "Their mouths move when they talk"
+  ],
+  "kept": [
+    "All of it: its characters over RoSA's, Proper Fixes' and HD Skins' versions"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_skinpacks/fulls/2019-11/cutscene-characters-remastered_1665524033_402397.webp",
+    "https://files.libertycity.net/download/gtasa_skinpacks/fulls/2019-11/cutscene-characters-remastered_1665524033_795550.webp",
+    "https://files.libertycity.net/download/gtasa_skinpacks/fulls/2019-11/cutscene-characters-remastered_1665524033_989324.webp",
+    "https://files.libertycity.net/download/gtasa_skinpacks/fulls/2019-11/cutscene-characters-remastered_1665524033_875619.webp"
+  ]
+}

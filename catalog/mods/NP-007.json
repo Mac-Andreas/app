@@ -1,0 +1,28 @@
+{
+  "id": "NP-007",
+  "title": "Ped Run Fix",
+  "author": "Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "Old people run slowly instead of sprinting; drunks walk right; police panic-run.",
+  "link": "https://www.mixmods.com.br/2022/01/sa-sade-ped-run-fix-corrigir-velhinhas-correndo/",
+  "download": {
+    "cache": "sa-peds-run-fix",
+    "match": "peds?.?run.?fix"
+  },
+  "pack": "pedsrun",
+  "key": "PackPedsRun",
+  "covers": [
+    "Old people run slowly instead of sprinting",
+    "Drunk people walk as drunks do",
+    "Police officers run in a panic when they flee"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/01/meme-gta-logic-cj-grandma-run-old-woman-2511624.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/01/gta-logic-meme-san-andreas-grandma-run-old-ped-cj-mod-fix-4254743.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/01/gta-sa-mod-old-ped-run-fix-animgrp-grandma-sprint-mod-5212925.jpg"
+  ]
+}

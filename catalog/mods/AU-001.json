@@ -1,0 +1,25 @@
+{
+  "id": "AU-001",
+  "title": "Uncompressed SFX Pack",
+  "author": "MrFinger",
+  "added": "2026-12-04",
+  "about": "The game's sound effects uncompressed, as they were recorded.",
+  "link": "https://libertycity.net/files/file141873.html",
+  "download": {
+    "cache": "sa-uncompressed-sfx-pack",
+    "match": "uncompressed.?sfx|sfx.?pack|standard.?sounds.?in.?hd"
+  },
+  "pack": "sounds",
+  "key": "NoPackSounds",
+  "default": true,
+  "covers": [
+    "219 of the game's sound effects as they were recorded, without compression",
+    "Vehicles, footsteps and mission sounds among them"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_sounds/fulls/2020-07/standartnye-zvuki-v-hd-uncompressed-sfx_1686004640_517749.webp"
+  ]
+}

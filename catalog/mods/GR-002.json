@@ -1,0 +1,32 @@
+{
+  "id": "GR-002",
+  "title": "Wanted Star Rules",
+  "author": "Junior_Djjr",
+  "version": "v1.2",
+  "added": "2026-12-04",
+  "about": "Wanted stars for breaking the law, as in the later games (optional).",
+  "link": "https://www.mixmods.com.br/2022/03/rules-mod-estrela-de-procurado-ao-quebrar-leis/",
+  "download": {
+    "cache": "cleo-rules-mod",
+    "match": "rules.?mod"
+  },
+  "pack": "rules",
+  "key": "PackRules",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "A wanted star for speeding, above about 140 km/h",
+    "A wanted star for driving on the pavement too long",
+    "A wanted star for driving an emergency vehicle without the uniform"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/01/gta-logic-meme-san-andreas-grandma-run-old-ped-cj-mod-fix-4254743.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/02/LaeOZh0-1012684.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/09/mandamentos-mods-1.jpg"
+  ]
+}

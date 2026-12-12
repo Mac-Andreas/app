@@ -1,0 +1,28 @@
+{
+  "id": "QL-001",
+  "title": "re:LIT - SA",
+  "author": "luke_slywalker; Proper Fixes, sharkunov's textures",
+  "added": "2026-12-04",
+  "about": "Street lights, neons and lit windows at night, San Fierro first.",
+  "link": "https://libertycity.net/files/file202738.html",
+  "download": {
+    "cache": "relit-sa",
+    "match": "re.?lit"
+  },
+  "pack": "relit",
+  "key": "PackRelit",
+  "covers": [
+    "Street lights, neon signs and lit windows at night",
+    "231 buildings relit, most of them in San Fierro",
+    "New neon signs and lit billboards"
+  ],
+  "kept": [
+    "All of it: its 231 relit buildings over Proper Fixes' versions"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2024-01/relit-san-andreas_1705098826_359853.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2024-01/relit-san-andreas_1705036389_448212.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2024-01/relit-san-andreas_1705036389_78272.webp",
+    "https://files.libertycity.net/download/gtasa_misc/fulls/2024-01/relit-san-andreas_1705036389_355423.webp"
+  ]
+}

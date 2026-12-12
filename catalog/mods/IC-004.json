@@ -1,0 +1,28 @@
+{
+  "id": "IC-004",
+  "title": "GInputSA",
+  "author": "Silent",
+  "added": "2026-12-04",
+  "about": "Xbox and PlayStation pads as on the consoles: buttons, vibration and controls.",
+  "link": "https://libertycity.net/files/file96986.html",
+  "download": {
+    "cache": "ginputsa",
+    "match": "ginput"
+  },
+  "pack": "ginput",
+  "key": "NoPackGInput",
+  "default": true,
+  "covers": [
+    "Xbox and PlayStation pads mapped as on the consoles, Start button included",
+    "Vibration, cut from the computer versions, put back",
+    "Two layouts: the PlayStation 2 one, or one like the later games",
+    "Pad buttons in the help texts, and cheats entered on the pad",
+    "Switches between pad and keyboard by whichever you used last"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2016-08/ginputsa-v1-11-09-02-2016-novye-ikonki_1685995325_221254.webp"
+  ]
+}

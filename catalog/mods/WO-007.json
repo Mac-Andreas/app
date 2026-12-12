@@ -1,0 +1,27 @@
+{
+  "id": "WO-007",
+  "title": "Welcome Las Venturas Sign Remastered",
+  "author": "Andrey 50 AND",
+  "added": "2026-12-04",
+  "about": "The Welcome to Las Venturas sign board, remastered.",
+  "link": "https://www.mixmods.com.br/2018/04/welcome-las-venturas-sign-remastered.html",
+  "download": {
+    "cache": "welcome-las-venturas-sign-hd",
+    "match": "welcome.?las.?venturas"
+  },
+  "pack": "lvsign",
+  "key": "PackLVSign",
+  "covers": [
+    "The Welcome to Las Venturas sign remastered in HD",
+    "New models for the sign, with its collision"
+  ],
+  "kept": [
+    "All of it: its sign over RoSA's and Proper Fixes' versions"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2018/06/gta-sa-san-mod-las-venturas-welcome-sign-1519167.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2018/06/gta-sa-san-mod-las-venturas-welcome-sign-5233361.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2018/07/re4-hd-project-remaster-8323032.jpg"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "CJ-006",
+  "title": "Advanced Aiming Mod",
+  "author": "DK22Pac, with Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "Aiming over CJ's shoulder, as in the sequels.",
+  "link": "https://libertycity.net/files/file145501.html",
+  "download": {
+    "cache": "plugin-aim-over-shoulder",
+    "match": "advanced.?aiming|imcamaim"
+  },
+  "pack": "aimshoulder",
+  "key": "PackAimShoulder",
+  "covers": [
+    "Aiming over CJ's shoulder, as in the later games",
+    "Switch to the other shoulder at any time",
+    "Set up for every weapon"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2020-09/advanced-aiming-mod-v1-4_1686005252_570836.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2020-09/advanced-aiming-mod-v1-4_1686005252_920532.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2020-09/advanced-aiming-mod-v1-4_1686005252_78455.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2020-09/advanced-aiming-mod-v1-4_1686005252_724462.webp"
+  ]
+}

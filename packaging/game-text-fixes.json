@@ -1,0 +1,55 @@
+{
+ "about": "Corrections to the game's text as translated on the player's Mac (scripts/game-text-fix.py, run by scripts/game-language.sh and when the game is made). Vehicle names (the keys data/vehicles.ide names) are names: kept in the game's English in every language but those that spell them out here; texts by their key, per language.",
+ "names": {
+  "hi": {
+   "ADMIRAL": "एडमिरल", "ALPHA": "अल्फ़ा", "AMBULAN": "एम्बुलेंस", "ANDROM": "एंड्रोमाडा", "AT400": "एटी-400",
+   "BAGGAGE": "बैगेज", "BANDITO": "बैंडिटो", "BANSHEE": "बैनशी", "BARRCKS": "बैरक्स", "BEAGLE": "बीगल",
+   "BENSON": "बेन्सन", "BF400": "बीएफ-400", "BFINJC": "बीएफ इंजेक्शन", "BIKE": "बाइक", "BLADE": "ब्लेड",
+   "BLISTAC": "ब्लिस्टा कॉम्पैक्ट", "BLOODRA": "ब्लडरिंग बैंगर", "BMX": "बीएमएक्स", "BOBCAT": "बॉबकैट",
+   "BOXBURG": "बॉक्सविल", "BOXVILL": "बॉक्सविल", "BRAVURA": "ब्रावुरा", "BROADWY": "ब्रॉडवे", "BUCCANE": "बकैनियर",
+   "BUFFALO": "बफ़ेलो", "BULLET": "बुलेट", "BURRITO": "बुरिटो", "BUS": "बस", "CABBIE": "कैबी", "CADDY": "कैडी",
+   "CADRONA": "कैड्रोना", "CAMPER": "कैंपर", "CARGOBB": "कार्गोबॉब", "CEMENT": "सीमेंट ट्रक", "CHEETAH": "चीता",
+   "CLOVER": "क्लोवर", "CLUB": "क्लब", "COACH": "कोच", "COASTG": "कोस्टगार्ड", "COMBINE": "कंबाइन हार्वेस्टर",
+   "COMET": "कॉमेट", "CROPDST": "क्रॉपडस्टर", "DFT30": "डीएफटी-30", "DINGHY": "डिंगी", "DOZER": "डोज़र",
+   "DUMPER": "डंपर", "DUNE": "ड्यून", "ELEGANT": "एलिगेंट", "ELEGY": "एलेजी", "ENFORCR": "एनफ़ोर्सर",
+   "ESPERAN": "एस्पेरांतो", "EUROS": "यूरोस", "FAGGIO": "फ़ैजियो", "FBIRANC": "एफबीआई रैंचर", "FBITRUK": "एफबीआई ट्रक",
+   "FCR900": "एफसीआर-900", "FELTZER": "फ़ेल्टज़र", "FIRELA": "फ़ायर ट्रक", "FIRETRK": "फ़ायर ट्रक", "FLASH": "फ़्लैश",
+   "FLATBED": "फ़्लैटबेड", "FORKLFT": "फ़ोर्कलिफ़्ट", "FORTUNE": "फ़ॉर्च्यून", "FREEWAY": "फ़्रीवे", "FREIGHT": "फ़्रेट",
+   "FRFLAT": "फ़्रेट", "GLENDAL": "ग्लेनडेल", "GLENSHI": "ग्लेनडेल", "GREENWO": "ग्रीनवुड", "HERMES": "हर्मीस",
+   "HOTDOG": "हॉटडॉग", "HOTKNIF": "हॉटनाइफ़", "HOTRINA": "हॉटरिंग रेसर", "HOTRINB": "हॉटरिंग रेसर",
+   "HOTRING": "हॉटरिंग रेसर", "HPV1000": "एचपीवी1000", "HUNTER": "हंटर", "HUNTLEY": "हंटले", "HUSTLER": "हसलर",
+   "HYDRA": "हाइड्रा", "INFERNU": "इनफ़र्नस", "INTRUDR": "इंट्रूडर", "JESTER": "जेस्टर", "JETMAX": "जेटमैक्स",
+   "JOURNEY": "जर्नी", "KART": "कार्ट", "LANDSTK": "लैंडस्टॉकर", "LAUNCH": "लॉन्च", "LEVIATH": "लेविएथन",
+   "LINERUN": "लाइनरनर", "MAJESTC": "मैजेस्टिक", "MANANA": "मनाना", "MARQUIS": "मार्क्विस", "MAVERIC": "मैवरिक",
+   "MERIT": "मेरिट", "MESAA": "मेसा", "MONSTA": "मॉन्स्टर", "MONSTB": "मॉन्स्टर", "MONSTER": "मॉन्स्टर",
+   "MOONBM": "मूनबीम", "MOWER": "मोवर", "MTBIKE": "माउंटेन बाइक", "MULE": "म्यूल", "NEBULA": "नेब्युला",
+   "NEVADA": "नेवाडा", "NEWSVAN": "न्यूज़वैन", "NRG500": "एनआरजी-500", "OCEANIC": "ओशियानिक", "PACKER": "पैकर",
+   "PATRIOT": "पैट्रियट", "PCJ600": "पीसीजे-600", "PEREN": "पेरेनियल", "PETROL": "टैंकर", "PETROTR": "पेट्रोल ट्रक",
+   "PHOENIX": "फ़ीनिक्स", "PICADOR": "पिकाडोर", "PIZZABO": "पिज़्ज़ाबॉय", "POLICAR": "पुलिस", "POLMAV": "पुलिस मैवरिक",
+   "PONY": "पोनी", "PREDATR": "प्रीडेटर", "PREMIER": "प्रीमियर", "PREVION": "प्रीवियन", "PRIMO": "प्राइमो",
+   "QUAD": "क्वाडबाइक", "RAINDNC": "रेनडांस", "RANCHER": "रैंचर", "RANGER": "रेंजर", "RCBANDT": "आरसी बैंडिट",
+   "RCBARON": "आरसी बैरन", "RCCAM": "आरसी कैम", "RCGOBLI": "आरसी गॉब्लिन", "RCRAIDE": "आरसी रेडर",
+   "RCTIGER": "आरसी टाइगर", "RDTRAIN": "रोडट्रेन", "REEFER": "रीफ़र", "REGINA": "रेजिना", "REMING": "रेमिंगटन",
+   "RHINO": "राइनो", "ROMERO": "रोमेरो", "RUMPO": "रम्पो", "RUSTLER": "रस्लर", "SABRE": "सेबर", "SADLER": "सैडलर",
+   "SADLSHI": "सैडलर", "SANCHEZ": "सांचेज़", "SANDKIN": "सैंडकिंग", "SANMAV": "न्यूज़ चॉपर", "SAVANNA": "सवाना",
+   "SEASPAR": "सीस्पैरो", "SECURI": "सिक्योरिकार", "SENTINL": "सेंटिनल", "SHAMAL": "शामल", "SKIMMER": "स्किमर",
+   "SLAMVAN": "स्लैमवैन", "SOLAIR": "सोलेयर", "SPARROW": "स्पैरो", "SPEEDER": "स्पीडर", "SQUALO": "स्क्वालो",
+   "STAFFRD": "स्टैफ़र्ड", "STALION": "स्टैलियन", "STRATUM": "स्ट्रेटम", "STREAK": "ब्राउन स्ट्रीक",
+   "STREAKC": "ब्राउन स्ट्रीक", "STRETCH": "स्ट्रेच", "STUNT": "स्टंटप्लेन", "SULTAN": "सुल्तान", "SUNRISE": "सनराइज़",
+   "SUPERGT": "सुपर जीटी", "SWATVAN": "स्वाट", "SWEEPER": "स्वीपर", "TAHOMA": "ताहोमा", "TAMPA": "टैम्पा",
+   "TAXI": "टैक्सी", "TOPFUN": "बर्कली की आरसी वैन", "TORNADO": "टॉरनेडो", "TOWTRUK": "टो ट्रक", "TRACTOR": "ट्रैक्टर",
+   "TRAM": "ट्राम", "TRASHM": "ट्रैशमास्टर", "TROPIC": "ट्रॉपिक", "TUG": "टग", "TURISMO": "टुरिस्मो",
+   "URANUS": "यूरेनस", "UTILITY": "यूटिलिटी वैन", "VINCENT": "विंसेंट", "VIRGO": "वर्गो", "VOODOO": "वूडू",
+   "VORTEX": "वॉर्टेक्स", "WALTON": "वॉल्टन", "WASHING": "वॉशिंगटन", "WHOOPEE": "मिस्टर हूपी", "WILLARD": "विलार्ड",
+   "WINDSOR": "विंडसर", "YANKEE": "यैंकी", "YOSEMIT": "योसेमिटी", "ZR350": "ज़ेडआर-350"
+  }
+ },
+ "texts": {
+  "hi": {
+   "MAIN": {
+    "DEAD": "मारे गए",
+    "CHEAT1": "चीट चालू"
+   }
+  }
+ }
+}

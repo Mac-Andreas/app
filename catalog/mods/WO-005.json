@@ -1,0 +1,31 @@
+{
+  "id": "WO-005",
+  "title": "Wind Farm Mod",
+  "author": "Junior_Djjr; models Sket_h, Jéssica Natália",
+  "added": "2026-12-04",
+  "about": "Turning wind turbines in the countryside.",
+  "link": "https://www.mixmods.com.br/2022/09/sa-wind-farm-mod-cata-ventos-eolicos/",
+  "download": {
+    "cache": "cleo-wind-farm",
+    "match": "wind.?farm"
+  },
+  "pack": "windfarm",
+  "key": "PackWindFarm",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ],
+  "covers": [
+    "Wind turbines with turning blades in the countryside",
+    "Seen from afar, with distant versions of them"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/09/gta-sa-mod-wind-farm-mod-1.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/09/gta-sa-mod-wind-farm-mod-2.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2021/11/gta-sa-mod-proper-hd-retex-textures-remaster-interior-3832160.jpg"
+  ]
+}

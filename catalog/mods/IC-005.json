@@ -1,0 +1,33 @@
+{
+  "id": "IC-005",
+  "title": "TrueMenu",
+  "author": "BandemicGTA",
+  "version": "v1.2",
+  "added": "2026-12-05",
+  "about": "New title, pause and save menus: a bigger map, save previews, autosave, a 100% checklist, CJ in 3D on the stats screen.",
+  "link": "https://libertycity.net/files/gta-san-andreas/247384-truemenu-a-modern-sa-menu.html",
+  "missing": "Not installable yet: it draws its text with Windows fonts (GDI glyph outlines) and its save previews with Windows Imaging Component, which MacAndreas doesn't have, and it replaces the menus MacAndreas's own quit, pause and translated text use.",
+  "download": {
+    "cache": "truemenu",
+    "match": "true.?menu"
+  },
+  "pack": "truemenu",
+  "without": [
+    "trueclassic"
+  ],
+  "covers": [
+    "New title, pause and save menus, for mouse, keyboard and pad",
+    "A bigger map, with a haze over places you haven't been",
+    "Save previews, autosave and a 100% checklist kept with each save",
+    "CJ in 3D on the stats screen",
+    "Two looks, Classic and Special Edition, and menu music"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-11/truemenu-a-modern-sa-menu_1794529193_61621.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-11/truemenu-a-modern-sa-menu_1794529193_845762.webp",
+    "https://files.libertycity.net/download/gtasa_asi/fulls/2026-11/truemenu-a-modern-sa-menu_1794529193_366523.webp"
+  ]
+}

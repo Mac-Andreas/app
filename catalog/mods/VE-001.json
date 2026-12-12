@@ -1,0 +1,30 @@
+{
+  "id": "VE-001",
+  "title": "Revamped Vehicles Project",
+  "author": "KiloRyu and team",
+  "added": "2026-12-04",
+  "about": "The vehicles remade in HD, in its ReSmooth set.",
+  "link": "https://kiloryumods.my.canva.site/revampedvehiclesproject",
+  "download": {
+    "cache": "revamped-vehicles-project",
+    "match": "revamped.?vehicles.?project"
+  },
+  "pack": "rvp",
+  "key": "PackRVP",
+  "needs": [
+    "vehfuncs"
+  ],
+  "without": [
+    "atmos90s"
+  ],
+  "covers": [
+    "54 of the state's vehicles remade in HD, in its ReSmooth set, the newest",
+    "53 tuning parts remade for the garages",
+    "Working indicators, brake and reverse lights, sirens and gauges (with ModelExtras, which comes with it)",
+    "Moving parts and extras on the cars (with VehFuncs)",
+    "Its handling and colours for the remade vehicles"
+  ],
+  "kept": [
+    "All of it: its vehicles are used over Proper Fixes' own"
+  ]
+}

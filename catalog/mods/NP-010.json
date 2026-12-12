@@ -1,0 +1,31 @@
+{
+  "id": "NP-010",
+  "title": "NPC Traffic on Dirt Roads",
+  "author": "Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "Traffic on the countryside's dirt roads.",
+  "link": "https://www.mixmods.com.br/2022/09/sa-cars-on-dirt-roads-mod/",
+  "status": "Implementing (80% done): runs on CLEO, being tested in the game.",
+  "download": {
+    "cache": "cleo-cars-on-dirt-roads",
+    "match": "cars.?on.?dirt"
+  },
+  "pack": "dirtroads",
+  "key": "PackDirtRoads",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "Traffic on the countryside's dirt roads",
+    "Cars now use the dirt roads, which the game left without traffic"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/09/gta-sa-mod-cars-on-dirt-roads-estradas-vehicles-cleo-1024x666.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/09/gta-sa-mod-cars-on-dirt-roads-estradas-vehicles-cleo.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/04/gta-sa-mod-gta-v-converted-vehicles-cars-carros-convertidos-1-5114037.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2022/08/gta-sa-mod-sade-definitive-trilogy-roads-hd-hq-textures-classic-conversion-3.jpg"
+  ]
+}

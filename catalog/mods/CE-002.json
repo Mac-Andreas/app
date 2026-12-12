@@ -1,0 +1,29 @@
+{
+  "id": "CE-002",
+  "title": "Combat FX Upgrade",
+  "author": "WarButler; EnhanceFX: Junior_Djjr",
+  "added": "2026-12-04",
+  "about": "Muzzle flashes, impacts, blood and explosions remade.",
+  "link": "https://www.mixmods.com.br/2020/03/combat-fx-upgrade-novos-efeitos-hd/",
+  "status": "Implementing (80% done): translated with the game, being tested in it.",
+  "download": {
+    "cache": "plugin-combat-fx-upgrade",
+    "match": "combat.?fx"
+  },
+  "pack": "combatfx",
+  "key": "PackCombatFX",
+  "covers": [
+    "Muzzle flashes, bullet impacts, blood and explosions remade",
+    "New fire, smoke and particle effects",
+    "Blood drops and headshot effects"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "images": [
+    "https://www.mixmods.com.br/wp-content/uploads/2022/10/mxmlogo200.png",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/03/gta-sa-mod-combat-fx-effects-hd-mod-4132374.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2020/03/gta-sa-mod-combat-fx-effects-hd-mod-8327277.jpg",
+    "https://www.mixmods.com.br/wp-content/uploads/2023/02/jogo-gta-brasileiro-impunes-2nibble-devlog-bicicleta-empinando.jpg"
+  ]
+}
