@@ -1,8 +1,21 @@
 # Changelog
 
+## 1.21.0 (12 Dec 2026)
+
+SkyGfx Extended.
+
 ## 1.20.0 (12 Dec 2026)
 
 The game runs faster.
+
+- 1.20.1: Saves load again with Project 2DFX on: it's held at v4.4, which MacAndreas now carries. The cleanup had deleted v4.4 as older, and the newer build installed without its settings, which crashed the game as a save loaded. Update, then Recompile.
+- 1.20.2: The game runs about a quarter faster than two builds ago, and its slowest moments far more so: its floating-point maths now runs in the Mac's single precision, still rounded exactly as the original, and a Recompile is quicker. Recompile to get it.
+- 1.20.3: Thirteen more mods are Ready, each seen working in the game; Izzy's Lively Vehicle Physics now warns that it crashes the game now and then with cars about, out of town, so leave it off for now.
+- 1.20.4: Izzy's Lively Vehicle Physics no longer crashes the game with cars about: its breakable glass is kept off, which was what crashed it. Install Mods or Recompile to get it.
+- 1.20.5: Buildings and trees in the distance no longer flicker with Project 2DFX on: its view-distance changer drew them further than the game keeps them loaded, so it stays off (its lights stay). Install Mods to get it.
+- 1.20.6: Eight more mods are Ready, each seen working in the game: Fair Police, Wanted Star for Crossing Red Light, Surrender, Sleep to Save, Open Door Animation, Lively Trailers, Homeless' Insects and UFO Photos (Xbox).
+- 1.20.7: Street lamps light the pavement under them at night, the game's window can't be dragged smaller than 640 by 360, The Birds Update finds its bird textures, and AnimatedAC is Ready. Install Mods brings the lamps; Recompile the rest.
+- 1.20.8: The Birds Update's birds fly with 3D Birds on: 3D Birds draws them with their own wings now (it read the wrong half of their textures, so they were invisible). Recompile to get it.
 
 ## 1.19.0 (11 Dec 2026)
 
