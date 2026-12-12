@@ -1,8 +1,20 @@
 # Changelog
 
+## 1.20.0 (12 Dec 2026)
+
+The game runs faster.
+
 ## 1.19.0 (11 Dec 2026)
 
 A mod's dropdown: its pictures and files.
+
+- 1.19.1: Rain putting fires out has a switch for multiplayer under the Mac Essentials Patch, off unless chosen: started for multiplayer, fires burn as in the other players' games (out in yours, they'd still burn in theirs). Logs on the line with Recompile and Play, Copy and Newest beside it while it's open. Their words in every language
+- 1.19.2: A double-click on the title bar does what the Mac's setting says (zoom, minimise or nothing), in MacAndreas and in the game. MacAndreas's own transparent title bar never got one. The game goes between filling the screen and a smaller window; only a left double-click there while it doesn't hold the pointer, never a right double-click or one while playing. A click on the game's title bar that brings it forward leaves the pointer free until a click in the game
+- 1.19.3: The build Play starts (which MacAndreas made it, and when) is shown over Recompile and Play instead of under them, and hidden while there is no game
+- 1.19.4: The build Play starts sits on the same line as the words on the left of the card, which wrap before it, instead of on a line of its own
+- 1.19.5: Drops on Screen: one row, off unless turned on, with Blood drops and Water drops under it, both drawn by RainFX, which now puts blood on the screen when someone is shot or cut close to the camera; the other drops that flickered never show. MacAndreas opens at its smallest, a title bar double-click fills the screen. Play shows the build it starts under its title; the Build card's lines about recompiling and when it was last built are gone. Your game's installs sit under the folder box's words with a Selected button. Mods switched off or removed no longer keep their unpacked files, and the full copy of a reduced texture pack is removed once its reduced copy is made. Their words in every language
+- 1.19.6: MacAndreas removes what earlier versions left behind that nothing reads now: the old patches, downloads and tools folders, downloads of mods no longer in the list, and older copies of the plugins it carries. Clear Cache's downgraded copy is cleared again, and it can clear the unpacked mods and the older builds. Their words in every language
+- 1.19.7: A Recompile moves the game into Applications instead of leaving a copy of it in the build folder, and MacAndreas deletes the copies earlier versions left there as it opens (never while a build runs). Downloads of mods MacAndreas no longer has are deleted after each build.
 
 ## 1.18.0 (10 Dec 2026)
 
