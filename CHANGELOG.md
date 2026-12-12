@@ -1,8 +1,15 @@
 # Changelog
 
+## 1.22.0 (12 Dec 2026)
+
+SpatialSound: 3D sound on headphones.
+
 ## 1.21.0 (12 Dec 2026)
 
 SkyGfx Extended.
+
+- 1.21.1: About a third faster at busy spots and many times faster around fires; old builds and mod versions are kept only if you choose (App Settings, Previous Versions, asked once) and never when space is short; the Mods tab fetches no pictures and its dropdowns open under the row; TrueMenu is taken out for now; Combat FX Upgrade, Move Head, New Air Conditioners, 3D Weapons in Ammu-Nation and LocalDent are Ready. Recompile to get it.
+- 1.21.2: SkyGfx Extended is the one SkyGfx now, on unless you turn it off: the original SkyGfx is no longer a choice (its files still come with Extended), all of SkyGfx's settings are behind Extended's Settings button, with two of its own, Wind on every plant and Distant models in reflections. If you had either SkyGfx on, it stays on. Recompile to get it.
 
 ## 1.20.0 (12 Dec 2026)
 
