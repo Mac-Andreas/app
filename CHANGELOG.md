@@ -1,8 +1,15 @@
 # Changelog
 
+## 1.23.0 (13 Dec 2026)
+
+Opt-in anonymous usage stats.
+
 ## 1.22.0 (12 Dec 2026)
 
 SpatialSound: 3D sound on headphones.
+
+- 1.22.1: TrueMenu and True Classic are back in the Mods tab, being tested in the game: one look or the other (switching one on switches the other off), True Classic laid over TrueMenu's files with its 4K pictures on a high-resolution display (else 2K), compressed. The game gains what TrueMenu needs from it: writing into its own folder, the window's monitor, the screen's picture read back for its blurred menus; with it, closing the window asks before quitting, its Invert Mouse no longer switches Streamer Mode, and its menus show the game's own text. Recompile to get it.
+- 1.22.2: SpatialSound in the Mods tab: 3D sound on headphones, off until you turn it on
 
 ## 1.21.0 (12 Dec 2026)
 
