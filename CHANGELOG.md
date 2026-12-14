@@ -1,8 +1,17 @@
 # Changelog
 
+## 1.24.0 (14 Dec 2026)
+
+Mod Files: choose which mod's file is used.
+
 ## 1.23.0 (13 Dec 2026)
 
 Opt-in anonymous usage stats.
+
+- 1.23.6: The usage stats question is wider, its words in a few long lines
+- 1.23.7: Plugins' hooks that are put in at the menu and taken out once they've run are kept in the game too
+- 1.23.8: MacAndreas checks for updates every hour while it's open, and test runs leave the player's settings alone
+- 1.23.9: A pointer that isn't a texture is drawn as no texture: breakable car glass no longer crashes the drawing
 
 ## 1.22.0 (12 Dec 2026)
 
