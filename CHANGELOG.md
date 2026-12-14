@@ -1,8 +1,15 @@
 # Changelog
 
+## 1.25.0 (14 Dec 2026)
+
+Frame rates per chip; the scoreboard.
+
 ## 1.24.0 (14 Dec 2026)
 
 Mod Files: choose which mod's file is used.
+
+- 1.24.1: Ragdoll Bullet Physics works: its engine is started as its loader does, and its physics keeps pace with the game
+- 1.24.2: The Build card shows a spinner while it works, says which tool is updating, and says what Download gets
 
 ## 1.23.0 (13 Dec 2026)
 
