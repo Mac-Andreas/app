@@ -1,8 +1,14 @@
 # Changelog
 
+## 1.27.0 (17 Dec 2026)
+
+A save's stats, slot numbers and moving between slots.
+
 ## 1.26.0 (17 Dec 2026)
 
 Savegames and Log tabs.
+
+- 1.26.1: Savegames come from their own list of clean saves; a save with cheats used says so, and one isn't offered for download
 
 ## 1.25.0 (14 Dec 2026)
 
