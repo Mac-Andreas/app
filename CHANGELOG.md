@@ -1,8 +1,23 @@
 # Changelog
 
+## 1.26.0 (17 Dec 2026)
+
+Savegames and Log tabs.
+
 ## 1.25.0 (14 Dec 2026)
 
 Frame rates per chip; the scoreboard.
+
+- 1.25.1: The time left rises when the work turns out longer, sharing turned off deletes your Mac's stats, the Mods tab responds faster, and needed mods show as pills
+- 1.25.2: Recompile keeps one option in its menu: Fresh Recompile
+- 1.25.3: Vehicle Sound Revamped and Rain Audio Fix are ready: their sound checked in the game
+- 1.25.4: Ragdoll Bullet Physics is ready: bodies fall and are thrown by gunfire and blasts in the game
+- 1.25.5: A notice before MacAndreas downloads something it doesn't ship: where it comes from, for personal use, your responsibility
+- 1.25.6: Build card says what it will do: Install Mods or Apply Changes with the change named, Recompile in its menu, why it waits; build sizes; sleep and wake in the log; Done in counts awake time
+- 1.25.7: Fog and lamps as they are, and the game saves again: fog no longer glares or stops the game, a save no longer does, subtitles on, the intro once, English by default, the FPS counter's corner
+- 1.25.8: TrueMenu's cut-off texts fit: Menu style and Resolution; a log of what changes the game window's size, and a trackpad's zoom gestures kept from it
+- 1.25.9: The hidden pointer stays in the picture while the game holds it, so quick clicks can't reach the title bar; compiles run at high priority when Compiler Settings are at their most
+- 1.25.10: TrueMenu's tabs change with the Tab key (Shift+Tab back), and its legend says so
 
 ## 1.24.0 (14 Dec 2026)
 
