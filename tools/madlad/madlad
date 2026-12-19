@@ -1,0 +1,51 @@
+#!/bin/sh
+# madlad: runs madlad.py (next to this script) with a Python 3.10 or later: the private venv's, $MADLAD_PYTHON,
+# Homebrew's or python.org's. For --setup on a Mac with none of those, a standalone CPython
+# (python-build-standalone, 25 MB, pinned and checked by SHA-256) is fetched into $MADLAD_HOME/python.
+# Nothing is installed system-wide; everything lives in $MADLAD_HOME (see madlad.py).
+set -eu
+HERE=$(cd "$(dirname "$0")" && pwd)
+MADLAD_HOME=${MADLAD_HOME:-"$HOME/Library/Application Support/MacAndreas/madlad"}
+export MADLAD_HOME
+PBS_URL="https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.12.16%2B20261201-aarch64-apple-darwin-install_only_stripped.tar.gz"
+PBS_SHA256=36a3944fac60849b70a557f7b3ae6bbe71ffd8776a903b836e9517067de83f65
+
+usable() { [ -n "$1" ] && [ -x "$1" ] && "$1" -c 'import sys; sys.exit(sys.version_info < (3, 10))' >/dev/null 2>&1; }
+
+for py in "$MADLAD_HOME/venv/bin/python3" "${MADLAD_PYTHON:-}" "$MADLAD_HOME/python/bin/python3" \
+    /opt/homebrew/bin/python3.12 /opt/homebrew/bin/python3.13 /opt/homebrew/bin/python3.11 /opt/homebrew/bin/python3.10 \
+    /usr/local/bin/python3.12 /usr/local/bin/python3.13 /usr/local/bin/python3.11 /usr/local/bin/python3.10 \
+    /Library/Frameworks/Python.framework/Versions/3.12/bin/python3 /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 \
+    /opt/homebrew/bin/python3 /usr/local/bin/python3; do
+    if usable "$py"; then exec "$py" -I "$HERE/madlad.py" "$@"; fi
+done
+# Apple's /usr/bin/python3 only when the command line tools are there (else it opens an install prompt).
+if xcode-select -p >/dev/null 2>&1 && usable /usr/bin/python3; then exec /usr/bin/python3 -I "$HERE/madlad.py" "$@"; fi
+
+mode=translate
+for a in "$@"; do
+    case "$a" in --setup|--download) mode=setup ;; --list) mode=list ;; esac
+done
+case "$mode" in
+setup)
+    if [ "$(/usr/sbin/sysctl -n hw.optional.arm64 2>/dev/null)" != 1 ]; then
+        echo "madlad: MLX needs an Apple silicon Mac (M1 or later)" >&2; exit 3
+    fi
+    mkdir -p "$MADLAD_HOME"
+    tmp="$MADLAD_HOME/python.tar.gz.part"
+    echo "fetching a private Python 3.12 (25 MB) into $MADLAD_HOME/python" >&2
+    /usr/bin/curl -fsSL --retry 3 -o "$tmp" "$PBS_URL" || { echo "madlad: could not download Python" >&2; exit 1; }
+    if [ "$(/usr/bin/shasum -a 256 "$tmp" | cut -d' ' -f1)" != "$PBS_SHA256" ]; then
+        rm -f "$tmp"; echo "madlad: the Python download does not match its SHA-256" >&2; exit 1
+    fi
+    rm -rf "$MADLAD_HOME/python"
+    /usr/bin/tar -xzf "$tmp" -C "$MADLAD_HOME" && rm -f "$tmp"   # the archive holds python/
+    exec "$MADLAD_HOME/python/bin/python3" -I "$HERE/madlad.py" "$@"
+    ;;
+list)   # no Python yet: the table as it is, nothing installed
+    grep '^{' "$HERE/languages.json" | sed -e 's/},*$/, "status": "needs-download"}/' -e 's/"tag": \("[^"]*"\), "name": \("[^"]*"\)/"name": \2, "tag": \1/'
+    ;;
+*)
+    echo "madlad: MADLAD-400 is not set up on this Mac; run: madlad --setup (about 2.3 GB)" >&2; exit 2
+    ;;
+esac

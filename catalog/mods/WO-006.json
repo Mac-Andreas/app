@@ -1,0 +1,28 @@
+{
+  "id": "WO-006",
+  "title": "Smoke in Factory Pipes",
+  "author": "Firefly",
+  "added": "2026-12-04",
+  "about": "Smoke rising from the factories' chimneys.",
+  "link": "https://libertycity.net/files/file112783.html",
+  "download": {
+    "cache": "smoke-in-factory-pipes",
+    "match": "smoke.?in.?factory"
+  },
+  "pack": "factorysmoke",
+  "key": "PackFactorySmoke",
+  "covers": [
+    "Smoke rising from 50 factory chimneys and pipes",
+    "Most of them in Las Venturas, some in San Fierro"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "fps": {
+    "avg": 71.0,
+    "low": 53.5,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

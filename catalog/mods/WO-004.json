@@ -1,0 +1,33 @@
+{
+  "id": "WO-004",
+  "title": "Santa Maria Pier Extended",
+  "author": "Junior_Djjr; models Zeneric, Smilegate, Jéssica Natália",
+  "added": "2026-12-04",
+  "about": "The pier extended: Ferris wheel, carousel, ticket stand and fences.",
+  "link": "https://www.mixmods.com.br/2022/12/sa-santa-maria-pier-extended/",
+  "download": {
+    "cache": "cleo-santa-maria-pier",
+    "match": "santa.?maria.?pier"
+  },
+  "pack": "pier",
+  "key": "PackPier",
+  "needs": [
+    "cleo",
+    "cleoplus",
+    "properfixes"
+  ],
+  "covers": [
+    "The Santa Maria pier extended, with a turning Ferris wheel",
+    "A carousel, a ticket stand and 3D fences along the pier"
+  ],
+  "kept": [
+    "All of it: its pier pieces over Proper Fixes' versions"
+  ],
+  "fps": {
+    "avg": 64.2,
+    "low": 53.6,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

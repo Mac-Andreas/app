@@ -1,0 +1,25 @@
+{
+  "id": "AU-004",
+  "title": "Rain Audio Fix",
+  "author": "LINK/2012 and Junior_Djjr (sounds: Ezekiel)",
+  "added": "2026-12-04",
+  "about": "Rain heard on roofs, cars and the ground, indoors muffled.",
+  "link": "https://www.mixmods.com.br/2019/07/rain-audio-fix-novos-sons-para-chuva/",
+  "download": {
+    "cache": "cleo-rain-audio-fix",
+    "match": "rain.?audio"
+  },
+  "pack": "rainaudio",
+  "key": "PackRainAudio",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "Rain heard on roofs, cars and the ground",
+    "Rain muffled when you are indoors",
+    "New rain sounds"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
+}
