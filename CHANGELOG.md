@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.1.0 (19 Dec 2026)
+
+Graphics: Render Scale sharpens the picture up to your screen (FidelityFX Super Resolution) and keeps the window's size; antialiasing does its work once per frame; Frame Generation is one switch and rests when the game is fast enough without it; the game no longer freezes for good while it loads a file; no more wait of 14 ms in every frame with SilentPatch off; Recompile after updating the supporting tools no longer makes a game that crashes.
+
 ## 2.0.0 (19 Dec 2026)
 
 A new look in light and dark, with the tabs down the side and one search for everything in the app; a new icon; Select File for a mod you have downloaded; a website opens only after you say yes; tabs in Mods, Game Settings, App Settings, Analytics and About; a search in Analytics; an Accessibility tab; Analytics shows each run's graphics settings and each chip's shortest build.
