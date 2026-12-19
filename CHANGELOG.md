@@ -1,8 +1,27 @@
 # Changelog
 
+## 2.0.0 (19 Dec 2026)
+
+A new look in light and dark, with the tabs down the side and one search for everything in the app; a new icon; Select File for a mod you have downloaded; a website opens only after you say yes; tabs in Mods, Game Settings, App Settings, Analytics and About; a search in Analytics; an Accessibility tab; Analytics shows each run's graphics settings and each chip's shortest build.
+
 ## 1.27.0 (17 Dec 2026)
 
 A save's stats, slot numbers and moving between slots.
+
+- 1.27.1: Savegames: a Refresh button, and the list fetched again every 30 minutes
+- 1.27.2: Savegames: the Download button's icon reads at its size
+- 1.27.3: Versions: every commit has one (major.minor.fix), the public history is a commit per version on its day with the changelog, and each version keeps its release
+- 1.27.4: Older builds are named by their version (v1.25.7 (Build 231)) in the runs, the builds list and the update notices
+- 1.27.5: The app gives versions without build numbers; a save already in a slot isn't offered as a download; each .0 version keeps its download on its own release
+- 1.27.6: Log: each run's dropdown lists the mods it was played with and the frames a second measured with each
+- 1.27.7: Log: each version's latest and fastest build in the scoreboard; solo test runs are marked and give each mod's frames a second
+- 1.27.8: The menu bar item is a white mark of the icon's letters, the size of the bar's other items
+- 1.27.9: Resume Compiling isn't offered after an update; Disable All turns off held mods and Translations; a mod's name is never cut for what it needs; Revamped Vehicles Project taken out
+- 1.27.10: The records are locked: encrypted and signed (ML-DSA); vehicles take the engine sounds Vehicle Sound Revamped means them to have; the game's menu bar items are white marks; each mod's frame rate measured alone, in the catalogue; Move Head installs alone
+- 1.27.11: What's New beside the version: this version's changes and the versions before; two functions the game reached minutes into a run are in it; 90s Atmosphere Vehicle Pack brings CLEO; savegames and multiplayer are for 2.0
+- 1.27.12: Move Head's, Facial Animation Fix's and 90s Atmosphere Vehicle Pack's frame rates in the catalogue
+- 1.27.13: Multiplayer and Savegames wait for version 2: their tabs are hidden until then; the game's menu bar opens the right tab
+- 1.27.14: Tabs open at once: every page stays laid out; About says what's new in this version; About's descriptions wrap
 
 ## 1.26.0 (17 Dec 2026)
 
