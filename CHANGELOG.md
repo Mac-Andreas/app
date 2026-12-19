@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0 (19 Dec 2026)
+
+Speed: each frame takes about a third less work, so the game runs faster and cooler (the graphics chip's commands are prepared on another core, unchanged models stay on the graphics chip, calls between the game's functions carry only what is used, and the radio's file is no longer opened every frame); much less memory with HD textures; the game no longer closes by itself when the moon comes into view with SkyGfx Extended on, as it did after dying; Recompile no longer stops after Homebrew updates FFmpeg; the update's notice sits over App Settings; the footer's two bars line up; a full Recompile once.
+
 ## 2.1.0 (19 Dec 2026)
 
 Graphics: Render Scale sharpens the picture up to your screen (FidelityFX Super Resolution) and keeps the window's size; antialiasing does its work once per frame; Frame Generation is one switch and rests when the game is fast enough without it; the game no longer freezes for good while it loads a file; no more wait of 14 ms in every frame with SilentPatch off; Recompile after updating the supporting tools no longer makes a game that crashes.
