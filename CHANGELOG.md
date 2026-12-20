@@ -1,8 +1,14 @@
 # Changelog
 
+## 2.5.0 (20 Dec 2026)
+
+What's New is a book for each version: an overview, then a page for each change with a picture or its figures; updates beside the version, with a question before they stop something that runs; dropdowns open at once and light up under the pointer (SilentPatch's list took a quarter of a second); a moving triangle on Build when the game itself can be made better, what it means on pointing at it; the Multiplayer button red where it is off; questions with both answers on the right; light and dark chosen above App Settings; how each version got faster, with charts, on the project's page.
+
 ## 2.4.0 (20 Dec 2026)
 
 High frame rates: what the game made for 30 frames per second keeps its pace at 60 and 120 (High FPS Fixes, with a switch and everything it fixes listed under it): handbrake turns turn again, cars steer and brake, boats reach their speed, and fires, explosions, weapons and mission timers last as long as they should; how vehicles handle has a switch of its own; taking a photo no longer closes the game; firing from a bicycle's hop no longer throws you metres high.
+
+- 2.4.1: Driving with Lively Vehicle Physics no longer closes the game; explosions near people no longer stop it for seconds with Blood Stains (5 frames per second before, over 20 now); Dynamic Glass Shattering no longer closes the game; Rain Audio Fix's change now goes into the game; Analytics lists only the mods that were really in the game
 
 ## 2.3.0 (20 Dec 2026)
 
