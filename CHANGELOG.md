@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.0 (20 Dec 2026)
+
+High frame rates: what the game made for 30 frames per second keeps its pace at 60 and 120 (High FPS Fixes, with a switch and everything it fixes listed under it): handbrake turns turn again, cars steer and brake, boats reach their speed, and fires, explosions, weapons and mission timers last as long as they should; how vehicles handle has a switch of its own; taking a photo no longer closes the game; firing from a bicycle's hop no longer throws you metres high.
+
 ## 2.3.0 (20 Dec 2026)
 
 FPS Limiter: the game holds 60 frames per second, or runs at up to 120 on a screen that shows them, found by itself and changed in Game Settings or the game's own menu, also while you play; waiting takes far less of the processor; three of the game's weapon bugs fixed, each with its own switch under Mac Essentials Patch: the C-bug, the quick reload and the slide; a Multiplayer button on what changes how the game plays, to allow it there or keep it out; everything SilentPatch fixes, listed under it; the options under Mac Essentials Patch can be changed again; no more wait of 14 ms in every frame with SilentPatch off, this time for everyone.
