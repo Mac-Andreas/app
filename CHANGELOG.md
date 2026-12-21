@@ -1,8 +1,14 @@
 # Changelog
 
+## 2.6.0 (21 Dec 2026)
+
+Mod loader pages: ASI Loader, Mod Loader and CLEO each with Overview, Installed Mods, Recommended Mods and Install New Mod; your own mods in the game's modloader folder with their own switches, placed in a section of your choice or one you make; every mod with Overview, Files It Replaced, a texture viewer beside the game's own and its settings; who made each mod with its licence; iCloud backups while you play, Install and Uninstall; light or dark following your Mac; Translations on the Patches page; plugins started as on Windows; the window moves by its top bar.
+
 ## 2.5.0 (20 Dec 2026)
 
 What's New is a book for each version: an overview, then a page for each change with a picture or its figures; updates beside the version, with a question before they stop something that runs; dropdowns open at once and light up under the pointer (SilentPatch's list took a quarter of a second); a moving triangle on Build when the game itself can be made better, what it means on pointing at it; the Multiplayer button red where it is off; questions with both answers on the right; light and dark chosen above App Settings; how each version got faster, with charts, on the project's page.
+
+- 2.5.1: The tabs, the version and the search on the left answer clicks again (they didn't in 2.5.0); Check for updates, Download and Install on the version's line; what you type in a search no longer runs over its magnifier; the search on the left a rounded rectangle like the others
 
 ## 2.4.0 (20 Dec 2026)
 
