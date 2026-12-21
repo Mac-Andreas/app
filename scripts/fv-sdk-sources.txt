@@ -1,0 +1,9 @@
+plugin_sa/game_sa/CCamera.cpp
+plugin_sa/game_sa/CPad.cpp
+plugin_sa/game_sa/CCutsceneMgr.cpp
+plugin_sa/game_sa/CWorld.cpp
+plugin_sa/game_sa/CTimer.cpp
+plugin_sa/game_sa/CGame.cpp
+shared/GameVersion.cpp
+shared/DynAddress.cpp
+shared/Patch.cpp

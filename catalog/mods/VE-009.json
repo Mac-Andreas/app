@@ -1,0 +1,35 @@
+{
+  "id": "VE-009",
+  "title": "Car Wash",
+  "author": "Junior_Djjr",
+  "licence": "none stated",
+  "added": "2026-12-04",
+  "about": "The 5 car washes work again, as cut from the game.",
+  "multiplayer": false,
+  "link": "https://www.mixmods.com.br/2020/08/car-wash-v2-2-lava-rapido-funcional/",
+  "download": {
+    "cache": "cleo-car-wash",
+    "match": "car.?wash"
+  },
+  "pack": "carwash",
+  "key": "PackCarWash",
+  "needs": [
+    "cleo",
+    "cleoplus"
+  ],
+  "covers": [
+    "The 5 car washes work again, as cut from the game",
+    "Drive in, pay $50 and your car comes out clean",
+    "Each marked on the radar with a car icon"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "fps": {
+    "avg": 66.8,
+    "low": 40.3,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 166" width="840" height="166" role="img" aria-label="Performance cores 162 frames per second; efficiency cores only 42." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="840" height="166" rx="8" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#1f2328">No mods, frames per second on each kind of core</text>
+<text x="816" y="30" font-size="12.5" font-weight="600" text-anchor="end" fill="#59636e">↑ Higher is better</text>
+<text x="24" y="49" font-size="12.5" fill="#59636e">The first 30 seconds of the same play. MacBook Air M1: four performance and four efficiency cores.</text>
+<line x1="250.0" y1="66.0" x2="250.0" y2="144.0" stroke="#8c959f" stroke-width="1"/>
+<text x="236.0" y="79.0" font-size="13" font-weight="500" text-anchor="end" fill="#1f2328">As macOS runs it</text>
+<text x="236.0" y="94.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">On a performance core</text>
+<path d="M250.0 70.0h496.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-496.0z" fill="#f47230"/>
+<text x="758.0" y="82.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#1f2328">162</text>
+<text x="236.0" y="121.0" font-size="13" font-weight="500" text-anchor="end" fill="#1f2328">Efficiency cores only</text>
+<text x="236.0" y="136.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">Held there for the test</text>
+<path d="M250.0 112.0h125.6a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-125.6z" fill="#f47230"/>
+<text x="387.6" y="124.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#1f2328">42</text>
+</svg>

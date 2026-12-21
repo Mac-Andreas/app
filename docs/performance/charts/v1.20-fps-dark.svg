@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 224" width="840" height="224" role="img" aria-label="Typical moment 17.4 to 22; slowest tenth 6.6 to 19.1." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="840" height="224" rx="8" fill="#0d1117"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#f0f6fc">Decimal maths: emulated and on the Mac's own hardware, frames per second</text>
+<text x="816" y="30" font-size="12.5" font-weight="600" text-anchor="end" fill="#9198a1">↑ Higher is better</text>
+<text x="24" y="49" font-size="12.5" fill="#9198a1">The same program with the new maths off and on, two runs each, a full set of mods.</text>
+<rect x="24" y="62" width="10" height="10" rx="2.5" fill="#68727d"/>
+<text x="40.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#9198a1">Before</text>
+<rect x="108.0" y="62" width="10" height="10" rx="2.5" fill="#e76624"/>
+<text x="124.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#9198a1">After</text>
+<line x1="250.0" y1="84.0" x2="250.0" y2="202.0" stroke="#68727d" stroke-width="1"/>
+<text x="236.0" y="107.0" font-size="13" font-weight="500" text-anchor="end" fill="#f0f6fc">A typical moment</text>
+<text x="236.0" y="122.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#9198a1">The middle value</text>
+<path d="M250.0 88.0h358.5a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-358.5z" fill="#68727d"/>
+<text x="620.5" y="100.5" font-size="12.5" font-weight="400" text-anchor="start" fill="#f0f6fc">17.4</text>
+<path d="M250.0 108.0h454.3a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-454.3z" fill="#e76624"/>
+<text x="716.3" y="120.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">22</text>
+<text x="236.0" y="169.0" font-size="13" font-weight="500" text-anchor="end" fill="#f0f6fc">The slowest tenth</text>
+<text x="236.0" y="184.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#9198a1">What you feel as stutter</text>
+<path d="M250.0 150.0h133.5a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-133.5z" fill="#68727d"/>
+<text x="395.5" y="162.5" font-size="12.5" font-weight="400" text-anchor="start" fill="#f0f6fc">6.6</text>
+<path d="M250.0 170.0h393.9a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-393.9z" fill="#e76624"/>
+<text x="655.9" y="182.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">19.1</text>
+</svg>

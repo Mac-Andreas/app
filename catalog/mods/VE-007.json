@@ -1,0 +1,27 @@
+{
+  "id": "VE-007",
+  "title": "Wheel Detach",
+  "author": "Junior_Djjr",
+  "licence": "MIT",
+  "version": "v1.1",
+  "added": "2026-12-04",
+  "about": "Wheels come off in crashes.",
+  "multiplayer": false,
+  "link": "https://github.com/JuniorDjjr/wheel-detach",
+  "pack": "wheeldetach",
+  "key": "PackWheelDetach",
+  "covers": [
+    "A damaged car's wheel can come off in a hard crash",
+    "Hard landings can burst a tyre or knock a wheel off"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "fps": {
+    "avg": 66.9,
+    "low": 43.5,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

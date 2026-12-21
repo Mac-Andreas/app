@@ -1,0 +1,1 @@
+gh2dfx v4.4 Its 2026 builds install without SALodLights.ini (their settings moved), so their LOD preloading runs at its defaults and overflows the game's model store: a crash as a save loads.

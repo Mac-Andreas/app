@@ -1,0 +1,110 @@
+{
+  "2.6.0": {
+    "title": "Books, backups and tabs",
+    "items": [
+      {"icon": "icloud.and.arrow.up", "title": "Back up saves to iCloud", "kind": "new", "text": "Back Up Now copies every save iCloud doesn't have yet, and each save has its own Back Up and Delete. A deleted save waits in the Backups folder in iCloud Drive."},
+      {"icon": "info.circle", "title": "What each setting does", "kind": "new", "text": "An i beside each graphics setting and each Multiplayer button shows a short moving picture of what it changes."},
+      {"icon": "play.circle", "title": "Play an older build", "kind": "new", "text": "Play starts the newest build. Its menu starts one of the two kept before it."},
+      {"icon": "list.bullet.indent", "title": "What Changed", "kind": "new", "text": "Build lists what goes into the next game, grouped as on the Patches and Mods pages."},
+      {"icon": "puzzlepiece.extension", "title": "A page for each mod loader", "kind": "new", "text": "ASI Loader, Mod Loader and CLEO each have their own page, with Overview, Installed Mods, Recommended Mods and Install New Mod. Each page keeps its own tab while the app is open."},
+      {"icon": "square.and.arrow.down.on.square", "title": "Install your own mods", "kind": "new", "text": "Drop a mod, choose it or paste it. Then choose where it shows, or leave it in Your Mods, where each one has its own switch."},
+      {"icon": "folder.badge.plus", "title": "Your own categories", "kind": "new", "text": "Make a section with a name, a description and a sign. A right-click on one of your mods moves it to another section."},
+      {"icon": "rectangle.stack", "title": "Four tabs on every mod", "kind": "new", "text": "Overview, Files It Replaced, Viewer and Settings, the same on every mod."},
+      {"icon": "photo.on.rectangle", "title": "See a mod's textures", "kind": "new", "text": "Viewer shows a mod's textures beside the game's own, one at a time with arrows, once it's installed or downloaded."},
+      {"icon": "slider.horizontal.3", "title": "A mod's settings", "kind": "new", "text": "Settings shows a mod's settings file as switches and fields. A change is saved as your own copy, and Reset brings back the mod's."},
+      {"icon": "icloud.and.arrow.down", "title": "Install and Uninstall from iCloud", "kind": "new", "text": "Install a save that's only in iCloud and take one off this Mac. When all slots are full, it asks which save makes room."},
+      {"icon": "speedometer", "title": "More FPS Limiter choices", "kind": "modified", "text": "30, 60, 120 or No Limit (experimental). Auto picks 60 or 120 for your screen."},
+      {"icon": "sidebar.left", "title": "Settings, Analytics and About at the bottom", "kind": "modified", "text": "Under the light and dark switch. App Settings is now Settings."},
+      {"icon": "rectangle.split.3x1", "title": "Tabs shaped as tabs", "kind": "modified", "text": "Each page's search is under its tabs, and both stay in place while the page scrolls."},
+      {"icon": "list.bullet.rectangle", "title": "Fixes in categories and pages", "kind": "modified", "text": "Mac Essentials Patch lists its fixes by what they do, and long lists turn pages."},
+      {"icon": "wand.and.stars", "title": "Upscale Now first", "kind": "modified", "text": "AI Upscaling offers Upscale Now until a part is upscaled, then its switch."},
+      {"icon": "book", "title": "A book for each major version", "kind": "modified", "text": "Version 1 and Version 2, each with what was new, what was modified and what was fixed. The New pill marks what this version brought."},
+      {"icon": "sun.max", "title": "A stronger orange in light", "kind": "modified", "text": "The accent no longer fades on the light background."},
+      {"icon": "clock.arrow.circlepath", "title": "Back up while you play", "kind": "modified", "text": "Every 30 seconds, every 5 or 15 minutes, or only when you quit. Each save shows its size."},
+      {"icon": "circle.lefthalf.filled", "title": "Light or Dark", "kind": "modified", "text": "Two choices. The one your Mac uses reads Light / System or Dark / System and follows your Mac."},
+      {"icon": "person.text.rectangle", "title": "Who made each mod", "kind": "modified", "text": "Each mod's row names who made it and its licence, then its page."},
+      {"icon": "sidebar.left", "title": "Game and Customisation", "kind": "modified", "text": "The sidebar groups Build and Game Settings under Game, and the loaders and Patches under Customisation."},
+      {"icon": "hammer", "title": "Build's heading fits", "kind": "fix", "thing": "Build page", "what": "a tall empty heading", "text": "Its heading no longer stretched into a tall empty box."},
+      {"icon": "play.fill", "title": "Play fits its words", "kind": "fix", "thing": "Play", "what": "its width", "text": "The Play button is as wide as its words and sign."},
+      {"icon": "play.rectangle", "title": "Plugins start as on Windows", "kind": "fix", "thing": "ASI plugins", "what": "a plugin's own start", "text": "A plugin with its own start (InitializeASI) is started there, as Ultimate ASI Loader does."},
+      {"icon": "doc.text", "title": "Settings files under the right mod", "kind": "fix", "thing": "Settings files", "what": "listed under another mod", "text": "The settings files of the plugins MacAndreas builds were listed under High FPS Fixes."}
+    ]
+  },
+  "2.5.1": {
+    "title": "Clicks work again",
+    "items": [
+      {"icon": "cursorarrow.click", "title": "The tabs answer again", "kind": "fix", "thing": "Tabs, version and search on the left", "what": "clicks", "text": "In v2.5.0 the tabs, the version and the search on the left didn't react to clicks.", "art": {"kind": "icons", "list": [["cursorarrow.click", "Click"], ["puzzlepiece.extension", "Mods"], ["bandage", "Patches"], ["gamecontroller", "Game Settings"]]}},
+      {"icon": "arrow.down.circle", "title": "Updates on the version's line", "kind": "modified", "text": "Check for updates is next to the version. When there is one, it turns into Download and then Install.", "art": {"kind": "icons", "arrows": true, "list": [["arrow.triangle.2.circlepath", "Check"], ["arrow.down.circle", "Download"], ["arrow.clockwise", "Install"]]}},
+      {"icon": "magnifyingglass", "title": "Tidier search fields", "kind": "fix", "of": "search", "what": "typing over the magnifier", "text": "What you type no longer runs over the magnifier.", "art": {"kind": "icons", "list": [["magnifyingglass", "Search"]]}}
+    ]
+  },
+  "2.5.0": {
+    "title": "Updates and changes at a glance",
+    "items": [
+      {"icon": "book", "title": "What's New is a book", "kind": "new", "id": "book", "text": "Every version has its own. It opens on an overview and each change has a page with a picture or its figures. Choose an older version at the top.", "art": {"kind": "icons", "list": [["square.grid.2x2", "Overview"], ["chart.bar.fill", "One page each"], ["books.vertical", "Every version"]]}},
+      {"icon": "arrow.down.circle", "title": "Updates beside the version", "kind": "new", "id": "updates", "text": "A newer MacAndreas shows next to its version. One click downloads it and the next one updates. If something is running, MacAndreas asks before it stops it.", "art": {"kind": "icons", "arrows": true, "list": [["arrow.down.circle", "Download"], ["arrow.clockwise", "Update"], ["checkmark.circle", "Done"]]}},
+      {"icon": "hare", "title": "Dropdowns open at once", "kind": "modified", "text": "SilentPatch's list of fixes took a quarter of a second to open. Every dropdown now also lights up under the pointer and when you press it.", "art": {"kind": "bars", "unit": " ms", "note": "Opening SilentPatch's list", "rows": [["Before", 213, false], ["Now", 5, true]]}},
+      {"icon": "exclamationmark.triangle", "title": "A clearer sign to recompile", "kind": "modified", "text": "Build shows a moving triangle when a new version makes the game itself better. Point at it to see why. Updates to the app alone don't ask for it.", "art": {"kind": "icons", "list": [["hammer", "Build"], ["exclamationmark.triangle.fill", "A better game is ready"]]}},
+      {"icon": "person.2.slash", "title": "Off in multiplayer shows red", "kind": "modified", "text": "The Multiplayer button is green while a patch or mod works in multiplayer and red while it stays off there.", "art": {"kind": "icons", "list": [["person.2.fill", "On in multiplayer"], ["person.2.slash", "Off in multiplayer"]]}},
+      {"icon": "chart.xyaxis.line", "title": "How each version got faster", "kind": "new", "text": "The project's page now tells the story of every speed improvement, with the figures before and after.", "art": {"kind": "bars", "unit": " fps", "note": "A full set of mods in v1.11.4", "rows": [["Before", 0.7, false], ["After", 30, true]]}}
+    ]
+  },
+  "2.4.1": {
+    "title": "Driving and explosions fixed",
+    "items": [
+      {"icon": "car", "title": "Driving no longer closes the game", "kind": "fix", "thing": "Lively Vehicle Physics", "what": "closing while driving", "text": "With Lively Vehicle Physics on, the game could close by itself in a car.", "art": {"kind": "icons", "arrows": true, "list": [["car", "Drive"], ["steeringwheel", "Keep driving"], ["checkmark.circle", "No crash"]]}},
+      {"icon": "flame", "title": "Explosions keep moving", "kind": "fix", "thing": "Blood Stains", "what": "slowdown at explosions", "text": "Blood Stains repainted every wound ten times a second. Now it repaints one only when it has visibly grown.", "art": {"kind": "run", "note": "Frames per second with every mod on", "mark": "Explosion", "at": 7.6, "before": [54, 53, 49, 48, 48, 50, 54, 40, 6, 5, 5, 10, 26, 26, 27, 30, 29, 34, 23, 31, 28, 18, 18, 18], "after": [56, 50, 45, 46, 44, 47, 51, 40, 24, 26, 28, 27, 28, 26, 26, 28, 30, 25, 22, 26, 23, 26, 25, 20, 24, 24, 26, 24, 26, 26, 29, 28, 36, 36, 33, 33, 42, 28, 27, 22, 22, 28, 30]}},
+      {"icon": "window.casement", "title": "Dynamic Glass Shattering works", "kind": "fix", "thing": "Dynamic Glass Shattering", "what": "closing the game", "text": "It no longer closes the game.", "art": {"kind": "icons", "list": [["car.side", "Breakable car windows"]]}},
+      {"icon": "cloud.rain", "title": "Rain Audio Fix goes in", "kind": "fix", "thing": "Rain Audio Fix", "what": "its change missing from the game", "text": "It was switched on but its change never reached the game.", "art": {"kind": "icons", "list": [["cloud.rain", "Rain"], ["speaker.wave.2", "Its sound"]]}},
+      {"icon": "list.bullet.rectangle", "title": "Honest mod lists", "kind": "fix", "of": "analytics", "what": "its mod lists", "text": "Analytics lists only the mods that were really in the game.", "art": {"kind": "icons", "list": [["chart.bar", "Analytics"], ["checkmark.seal", "What was really on"]]}}
+    ]
+  },
+  "2.4.0": {
+    "title": "High frame rates that play right",
+    "items": [
+      {"icon": "steeringwheel", "title": "Cars turn again", "kind": "new", "id": "highfps", "text": "At 120 frames per second a handbrake turn hardly turned the car. High FPS Fixes gives the game's rules their original pace at any frame rate.", "art": {"kind": "bars", "unit": "°", "note": "The same handbrake turn at 120 frames per second. The original turns 129°.", "rows": [["v2.3", 0, false], ["v2.4", 121, true]]}},
+      {"icon": "sailboat", "title": "Boats reach their speed", "kind": "new", "text": "Fires, explosions, weapons and mission timers also last as long as they should.", "art": {"kind": "bars", "unit": " km/h", "note": "After 8 seconds at 120 frames per second", "rows": [["v2.3", 93, false], ["v2.4", 146, true]]}},
+      {"icon": "camera", "title": "Photos no longer close the game", "kind": "fix", "thing": "Save Photos", "what": "closing the game", "text": "Taking a photo with Save Photos on closed it. Photos are now saved without the viewfinder or the map in them.", "art": {"kind": "icons", "arrows": true, "list": [["camera", "Take it"], ["photo", "A clean picture"], ["folder", "Saved"]]}},
+      {"icon": "bicycle", "title": "The super hop is fixed", "kind": "new", "text": "A bicycle could jump four times as high. It has its own switch on the Patches page.", "art": {"kind": "bars", "unit": " m", "note": "How high the bicycle goes", "rows": [["Before", 3.7, false], ["Now", 0.9, true]]}}
+    ]
+  },
+  "2.3.0": {
+    "title": "As fast as your screen",
+    "items": [
+      {"icon": "speedometer", "title": "FPS Limiter follows your screen", "kind": "modified", "id": "limiter", "text": "The game holds 60 frames per second or runs at up to 120 on a screen that shows them. Change it in Game Settings or in the game's own menu, also while you play.", "art": {"kind": "bars", "unit": " fps", "note": "The most the game runs at", "rows": [["60 Hz screen", 60, false], ["120 Hz screen", 120, true]]}},
+      {"icon": "moon.zzz", "title": "Waiting without working", "kind": "modified", "text": "Between two frames the game now sleeps. Before, it kept a core busy just asking the time.", "art": {"kind": "bars", "unit": "", "note": "Processor work for each frame at 60 fps, in millions of cycles", "rows": [["Before", 48, false], ["Now", 17, true]]}},
+      {"icon": "scope", "title": "Three weapon bugs fixed", "kind": "new", "text": "The C-bug, the quick reload and the slide. Each has its own switch under Mac Essentials Patch.", "art": {"kind": "icons", "list": [["figure.fall", "C-bug"], ["arrow.triangle.2.circlepath", "Quick reload"], ["figure.walk.motion", "Slide"]]}},
+      {"icon": "person.2", "title": "Your choice in multiplayer", "kind": "new", "id": "mp", "text": "A Multiplayer button on everything that changes how the game plays, to allow it there or keep it out.", "art": {"kind": "icons", "list": [["person.fill", "Alone"], ["person.2.fill", "With others"]]}},
+      {"icon": "list.bullet", "title": "Everything SilentPatch fixes", "kind": "new", "id": "splist", "text": "Listed under it on the Patches page.", "art": {"kind": "icons", "list": [["bandage", "Patches"], ["chevron.down", "The whole list"]]}}
+    ]
+  },
+  "2.2.0": {
+    "title": "A third less work for each frame",
+    "items": [
+      {"icon": "cpu", "title": "Less work for each frame", "kind": "modified", "text": "The game runs faster and cooler. Graphics commands are prepared on another core and unchanged models stay on the graphics chip.", "art": {"kind": "bars", "unit": "", "note": "Millions of instructions for each frame, HD texture mods", "rows": [["v2.1", 114.5, false], ["v2.2", 74.4, true]]}},
+      {"icon": "memorychip", "title": "Less memory with HD textures", "kind": "modified", "text": "Inside the police station the game needed more than 6 GB.", "art": {"kind": "bars", "unit": " GB", "note": "Inside the police station", "rows": [["v2.1", 6.6, false], ["v2.2", 3.2, true]]}},
+      {"icon": "moon.stars", "title": "The moon no longer closes the game", "kind": "fix", "thing": "SkyGfx Extended", "what": "closing when the moon shows", "text": "It happened when the moon came into view with SkyGfx Extended on.", "art": {"kind": "icons", "list": [["moon.stars", "Look up"], ["checkmark.circle", "Keep playing"]]}}
+    ]
+  },
+  "2.1.0": {
+    "title": "A sharper picture for less",
+    "items": [
+      {"icon": "sparkles.tv", "title": "Render Scale looks sharp", "kind": "modified", "text": "FidelityFX Super Resolution sharpens the picture up to your screen, on the graphics chip itself. It helps most on 4K and 5K screens.", "art": {"kind": "icons", "arrows": true, "list": [["square.resize.down", "Draw smaller"], ["wand.and.stars", "Sharpen"], ["display", "Fill the screen"]]}},
+      {"icon": "square.grid.3x3", "title": "Antialiasing once for each frame", "kind": "modified", "text": "It was done seven times. 4× now costs next to nothing.", "art": {"kind": "bars", "unit": "", "note": "Times the picture was merged for each frame", "rows": [["Before", 7, false], ["Now", 1, true]]}},
+      {"icon": "square.stack.3d.forward.dottedline", "title": "One Frame Generation switch", "kind": "modified", "text": "It rests when the game is fast enough without it.", "art": {"kind": "icons", "list": [["square.stack.3d.forward.dottedline", "Extra frames"], ["moon.zzz", "Rests when not needed"]]}},
+      {"icon": "hourglass", "title": "No more endless loading", "kind": "fix", "thing": "Loading", "what": "endless waits", "text": "The game could stop for good while it loaded.", "art": {"kind": "icons", "arrows": true, "list": [["hourglass", "Loading"], ["play.circle", "Playing"]]}}
+    ]
+  },
+  "2.0.0": {
+    "title": "A new look",
+    "items": [
+      {"icon": "circle.lefthalf.filled", "title": "Light and dark", "kind": "new", "id": "look", "text": "A new design in both, with the tabs down the side. It can follow your Mac.", "art": {"kind": "icons", "list": [["sun.max", "Light"], ["moon", "Dark"], ["circle.lefthalf.filled", "As your Mac"]]}},
+      {"icon": "magnifyingglass", "title": "One search for everything", "kind": "new", "id": "search", "text": "Type a mod, a setting or a page. A click takes you there.", "art": {"kind": "icons", "list": [["magnifyingglass", "Type"], ["puzzlepiece.extension", "A mod"], ["gamecontroller", "A setting"]], "arrows": true}},
+      {"icon": "doc.badge.plus", "title": "Select File", "kind": "new", "id": "selectfile", "text": "For a mod you have already downloaded. MacAndreas looks inside it and puts it in.", "art": {"kind": "icons", "list": [["doc.badge.plus", "Choose it"], ["checkmark.circle", "It is checked"], ["hammer", "Recompile"]], "arrows": true}},
+      {"icon": "safari", "title": "Asks before opening a website", "kind": "new", "text": "It names the site first, because that site's own privacy rules apply there.", "art": {"kind": "icons", "list": [["questionmark.circle", "Asks first"], ["safari", "Then opens"]], "arrows": true}},
+      {"icon": "rectangle.split.3x1", "title": "Tabs where lists were long", "kind": "new", "id": "pagetabs", "text": "In Mods, Game Settings, App Settings, Analytics and About.", "art": {"kind": "icons", "list": [["puzzlepiece.extension", "Mods"], ["gamecontroller", "Game Settings"], ["chart.bar", "Analytics"]]}},
+      {"icon": "accessibility", "title": "Accessibility", "kind": "new", "text": "Settings that make MacAndreas easier to see and calmer to use.", "art": {"kind": "icons", "list": [["accessibility", "Easier to see"], ["tortoise", "Calmer"]]}},
+      {"icon": "chart.bar", "title": "Analytics tells you more", "kind": "modified", "id": "analytics", "text": "Each run's graphics settings, each chip's shortest build and a search.", "art": {"kind": "icons", "list": [["display", "Settings"], ["timer", "Shortest build"], ["magnifyingglass", "Search"]]}}
+    ]
+  }
+}

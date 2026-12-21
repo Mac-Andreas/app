@@ -1,0 +1,33 @@
+{
+  "id": "NP-010",
+  "title": "NPC Traffic on Dirt Roads",
+  "author": "Junior_Djjr",
+  "licence": "none stated",
+  "added": "2026-12-04",
+  "about": "Traffic on the countryside's dirt roads.",
+  "multiplayer": false,
+  "link": "https://www.mixmods.com.br/2022/09/sa-cars-on-dirt-roads-mod/",
+  "download": {
+    "cache": "cleo-cars-on-dirt-roads",
+    "match": "cars.?on.?dirt"
+  },
+  "pack": "dirtroads",
+  "key": "PackDirtRoads",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "Traffic on the countryside's dirt roads",
+    "Cars now use the dirt roads, which the game left without traffic"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "fps": {
+    "avg": 72.0,
+    "low": 64.3,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

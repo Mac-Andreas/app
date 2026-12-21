@@ -1,0 +1,35 @@
+{
+  "id": "GR-005",
+  "title": "Gang Rider",
+  "author": "Um Geek",
+  "licence": "none stated",
+  "added": "2026-12-04",
+  "about": "Your gang rides in your car with you, more of them.",
+  "multiplayer": false,
+  "link": "https://www.mixmods.com.br/2020/08/gang-rider-v2-carregar-mais-gangue/",
+  "link2": "https://libertycity.net/files/file111597.html",
+  "download": {
+    "cache": "cleo-gang-rider",
+    "match": "gang.?ride"
+  },
+  "pack": "gangrider",
+  "key": "PackGangRider",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "Gang members who follow you ride in your car with you",
+    "More of them than the seats hold, on the game's main vehicles",
+    "Call them in once you are inside the car"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "fps": {
+    "avg": 70.8,
+    "low": 62.1,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

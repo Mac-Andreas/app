@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 542" width="840" height="542" role="img" aria-label="Frames per second before and after: v1.11.4 below 1 to 30; v1.11.5 0.1 to 18; v1.12 37 to 56; v1.13 31 to 34.2; v1.14 30.6 to 34; v1.20 17.4 to 22; v1.21 19.2 to 23.6; v1.21 in a fire 3 to 23; v2.1 51.4 to 53.7; v2.4.1 after an explosion 5 to 24." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="840" height="542" rx="8" fill="#0d1117"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#f0f6fc">Frames per second before and after each version</text>
+<text x="816" y="30" font-size="12.5" font-weight="600" text-anchor="end" fill="#9198a1">↑ Higher is better</text>
+<text x="24" y="49" font-size="12.5" fill="#9198a1">Each line is its own test: compare the two dots on a line, not one line with another.</text>
+<rect x="24" y="62" width="10" height="10" rx="2.5" fill="#68727d"/>
+<text x="40.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#9198a1">Before</text>
+<rect x="108.0" y="62" width="10" height="10" rx="2.5" fill="#e76624"/>
+<text x="124.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#9198a1">After</text>
+<line x1="330.0" y1="86.0" x2="330.0" y2="512.0" stroke="#2a313a" stroke-width="1"/>
+<text x="330.0" y="530.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#9198a1">0</text>
+<line x1="403.3" y1="86.0" x2="403.3" y2="512.0" stroke="#2a313a" stroke-width="1"/>
+<text x="403.3" y="530.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#9198a1">10</text>
+<line x1="476.7" y1="86.0" x2="476.7" y2="512.0" stroke="#2a313a" stroke-width="1"/>
+<text x="476.7" y="530.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#9198a1">20</text>
+<line x1="550.0" y1="86.0" x2="550.0" y2="512.0" stroke="#2a313a" stroke-width="1"/>
+<text x="550.0" y="530.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#9198a1">30</text>
+<line x1="623.3" y1="86.0" x2="623.3" y2="512.0" stroke="#2a313a" stroke-width="1"/>
+<text x="623.3" y="530.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#9198a1">40</text>
+<line x1="696.7" y1="86.0" x2="696.7" y2="512.0" stroke="#2a313a" stroke-width="1"/>
+<text x="696.7" y="530.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#9198a1">50</text>
+<line x1="770.0" y1="86.0" x2="770.0" y2="512.0" stroke="#2a313a" stroke-width="1"/>
+<text x="770.0" y="530.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#9198a1">60</text>
+<text x="24.0" y="108.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v1.11.4  Memory on the graphics chip</text>
+<text x="24.0" y="123.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">A full set of mods</text>
+<line x1="335.1" y1="112.0" x2="550.0" y2="112.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="335.1" cy="112.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="550.0" cy="112.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="324.1" y="116.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">&lt;1</text>
+<text x="561.0" y="116.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">30</text>
+<text x="24.0" y="150.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v1.11.5  Buildings kept on the graphics chip</text>
+<text x="24.0" y="165.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">A full set of mods with SkyGfx</text>
+<line x1="330.7" y1="154.0" x2="462.0" y2="154.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="330.7" cy="154.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="462.0" cy="154.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="319.7" y="158.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">0.1</text>
+<text x="473.0" y="158.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">18</text>
+<text x="24.0" y="192.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v1.12  Antialiasing as a choice</text>
+<text x="24.0" y="207.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">No mods, Retina size, 4× to off</text>
+<line x1="601.3" y1="196.0" x2="740.7" y2="196.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="601.3" cy="196.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="740.7" cy="196.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="590.3" y="200.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">37</text>
+<text x="751.7" y="200.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">56</text>
+<text x="24.0" y="234.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v1.13  Collision and look-ups</text>
+<text x="24.0" y="249.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">A full set of mods</text>
+<line x1="557.3" y1="238.0" x2="580.8" y2="238.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="557.3" cy="238.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="580.8" cy="238.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="546.3" y="242.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">31</text>
+<text x="591.8" y="242.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">34.2</text>
+<text x="24.0" y="276.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v1.14  Less to prepare per object</text>
+<text x="24.0" y="291.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">A full set of mods</text>
+<line x1="554.4" y1="280.0" x2="579.3" y2="280.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="554.4" cy="280.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="579.3" cy="280.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="543.4" y="284.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">30.6</text>
+<text x="590.3" y="284.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">34</text>
+<text x="24.0" y="318.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v1.20  Decimal maths on the Mac</text>
+<text x="24.0" y="333.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">A full set of mods</text>
+<line x1="457.6" y1="322.0" x2="491.3" y2="322.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="457.6" cy="322.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="491.3" cy="322.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="446.6" y="326.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">17.4</text>
+<text x="502.3" y="326.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">22</text>
+<text x="24.0" y="360.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v1.21  Angles and fewer copies</text>
+<text x="24.0" y="375.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">A full set of mods</text>
+<line x1="470.8" y1="364.0" x2="503.1" y2="364.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="470.8" cy="364.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="503.1" cy="364.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="459.8" y="368.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">19.2</text>
+<text x="514.1" y="368.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">23.6</text>
+<text x="24.0" y="402.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v1.21  Standing by a fire</text>
+<text x="24.0" y="417.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">One mod tested</text>
+<line x1="354.9" y1="406.0" x2="498.7" y2="406.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="354.9" cy="406.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="498.7" cy="406.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="343.9" y="410.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">3</text>
+<text x="509.7" y="410.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">18 to 28</text>
+<text x="24.0" y="444.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v2.1  Antialiasing once per frame</text>
+<text x="24.0" y="459.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">HD texture mods, 4×</text>
+<line x1="706.9" y1="448.0" x2="723.8" y2="448.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="706.9" cy="448.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="723.8" cy="448.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="695.9" y="452.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">51.4</text>
+<text x="734.8" y="452.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">53.7</text>
+<text x="24.0" y="486.0" font-size="13" font-weight="500" text-anchor="start" fill="#f0f6fc">v2.4.1  After an explosion</text>
+<text x="24.0" y="501.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#9198a1">Every mod on</text>
+<line x1="366.7" y1="490.0" x2="506.0" y2="490.0" stroke="#68727d" stroke-width="2"/>
+<circle cx="366.7" cy="490.0" r="5.5" fill="#68727d" stroke="#0d1117" stroke-width="2"/>
+<circle cx="506.0" cy="490.0" r="5.5" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="355.7" y="494.0" font-size="12" font-weight="400" text-anchor="end" fill="#9198a1">5</text>
+<text x="517.0" y="494.0" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">24</text>
+</svg>

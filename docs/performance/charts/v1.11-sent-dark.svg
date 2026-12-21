@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 224" width="840" height="224" role="img" aria-label="A full set of mods 241 to 4 MB; buildings with SkyGfx 295 to 0 MB." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="840" height="224" rx="8" fill="#0d1117"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#f0f6fc">Data sent to the graphics chip for each frame, MB</text>
+<text x="816" y="30" font-size="12.5" font-weight="600" text-anchor="end" fill="#9198a1">↓ Lower is better</text>
+<text x="24" y="49" font-size="12.5" fill="#9198a1">Two sets of mods at the police station plaza.</text>
+<rect x="24" y="62" width="10" height="10" rx="2.5" fill="#68727d"/>
+<text x="40.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#9198a1">Before</text>
+<rect x="108.0" y="62" width="10" height="10" rx="2.5" fill="#e76624"/>
+<text x="124.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#9198a1">After</text>
+<line x1="250.0" y1="84.0" x2="250.0" y2="202.0" stroke="#68727d" stroke-width="1"/>
+<text x="236.0" y="111.0" font-size="13" font-weight="500" text-anchor="end" fill="#f0f6fc">A full set of mods</text>
+<path d="M250.0 88.0h404.5a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-404.5z" fill="#68727d"/>
+<text x="666.5" y="100.5" font-size="12.5" font-weight="400" text-anchor="start" fill="#f0f6fc">241 MB</text>
+<path d="M250.0 108.0h3.4a3.4 3.4 0 0 1 3.4 3.4v9.2a3.4 3.4 0 0 1 -3.4 3.4h-3.4z" fill="#e76624"/>
+<text x="264.8" y="120.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">4 MB</text>
+<text x="236.0" y="173.0" font-size="13" font-weight="500" text-anchor="end" fill="#f0f6fc">Buildings with SkyGfx</text>
+<path d="M250.0 150.0h496.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-496.0z" fill="#68727d"/>
+<text x="758.0" y="162.5" font-size="12.5" font-weight="400" text-anchor="start" fill="#f0f6fc">295 MB</text>
+<path d="M250.0 170.0h1.0a1.0 1.0 0 0 1 1.0 1.0v14.0a1.0 1.0 0 0 1 -1.0 1.0h-1.0z" fill="#e76624"/>
+<text x="260.0" y="182.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">0 MB</text>
+</svg>

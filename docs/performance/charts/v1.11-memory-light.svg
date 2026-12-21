@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 224" width="840" height="224" role="img" aria-label="Vertex buffer 268 MB to 8 MB; upload buffer 2147 MB to 34 MB." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="840" height="224" rx="8" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#1f2328">Graphics memory held by two working buffers, MB</text>
+<text x="816" y="30" font-size="12.5" font-weight="600" text-anchor="end" fill="#59636e">↓ Lower is better</text>
+<text x="24" y="49" font-size="12.5" fill="#59636e">After one busy moment, such as arriving somewhere new.</text>
+<rect x="24" y="62" width="10" height="10" rx="2.5" fill="#a3acb6"/>
+<text x="40.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Before</text>
+<rect x="108.0" y="62" width="10" height="10" rx="2.5" fill="#f47230"/>
+<text x="124.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">After</text>
+<line x1="250.0" y1="84.0" x2="250.0" y2="202.0" stroke="#8c959f" stroke-width="1"/>
+<text x="236.0" y="111.0" font-size="13" font-weight="500" text-anchor="end" fill="#1f2328">Vertex buffer</text>
+<path d="M250.0 88.0h58.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-58.4z" fill="#a3acb6"/>
+<text x="320.4" y="100.5" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">268 MB</text>
+<path d="M250.0 108.0h1.0a1.0 1.0 0 0 1 1.0 1.0v14.0a1.0 1.0 0 0 1 -1.0 1.0h-1.0z" fill="#f47230"/>
+<text x="260.0" y="120.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#1f2328">8 MB</text>
+<text x="236.0" y="173.0" font-size="13" font-weight="500" text-anchor="end" fill="#1f2328">Upload buffer</text>
+<path d="M250.0 150.0h496.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-496.0z" fill="#a3acb6"/>
+<text x="758.0" y="162.5" font-size="12.5" font-weight="400" text-anchor="start" fill="#1f2328">2147 MB</text>
+<path d="M250.0 170.0h4.0a4.0 4.0 0 0 1 4.0 4.0v8.1a4.0 4.0 0 0 1 -4.0 4.0h-4.0z" fill="#f47230"/>
+<text x="265.9" y="182.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#1f2328">34 MB</text>
+</svg>

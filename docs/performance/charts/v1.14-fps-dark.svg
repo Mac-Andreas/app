@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 162" width="840" height="162" role="img" aria-label="Frames per second 30.6 to 34." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="840" height="162" rx="8" fill="#0d1117"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#f0f6fc">A full set of mods, frames per second</text>
+<text x="816" y="30" font-size="12.5" font-weight="600" text-anchor="end" fill="#9198a1">↑ Higher is better</text>
+<text x="24" y="49" font-size="12.5" fill="#9198a1">Old and new run one after the other on a quiet Mac.</text>
+<rect x="24" y="62" width="10" height="10" rx="2.5" fill="#68727d"/>
+<text x="40.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#9198a1">Before</text>
+<rect x="108.0" y="62" width="10" height="10" rx="2.5" fill="#e76624"/>
+<text x="124.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#9198a1">After</text>
+<line x1="250.0" y1="84.0" x2="250.0" y2="140.0" stroke="#68727d" stroke-width="1"/>
+<text x="236.0" y="107.0" font-size="13" font-weight="500" text-anchor="end" fill="#f0f6fc">v1.14.4</text>
+<text x="236.0" y="122.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#9198a1">Preparing each object</text>
+<path d="M250.0 88.0h421.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-421.0z" fill="#68727d"/>
+<text x="683.0" y="100.5" font-size="12.5" font-weight="400" text-anchor="start" fill="#f0f6fc">30.6</text>
+<path d="M250.0 108.0h468.2a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-468.2z" fill="#e76624"/>
+<text x="730.2" y="120.5" font-size="12.5" font-weight="600" text-anchor="start" fill="#f0f6fc">34</text>
+</svg>

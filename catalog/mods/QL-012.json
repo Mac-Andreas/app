@@ -1,0 +1,34 @@
+{
+  "id": "QL-012",
+  "title": "3D Weapon Models in Ammu-Nation",
+  "author": "alex59",
+  "licence": "none stated",
+  "added": "2026-12-04",
+  "about": "The weapons on Ammu-Nation's walls as 3D models, not drawings.",
+  "link": "https://libertycity.net/files/file84135.html",
+  "download": {
+    "cache": "ammunation-3d-weapons",
+    "match": "3d.?weapon.?models|ammu.?nation|_ammun\\.zip$"
+  },
+  "pack": "ammuweapons",
+  "key": "PackAmmuWeapons",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "The weapons on Ammu-Nation's walls and counters as 3D models, not drawings",
+    "In every Ammu-Nation shop, put in place by scripts",
+    "The shop's textures with the painted weapons taken off"
+  ],
+  "kept": [
+    "The 3D weapon models on the walls and counters",
+    "Its 48 shop boards without painted guns, over RoSA's painted ones"
+  ],
+  "fps": {
+    "avg": 72.4,
+    "low": 61.7,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

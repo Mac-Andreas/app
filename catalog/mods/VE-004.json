@@ -1,0 +1,35 @@
+{
+  "id": "VE-004",
+  "title": "Izzy's Lively Vehicle Physics",
+  "author": "Izzys Mods",
+  "licence": "none stated",
+  "version": "v2.1",
+  "added": "2026-12-04",
+  "about": "Cars with weight: they dive, squat and lean; wheelspin, burnouts, tyre bursts, stalls.",
+  "multiplayer": false,
+  "link": "https://libertycity.net/files/gta-san-andreas/246038-izzys-lively-vehicle-physics-2-1.html",
+  "download": {
+    "cache": "lively-vehicle-physics",
+    "match": "lively.?vehicle.?physics"
+  },
+  "pack": "livelyphysics",
+  "key": "PackLivelyPhysics",
+  "covers": [
+    "Cars with weight: they dive when braking, squat when accelerating, lean in turns",
+    "Wheelspin, burnouts, stalls and engines that crank before they start",
+    "Burst tyres run on the rim; doors, bonnets and boots are solid and stop bullets",
+    "Bikes with real burnouts, wheelies and stoppies",
+    "Tyre smoke that trails, dust on dirt and fires that spread from the fuel cap",
+    "Its breakable glass kept off: it crashed the game now and then"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ],
+  "fps": {
+    "avg": 68.0,
+    "low": 56.2,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

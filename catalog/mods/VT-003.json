@@ -1,0 +1,37 @@
+{
+  "id": "VT-003",
+  "title": "HD Prop Models Collection",
+  "author": "Firefly",
+  "licence": "none stated",
+  "added": "2026-12-04",
+  "about": "The city's props as HD models.",
+  "link": "https://libertycity.net/files/file98084.html",
+  "download": {
+    "cache": "hd-prop-models-collection",
+    "match": "hd.?prop.?models|^hd.?props[_.-](?!\\d+_808144)"
+  },
+  "pack": "hdprops",
+  "key": "PackHDProps",
+  "covers": [
+    "Props remade as HD models: surfboards, cones, a cable drum, a pallet and the fire hydrant",
+    "A shark and a turtle in HD",
+    "The katana, the pizza box and pickups such as adrenaline in HD"
+  ],
+  "duplicates": [
+    {
+      "pack": "rosa",
+      "text": "32 textures RoSA also has, 29 of them larger"
+    }
+  ],
+  "kept": [
+    "Its 16 HD models, over Proper Fixes' versions",
+    "24 textures of its own, the HD props' main ones"
+  ],
+  "fps": {
+    "avg": 68.2,
+    "low": 47.9,
+    "base": 72.1,
+    "chip": "Apple M1, 8 GB",
+    "date": "2026-12-18"
+  }
+}

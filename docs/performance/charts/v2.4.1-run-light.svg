@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 330" width="840" height="330" role="img" aria-label="Version 2.4.0 falls from 50 to 5 frames per second at the first explosion and closes at 48 seconds. Version 2.4.1 stays above 20 and finishes the run." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="840" height="330" rx="8" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#1f2328">The same play with every mod on, frames per second</text>
+<text x="816" y="30" font-size="12.5" font-weight="600" text-anchor="end" fill="#59636e">↑ Higher is better</text>
+<text x="24" y="49" font-size="12.5" fill="#59636e">Each point is two seconds. The same key presses in both runs.</text>
+<line x1="52.0" y1="284.0" x2="770.0" y2="284.0" stroke="#8c959f" stroke-width="1"/>
+<text x="42.0" y="288.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">0</text>
+<line x1="52.0" y1="221.3" x2="770.0" y2="221.3" stroke="#d8dee4" stroke-width="1"/>
+<text x="42.0" y="225.3" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">20</text>
+<line x1="52.0" y1="158.7" x2="770.0" y2="158.7" stroke="#d8dee4" stroke-width="1"/>
+<text x="42.0" y="162.7" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">40</text>
+<line x1="52.0" y1="96.0" x2="770.0" y2="96.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="42.0" y="100.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">60</text>
+<text x="52.0" y="304.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">0</text>
+<text x="215.2" y="304.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">20 s</text>
+<text x="378.4" y="304.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">40 s</text>
+<text x="541.5" y="304.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">60 s</text>
+<text x="704.7" y="304.0" font-size="11.5" font-weight="400" text-anchor="middle" fill="#59636e">80 s</text>
+<rect x="24" y="62" width="10" height="10" rx="2.5" fill="#a3acb6"/>
+<text x="40.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Version 2.4.0</text>
+<rect x="157.0" y="62" width="10" height="10" rx="2.5" fill="#f47230"/>
+<text x="173.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Version 2.4.1</text>
+<polyline points="60.2,114.8 76.5,117.9 92.8,130.5 109.1,133.6 125.4,133.6 141.8,127.3 158.1,114.8 174.4,158.7 190.7,265.2 207.0,268.3 223.3,268.3 239.7,252.7 256.0,202.5 272.3,202.5 288.6,199.4 304.9,190.0 321.2,193.1 337.6,177.5 353.9,211.9 370.2,186.9 386.5,196.3 402.8,227.6 419.2,227.6 435.5,227.6" fill="none" stroke="#a3acb6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="60.2,108.5 76.5,127.3 92.8,143.0 109.1,139.9 125.4,146.1 141.8,136.7 158.1,124.2 174.4,158.7 190.7,208.8 207.0,202.5 223.3,196.3 239.7,199.4 256.0,196.3 272.3,202.5 288.6,202.5 304.9,196.3 321.2,190.0 337.6,205.7 353.9,215.1 370.2,202.5 386.5,211.9 402.8,202.5 419.2,205.7 435.5,221.3 451.8,208.8 468.1,208.8 484.4,202.5 500.8,208.8 517.1,202.5 533.4,202.5 549.7,193.1 566.0,196.3 582.3,171.2 598.7,171.2 615.0,180.6 631.3,180.6 647.6,152.4 663.9,196.3 680.2,199.4 696.6,215.1 712.9,215.1 729.2,196.3 745.5,190.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="435.5" cy="227.6" r="5.5" fill="#a3acb6" stroke="#ffffff" stroke-width="2"/>
+<text x="435.5" y="249.6" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328">v2.4.0 closes here</text>
+<circle cx="745.5" cy="190.0" r="5.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<line x1="184.2" y1="92.0" x2="184.2" y2="284.0" stroke="#59636e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="192.2" y="118.0" font-size="12" font-weight="400" text-anchor="start" fill="#59636e" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">First explosion</text>
+</svg>

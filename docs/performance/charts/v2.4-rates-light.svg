@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 318" width="840" height="318" role="img" aria-label="Handbrake turn, 129 degrees at 30: before 103 at 60 and 0 at 120, after 123 and 121. Corner, 172 at 30: before 142 and 122, after 181 and 184. Boat after 8 seconds, 144 km/h at 30: before 146 and 93, after 146 and 146." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<rect width="840" height="318" rx="8" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="600" fill="#1f2328">The same key presses at different frame rates</text>
+<text x="816" y="30" font-size="12.5" font-weight="600" text-anchor="end" fill="#59636e">Closer to the dashed line is better</text>
+<text x="24" y="49" font-size="12.5" fill="#59636e">The dashed line is the game at 30 frames per second, the rate it was made for.</text>
+<rect x="24" y="62" width="10" height="10" rx="2.5" fill="#a3acb6"/>
+<text x="40.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Version 2.3</text>
+<rect x="143.0" y="62" width="10" height="10" rx="2.5" fill="#f47230"/>
+<text x="159.0" y="71.0" font-size="12.5" font-weight="400" text-anchor="start" fill="#59636e">Version 2.4</text>
+<text x="24.0" y="104.0" font-size="13" font-weight="500" text-anchor="start" fill="#1f2328">Handbrake turn</text>
+<text x="268.0" y="104.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">degrees</text>
+<path d="M54 270v-66.5a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v66.5z" fill="#a3acb6"/>
+<path d="M94 270v-80.2a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v80.2z" fill="#f47230"/>
+<text x="86.0" y="288.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">60 fps</text>
+<path d="M166 270v-0.8a0.8 0.8 0 0 1 0.8 -0.8h22.5a0.8 0.8 0 0 1 0.8 0.8v0.8z" fill="#a3acb6"/>
+<path d="M206 270v-78.8a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v78.8z" fill="#f47230"/>
+<text x="198.0" y="288.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">120 fps</text>
+<line x1="24.0" y1="270.0" x2="268.0" y2="270.0" stroke="#8c959f" stroke-width="1"/>
+<line x1="24.0" y1="181.7" x2="268.0" y2="181.7" stroke="#59636e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="66.0" y="193.5" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">103</text>
+<text x="106.0" y="179.8" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">123</text>
+<text x="178.0" y="262.5" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">0</text>
+<text x="218.0" y="181.2" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">121</text>
+<text x="24.0" y="308.0" font-size="12" font-weight="400" text-anchor="start" fill="#59636e">At 30 fps: 129</text>
+<text x="294.0" y="104.0" font-size="13" font-weight="500" text-anchor="start" fill="#1f2328">Corner</text>
+<text x="538.0" y="104.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">degrees</text>
+<path d="M324 270v-93.2a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v93.2z" fill="#a3acb6"/>
+<path d="M364 270v-119.8a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v119.8z" fill="#f47230"/>
+<text x="356.0" y="288.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">60 fps</text>
+<path d="M436 270v-79.5a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v79.5z" fill="#a3acb6"/>
+<path d="M476 270v-121.9a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v121.9z" fill="#f47230"/>
+<text x="468.0" y="288.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">120 fps</text>
+<line x1="294.0" y1="270.0" x2="538.0" y2="270.0" stroke="#8c959f" stroke-width="1"/>
+<line x1="294.0" y1="152.3" x2="538.0" y2="152.3" stroke="#59636e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="336.0" y="166.8" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">142</text>
+<text x="376.0" y="140.2" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">181</text>
+<text x="448.0" y="180.5" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">122</text>
+<text x="488.0" y="138.1" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">184</text>
+<text x="294.0" y="308.0" font-size="12" font-weight="400" text-anchor="start" fill="#59636e">At 30 fps: 172</text>
+<text x="564.0" y="104.0" font-size="13" font-weight="500" text-anchor="start" fill="#1f2328">Boat after 8 seconds</text>
+<text x="808.0" y="104.0" font-size="11.5" font-weight="400" text-anchor="end" fill="#59636e">km/h</text>
+<path d="M594 270v-95.9a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v95.9z" fill="#a3acb6"/>
+<path d="M634 270v-95.9a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v95.9z" fill="#f47230"/>
+<text x="626.0" y="288.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">60 fps</text>
+<path d="M706 270v-59.6a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v59.6z" fill="#a3acb6"/>
+<path d="M746 270v-95.9a4.0 4.0 0 0 1 4.0 -4.0h16.0a4.0 4.0 0 0 1 4.0 4.0v95.9z" fill="#f47230"/>
+<text x="738.0" y="288.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">120 fps</text>
+<line x1="564.0" y1="270.0" x2="808.0" y2="270.0" stroke="#8c959f" stroke-width="1"/>
+<line x1="564.0" y1="171.5" x2="808.0" y2="171.5" stroke="#59636e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="606.0" y="164.1" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">146</text>
+<text x="646.0" y="164.1" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">146</text>
+<text x="718.0" y="200.4" font-size="12" font-weight="400" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">93</text>
+<text x="758.0" y="164.1" font-size="12" font-weight="600" text-anchor="middle" fill="#1f2328" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">146</text>
+<text x="564.0" y="308.0" font-size="12" font-weight="400" text-anchor="start" fill="#59636e">At 30 fps: 144</text>
+</svg>

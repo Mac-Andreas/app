@@ -1,0 +1,27 @@
+{
+  "id": "NP-005",
+  "title": "Ragdoll Bullet Physics",
+  "author": "madleg; fix: sociopart, Crspy; settings and missions fix: Junior_Djjr",
+  "licence": "none stated",
+  "added": "2026-12-04",
+  "about": "People fall as bodies do when shot.",
+  "multiplayer": false,
+  "link": "https://www.mixmods.com.br/2021/09/mod-ragdoll-bullet-physics-fix-fisica-realista/",
+  "link2": "https://www.gtaall.com/gta-san-andreas/mods/214520-ragdoll-bullet-physics-and-fix-real-physi.html",
+  "download": {
+    "cache": "ragdoll-bullet-physics",
+    "match": "ragdoll.?bullet.?physics"
+  },
+  "pack": "ragdoll",
+  "key": "PackRagdoll",
+  "needs": [
+    "cleo"
+  ],
+  "covers": [
+    "People fall as bodies do when shot",
+    "Falls worked out by physics, not fixed death animations"
+  ],
+  "kept": [
+    "All of it: none of it is in the big packs"
+  ]
+}
